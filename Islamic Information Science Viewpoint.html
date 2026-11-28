@@ -1,0 +1,1215 @@
+<!--- ===========================================================
+
+                      بسمالله الرحمان الرحيم
+
+              File Created: Jumada Ath Thaany 1448 
+
+  Praise be to God for his blessings. All actions are recorded by his scribes. No code or data, no matter how tiny, is meaningless.   --> 
+
+  <!--              ==  ARTICLE FEATURES  ==
+
+  - Briefing: states the problem.
+  - Introduction: turns the reader to the Qur'an
+  - Learning From The Qur'an Itself: explains the surah-by-surah method.
+  - Purposelessness: rejects purposelessness and states the thesis.
+  - Information Systems Guidance From Surah Sod: sets out the hazards and features of Islamic information systems.
+  - The use of the word haadzaa for communicating persepective and crafting perspective for the reader.
+  - The use of the word ma for communicating persepective and crafting perspective for the reader.
+  - David and the Two Litigants: applies the story to monopolisation and accountable judgement.
+  - Remembrance is Not The Same as Data: contrasts remembrance with data, and covers Shannon and dzikruddar.
+  - Tadabbur as The Solution: names tadabbur and tadzakkur as the way forward.      --->
+
+  <!--                 ==  CODE FEATURES  ==
+
+  - 🟩 CSS: 91 lines
+
+  - :root holds the colour variables: black background, amber headings, cyan accent.
+  - header.title-block holds the title and author line, with the amber h1 at 72px.
+  - h2 sets the section headings in amber at 48px.
+  - .article-section sets a 760px column with a thin rule under it.
+  - .abstract sets the Briefing paragraphs in italic.
+  - .line sets the article paragraphs in 32px grey text, and the italic <i> lines act as sub-headings.
+  - .spacer is used for spacing.
+
+  - 🟩 HTML: 285 lines
+
+  - The Cairo should be installed on the user's operating system because the Arabic words checklist uses it.       
+
+  - 🟩 Script: 0 lines                 
+
+   ======================================================== --->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.4" />
+
+<title>Islamic Information Science Viewpoint</title>
+
+<style>
+
+  :root {
+    --bg: #000000;
+    --fg: #ececec;
+    --fg-dim: #a8a8a8;
+    --fg-dimmer: #7a7a7a;
+    --rule: #2a2a2a;
+    --code-bg: #101010;
+    --white-glow: #f5f5f5;
+    --amber: #d9a441;
+    --amber-off: #c99640;
+    --amber-off2: #c9964044;
+    --amber-bright: #efb951;
+
+    <!---  ====== Greens ====== -->
+
+  }
+  
+  * { box-sizing: border-box; }
+  
+  html, body {
+    background: var(--bg);
+    color: var(--fg);
+    margin: 0;
+    padding: 0;
+    font-family: 'Ubuntu', "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size:24px;
+    line-height: 1.6;
+    letter-spacing: 0.05rem;
+  }
+    
+  header.title-block {
+    max-width: 760px;
+    margin: 0.5em auto;
+    padding: 2em 1em 1em;
+    border-bottom: 1px solid var(--rule);
+  }
+  
+  header.title-block h1 {
+    font-size: 3em;
+    font-weight: 600;
+    color: var(--amber-bright);
+    margin: 0 0 6px;
+  }
+  
+h2 {
+    font-size: 2em;
+    font-weight: 600;
+    color: var(--amber);
+}
+  
+  .line {
+    margin: 0 0 0.5em;
+    color: var(--fg-dim);
+    font-size: 1.5em;
+  }
+
+  .quran-arabic {
+    font-family:'Amiri';
+    text-align:right;
+    margin: 0 0.5em 2em;
+    color: var(--fg-dim);
+    font-size: 1.5em;
+  }
+
+  .quran-english {
+    margin: 0 0 0.75em 2em;
+    color: var(--fg-dim);
+    font-weight: 500;
+    font-size: 1.25em;
+    font-style:italic;
+  }
+
+  .article-section {
+    max-width: 760px;
+    margin: 0.5em auto;
+    padding: 2em 1em 1em;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .abstract {
+    margin: 0 0 0.75em;
+    font-weight: 200;
+    font-style:italic;
+    color: var(--fg-dim);
+    font-size: 1.5em;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1em;
+  }
+
+  .name-and-email {
+    margin: 0 0 0.75em;
+    font-weight: 200;
+    font-style:italic;
+    color: var(--fg-dim);
+    font-size: 1em;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1em;
+  }
+
+.wisdom
+  {
+    margin:1em;
+    border:24px solid var(--amber-off2);
+    border-radius:7px;
+  }
+
+  .wisdom-inner
+  {
+    border:4px solid var(--fg-dim);
+    border-radius:6px;
+    color: var(--fg-dim);
+    font-weight: 400;
+    font-size:125%;
+    padding: 0.5em 1.5em;
+  }
+
+  .spacer
+  {
+    margin-bottom:1rem;  
+  }
+
+  .checklist {
+    margin: 0 auto 0.75em;
+    font-weight: 400;
+    letter-spacing:-0.06rem;
+    color: var(--amber);
+    font-size: 1.5em;
+    max-width: 760px;
+    padding: 0 1em;
+  }
+  
+  .checklist input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 1.25em;    height: 1.25em;
+    background-color: transparent;
+    border: 2px solid var(--amber-off);
+    border-radius: 0.25em;
+    vertical-align: middle;
+    margin: 0 0.25em 0 0;
+    cursor: pointer;
+    transition: background-color 0.5s;
+  }
+
+  .checklist input[type="checkbox"]:checked {
+    background-color: var(--amber-off);
+  }
+  
+  .inner-spacer {
+    border-bottom:1px solid var(--fg);
+    margin:0.25em 0 0.25em 0;
+    }
+  
+
+  /* Difficult words accordion. English text uses the .checklist class and its font;
+  
+  only the Arabic is set in Cairo. The nested .checklist is stripped of its own margins, padding and width so it does not double up inside the outer .checklist. */
+
+  .words-accordion {
+    margin-top: 1em;
+  }
+
+  .words-accordion .checklist {
+    margin: 0 0 0.75em;
+    padding: 0;
+    max-width: none;
+  }
+
+  .words-accordion .words-toggle {
+    font-family: inherit;
+    background: none;
+    cursor: pointer;
+    text-align: left;
+    margin: 0;
+    padding: 0.25em 1em;
+    border: 2px solid var(--amber-off);
+    border-radius: 0.5em;
+  }
+
+  .words-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    visibility: hidden;
+    transition: grid-template-rows 2s ease, visibility 0s linear 2s;
+  }
+
+  .words-accordion.open .words-panel {
+    grid-template-rows: 1fr;
+    visibility: visible;
+    transition: grid-template-rows 2s ease, visibility 0s linear 0s;
+  }
+
+  .words-clip {
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  .words-box {
+    border: 1px solid var(--amber);
+    padding: 0.75em 1em 1em;
+    margin-top: 0.75em;
+    opacity: 0;
+    transition: opacity 2s ease;
+  }
+
+  .words-accordion.open .words-box {
+    opacity: 1;
+  }
+
+  .words-arabic {
+    display: block;
+    direction: rtl;
+    text-align: right;
+    font-family: 'Amiri', sans-serif;
+    letter-spacing: 0;
+  }
+
+  .words-close {
+    font-family: inherit;
+    font-size: 0.6em;
+    letter-spacing: inherit;
+    color: var(--amber-bright);
+    background: none;
+    border: 1px solid var(--amber);
+    padding: 0.25em 0.75em;
+    margin-top: 0.25em;
+    cursor: pointer;
+  }
+
+  @font-face {
+  font-family: 'Amiri';
+  src: url('file:///usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Regular.ttf') format('truetype');
+}
+
+  /* Second checklist (end of article) */
+
+  .commitments {
+    margin: 2em 0 0.75em;
+    font-weight: 400;
+    letter-spacing: -0.06rem;
+    color: var(--amber-bright);
+    font-size: 1.5em;
+  }
+
+  .commitments input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 1.25em;
+    height: 1.25em;
+    background: transparent;
+    border: 2px solid var(--amber-off);
+    border-radius: 0.25em;
+    vertical-align: middle;
+    margin: 0 0.25em 0 0;
+    cursor: pointer;
+    transition: background-color 0.5s;
+  }
+
+  .commitments input[type="checkbox"]:checked {
+    background-color: var(--amber-off);
+  }
+
+  svg text { font-family: 'Ubuntu', Helvetica, Arial, sans-serif; } 
+
+/* Summary box (textbook style) */
+
+.summary-box {
+  margin: 1.5em 0;
+  padding: 1em 1.25em 0.5em;
+  background: transparent;
+  border: 1px solid var(--rule);
+  border-left: 6px solid var(--amber-off);
+  border-radius: 0.25em;
+  color: var(--fg-dim);
+  font-size: 1.2em;
+}
+.summary-box h3 {
+  margin: 0 0 0.5em;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  color: var(--amber-bright);
+}
+.summary-box ul { margin: 0; padding-left: 1.1em; }
+.summary-box li { margin-bottom: 0.6em; }
+
+  /*-- FULLSCREEN BUTTON ---*/
+
+  /* The button is a square with position:fixed. left:50% with translateX(-50%) centres it horixontally. z-index:300 puts it on top of other content, and makes the button a stacking context, so layers below can sit behind its symbol.
+  
+  ::before is the blur layer. inset:-40dvh -40dvw makes it reach past the button and out to the near the edges of the viewport, and backdrop-filter blurs whatever is behind that area.
+  
+  backdrop-filter is on the layer and not on the button itself, because an element with backdrop-filter becomes the limit of what its children can see behind them, and the layer would then have nothing of the page to blur. z-index:-2 puts it at the back. pointer-events:none stops the blurred area around the button from reacting to clicks.
+  
+  ::after is the button face, with the border and the background z-index:-1 puts it in front of the blur layer, so the blur does not soften the face. The button's background is see-through, so the blurred page shows through it. */
+
+.fullscreen-button
+{
+  position:fixed;
+  top:160px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:300;
+  width:120px;
+  height:120px;
+  box-sizing:border-box;
+  background:none;
+  border:none;
+  color: var(--all-borders);
+  padding:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+
+.fullscreen-button::before
+{
+  content:"";
+  position:absolute;
+  inset:-40dvh -40dvw;
+  z-index:-2;
+  backdrop-filter:blur(6px);
+  pointer-events:none;
+}
+
+.fullscreen-button::after
+{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  box-sizing:border-box;
+  border:2px solid var(--amber-bright);
+  border-radius:6px;
+  background-color:var(--rule);
+}
+
+  /* The display:flex above would override the hidden attribute, so hidden needs its own rule for the button to vanish when fullscreen starts (see updateFullscreenButton). */
+
+.fullscreen-button[hidden]
+{
+  display:none;
+}
+
+  /* The symbol is inline SVG drawn with currentColor, so it takes the button colour. The viewBox is 24 by 24 and the stroke scales with it. */
+
+.fullscreen-icon
+{
+  width:100px;
+  height:100px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+
+</style>
+</head>
+<body>
+
+<header class="title-block">
+  <h1>Islamic Information Science Viewpoint</h1>
+
+  <!-- The button works ok inside a container. -->
+
+    <button id="fullscreen-button" class="fullscreen-button" type="button" aria-label="Enter fullscreen">
+      <svg class="fullscreen-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>
+    </button>
+
+    <title>A journey through Surah Sad for Islamic information scientists</title>
+
+  <p class="name-and-email">By Abdullah Reed, independent Islamic writer; abdullahreed@protonmail.com.</p>
+
+  </header>
+
+  <section class="article-section">
+
+
+    <!-- ====================== PREFACE ==================== -->
+
+    <h2>Briefing</h2>
+
+    <div class="abstract">
+
+      <p>God is indeed the All-Knower and The Most Wise. He says it throughout his book. Glory be to Him.</p>
+        
+      <p>Now, in order to carry out our role as khalifa upon the earth we have to acquire sufficient knowledge and wisdom from what Our Lord has revealed, and we have to implement it.</p>
+      
+      <p>We must not fall short in our effort to discover, understand, describe, disseminate, and integrate Islamic knowledge. It is critically important that we know about information systems and really do handle them with wisdom. This is not just learning IT at university. We must find it in the Qur'an.</p>
+      
+      <p>The risk is that information is dangerous. Wrong information and misinformation can cause people to commit idol worship, disbelief, hypocrisy, and any other negligent act we can think of.</p>
+      
+      <p>Information networks, simply because they create, organise, and reorganise information, inherently carry the potential for every kind of harm and destruction. That is the catastrophe risk, and there is also slippage. Information networks are currently creating uncountable slippage.</p>
+      
+      <p>In front of God, information networks are supposed to produce dzikr. That is the primary role of information for the human race, but the information networks in place today aren't designed to do that. Potentially, they can be utilised for good deeds, and remembrance, but we have to redesign them and change how we use them.</p>
+        
+      <p>To get started, we need to understand information systems properly, which is to say, comprehensively understand their islamic and unislamic features. That means we need to understand not only their technical and operational workings, but also their spiritual and material outcomes according to Islam.</p>
+      
+      <p>We must not be casual. We have to genuinely fear that our information systems will take us far away from God.</p>
+      
+      <p>Many computation technologies were born within an environment of darkness and they carried it with them into their design, their implementation. As a result of that, they carry a drag towards the fire.</p>
+      
+      <p>The process of Islamisation is not to simply utilise them as they are and say the name of God. Redesigning and reimplementation are necessary. If we use endarkening information networks for Islamic goals, and think that it will not create gross negative impacts for us and displease our Lord, we are fooling ourselves.</p>
+      
+      <p>Most of the information systems running today came out of the sciences of the secular world, and are focused on worldly progress rather than divine service. The problem with that is that disbelievers take idols for guardians and those idols take them from the light to the darkness.</p>
+      
+      <p>Secular sciences sitting in books on the shelves of a library is one thing. They don't reach you, and you may not even know they are there. Books are not just sitting on shelves any more, though. They are live in databases now, and are tracking you down. When secular sciences are wired into applications real time in our own phones and playing a hand in our every move, it is something else. That kind of dependency affects the quality of our remembrance, and that puts everything at risk for us, both for this world and the next.</p>
+      
+      <p>Glory be to God! Let us fear Him and turn back to Him.</p>
+
+    </div>    <!--- Close abstract -->
+
+  <div class="spacer"></div>
+
+<!-- =============== INTRODUCTION ========================== -->
+
+    <h2>Introduction</h2>
+
+    <div class="summary-box">
+    <h3>What This Section Contains</h3>
+    <ul>
+      <li><b>This article</b> is part of a wider study of surahs Yaa Siin to Fussilat and sits under Islam as a religion. It talks about <b>perspective</b> and the way we need to view the <b>ruination</b> that disbelief creates.</li>
+      <li><b>The main goal</b> of this reading is to be a companion to the Qur'an, not to replace it. You are expected to learn surah Sod as you work your way through the article, and by returning to it repeatedly until you do.</li>
+      <li><b>Contemplation, or tadabbur</b>, is part of the Islamic caliphate, and must not be replaced by AI or any other system. Contemplation comes before computation.</li>
+    </ul>
+  </div>
+
+    <div class="line">
+
+      <p>This is a viewpoint. It is a look at IT from the Islamic view, which is the only view we should look at it from. That may seem difficult to some people, but we have no other legitimate choice.</p>
+      
+      <p>I wrote this as part of my investigation of how Islamic wisdom and knowledge cover the matter of information technology. It is not a standalone article. It's part of a broader investigation into what Islamic wisdom and knowledge are relevant to information science.</p>
+        
+      <p><i>The Need For A Viewing Point</i></p>
+        
+      <p>People, even Muslims, often lose perspective. We are human. Yet we need to maintain perspective. We need to zoom out and see what's really going on.</p>
+      
+      <p>Thankfully, God has highlighted the difference in perspective that disbelief creates. That difference is particularly well highlighted in surah Sod of the Qur'an, and so the surah presents us with a call to observe differences in perspectives and discuss them.</p>
+
+      <p>I want to demonstrate to you what I mean by perspective, so here is a sample from the surah. You'll have to bring your focus to the point and look at the verses in the Qur'an that it relies on. This article is not a loaf of bread. You have to work to derive the benefits, and it is especially suitable for brothers.</p>
+      
+      <p>The word <i>maa</i> is used in surah Sod to shape perspective. This maa is used to say</p>
+    </div>
+    
+    <div class="quran">
+      <div class="quran-arabic">
+      جند ما هنالك مهزوم من الاحزاب
+      </div>
+      <div class="quran-english">Another failed troop, one of many factions.
+      </div>
+    </div>
+
+    <div class="line">
+      <p>and later,</p>
+    </div>
+
+    <div class="quran">
+      <div class="quran-arabic">
+      وقليل ما هم ...
+      </div>
+      <div class="quran-english">... and how few they are.
+      </div>
+    </div>
+    
+    <div class="line">
+      This maa is a <i>harf zaa'id</i> in both places, an added particle. It generates a tone of expression. In ayah 11 it conveys belittlement, so that the army the disbelievers imagine as great is shown to us as small, and in ayah 24 it adds emphasis to the scarcity of good people that the ayah indicates. Both ask the reader to look at size with a tone of wisdom.</p>
+      
+      <p>It shrinks the mighty, but also draws attention to the few, showing us that our Lord wants to give us perspective so we can to cope with our human condition. There is a shortsightedness we tend towards, and the viewpoint of our Lord differs from the viewpoint of the crowd.</p>
+
+      <p>That example of how the verses of the Qur'an give us vision is what I mean here by the need for a viewpoint. Technologies often create pride, distortion, and false progress, and that is why, I believe, we need to obtain a visionary perspective. We need insight, and the Qur'an enables us to achieve it. Praise be to Our Lord.</p>
+      
+      </div>
+
+    <p class="line"><i>This Article</i></p>
+
+    <div class="line">
+
+      <p>My purpose with this article is actually to remind you to recite the Qur'an and take the knowledge from it directly. With my own writing, I am unable to convey the point sufficiently, but my hope is that you will take it from our Lord and thereby gain insight, God willing.</p>
+      
+      <p>So please don't just take this article as only an article, but rather, as a companion to the Qur'an. If it is to achieve its purpose, it must see you connecting to surah Sod again and again until you are comfortable with the surah. You should be so comfortable with surah Sod that you don't want to read this article any more, God willing. You should know the way tadabbur is supposed to be positioned within our caliphate, what outcomes it produces, and what destruction it prevents.</p>
+      
+      <p>If you are well connected to the wisdom and knowledge of Almighty God, the path will be clear to you, if He wills.</p>
+      
+    </div>
+    
+    <p class="line"><i>The Contents</i></p>
+
+    <div class="line">
+
+      <p>The article consists of messages and insights taken from within surah Sod, and some from outside it, and applied both theoretically and practically. I think its main benefit is in teaching us why we need <i>tadzakkur</i> and <i>tadabbur</i>, and giving us the ability to identify what happens when they are absent from a community or are corrupted, and God knows best.</p>
+      
+      <p>Let it be clearly acknowledged that the surah does not mention information systems directly, but that my application of the teachings of the surah in the article is a conscious choice to apply them in a particular way, and that that application requires interpretation. I acknowledge it. We all must respect surah Sod as God made it and not misinterpret it. Whether or not my interpretations are correct or not will one day be judged by Him. You might agree with them or you might disagree with them, but either way, I hope you'll contribute to this research by reading it critically, if you can, so that as God's khalifa we can serve Him and make the world a better place, God willing.</p>
+      
+      <p>The surah presents tadabbur to us as a duty. Think about it. Isn't tadabbur what AI is replacing? Isn't tadabbur of the Qur'an being devalued by the indexation of scholarship along secular lines and other misplaced engagements with analytics? I think so. Perhaps you are aware of other ways that tadabbur gets sidelined.</p>
+      
+      <p>There are many applications that can really benefit from this awareness, especially in computer science and data science themselves, but also in all the fields of knowledge and endeavours that utilise their services. It is a plain fact that human civilisation has already been affected by information systems, and it looks like it's going to get wilder.</p>
+
+      <p>Another fact, however, and this one is not acknowledged very often, is that the information sciences that many communities use today, coming from MIT and other instutions over the past 100 years or so, were built within an academia darkened by disbelief and heedlessness. Have they been following the guidance? No. Do they have a book of light? No.</p>
+
+    </div>
+
+    <p class="line"><i>Islamic Information Science Viewpoint</i></p>
+
+    <div class="line">
+
+      <p>For us to talk about what Islamic information sciences are, we need to view them from the Islamic viewing point. Abraham, Isaac, Jacob, David, and Solomon were strong, but the real reason they succeeded was that they were with God moment by moment. Don't take my word for it, though. The insight is from the knowledge and wisdom surah Sod imparts and I encourage you to actually take a look at it today and see for yourself, if God wills.</p>
+
+      <p>The message for us is that we must engage in contemplation before computation. Most of those prophets were nominated for being able to return to God frequently. They were <i>awwaabeen</i>. Surah Sod highlights this, and brings us the case of Job to show it in another way as well.</p>
+      
+      <p>Job had an outstanding oath. His obligation to God was never relinquished. Rather, it had to be manifested and completed through the instruction of his Lord and his obeying and carrying out what his Lord instructed him to do. God must win the relationship we have with Him. Not only can our desires get in the way, but our technologies can also drown out his calls and warnings.</p>
+    
+    </div>
+
+    <h2>Learning From The Qur'an Itself</h2></p>
+
+<div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li>The Qur'an is studied <b>surah by surah</b>, not just by gathering the verses on the topic from different surahs. <b>Islamic information science</b> (IIS) is a term that generates a research question. It is not actually a distinct body of knowledge in the Qur'an. The term must not prevent us from receiving the Qur'an in the modes that God intended.</li>
+    <li>The six surahs from Yaa Siin to Fussilat were chosen as a <b>provisional source</b> for IIS research. Further confirmation is needed, while they seem to be yielding results.</li>
+  </ul>
+</div>
+
+    <div class="line">
+
+      <p>Well, dear brothers and sisters, the purpose of this essay is to turn you to reading and understanding surah Sod of the Qur'an, not just hear about it in English, so please be true to your duty to God Almighty, God willing.</p>
+
+      <p>Furthermore, it is best that I mention something about methodology. I study the Qur'an surah by surah. I've researched a number of Islamic sciences during the past decade and found that a topical approach doesn't provide us with the depth we need unless the analysis is surah by surah rather than ayah by ayah.</p>
+      
+      <p>You may ask, "Well then why even use a topical name like Islamic information science in the first place?". My answer is that using a topical definition like "Islamic information science" is not itself wrong, but it is only a research question. It should not stop us from receiving and digesting the Qur'an the way God intended, which I believe is surah by surah. I also believe in the Qur'an as a whole unit with order in it, a whole book, and not just a group of surahs. That is why I chose to research a sequence of surahs, Yaa Siin to Fussilat, as a source, rather than a disconnected list of surahs.</p>
+          
+      <p>The IT problem seems so big, so universal for humanity, and so harmful, that grouping "verses related to the topic" rather than analysing whole surahs seemed inappropriate. While I acknowledge that all the surahs of the Qur'an are valid for any research topic, and so for Islamic information science it is not only the six I have targeted that are relevant, it seems to me that they contain some appropriate guidance for this problem. To select that set of six, I did not conduct a comprehensive survey. Indeed, I may even be wrong about them, yet it is a starting point for me and it seems to be working. God knows best, brothers and sisters.</p>
+
+    </div>
+
+  </section>
+
+    <section class="article-section">
+
+      <h2>Very Different Perspectives</h2>
+
+      <div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li>The disbelievers use the word <b>this</b> to frame the messenger as false. Later in the surah it is used for presence, with the word <b>this is a reminder</b>, and in another section it is used in Paradise by the believers <b>to express their blessed state</b>.</li>
+    <li>Solomon's horses show that <b>immersion</b> in the world's delights affects perspective, and the soul forgets the Day of Resurrection. Similarly, software designers and engineers write features into digital experiences that affect us and immerse us. At massive scale, that affectation and distortion becomes <b>terribly ruinous</b>.</li>
+  </ul>
+</div>
+
+    <div class="line">
+      <p>In order to facilitate our own enlightenment, the state in which we gain insight through guidance and reject darkness, we have to engage with the techniques that God uses in his book. In surah Sod, one of them is the use of the word</p>
+    </div>
+
+    <div class="quran">
+      <div class="quran-arabic">هذا</div>
+      <div class="quran-english">this</div>
+    </div>
+
+    <div class="line">
+      <p>The way He has done it is a great blessing.</p>
+      
+      <p>Almighty God uses the word <i>this</i> in surah Sod of the Qur'an to show that people have different viewpoints. It may seem like just a simple word, but the use of it is something I find amazing.</p>
+
+      <p>It appears in two passages within the surah, more than a dozen times altogether, and although I cannot do justice to the beauty of the Qur'an, I will mention where those two passages are. From aayah four to ayah seven of the surah, <i>this</i> is used five times as the disbelievers frame the work of the messenger as false.</p>
+      
+      <p>I encourage you, again, I know, to get your Qur'an out and try to observe the effect. It's important to hear the recitation because Our Lord uses the words with miraculous effects. What I believe is intended by the use of "this" in surah Sod is to show us, the readers of the Qur'an, in a powerful way, how the perspective from which people view a situation varies.</p>
+
+      <p>In the middle of the surah, the story of Solomon is related. Solomon has very fine horses displayed to him and because of it, he drops his remembrance of his Lord. Then he realises, turns back to God, and supplicates Him. Following that story, and after the mentions of the other prophets in the surah, we are presented with</p>
+      </div>
+
+    <div class="quran">
+      <div class="quran-arabic"> هذا ذكر</div>
+      <div class="quran-english">This is a reminder.</div>
+    </div>
+
+      <div class="line">
+        <p>In another ayah, our Lord grabs our attention with</p>
+      </div>
+      
+    <div class="quran">
+      <div class="quran-arabic">هذا</div>
+      <div class="quran-english">this</div>
+    </div>    
+      
+    <div class="line">
+      <p>just the word by itself, at the start of the ayah, meaning <i>This is how it is</i>. It is a perspective difference that we, as believers, need to understand because digital experiences are affecting our ability to maintain perspective.</p>
+
+      <p>Now, this perspective issue is particularly relevant to the experience of abstracted and virtual worlds. One big one I know of is the internet. Another is operating systems, which are a particular organised virtualisation of information. An even more radical abstraction is virtual reality, and I consider it prohibited. Games are all about abstraction.</p>
+      
+      <p>Not all IT systems are employed to float another another world, though. Some computer applications are grounded and useful. When IT is used for moderate engineering or arithmetic it's a reasonable application, and it doesn't create the same level of distortion as digital media or the internet. I believe that in general, computation always creates some distortion, but that some applications are not as grossly distorted as others.</p>
+
+      <p>In any case, while the viral video experts may know how to grab attention, our Lord knows how to grab it back. Glory be to Him! <i>This</i> is a reminder. It is easy to acknowledge the risks of computing and media, but I haven't stated clearly enough is the real value of information systems. I believe they must help us to do good deeds, repent, and remember The Day of Reckoning.</p>
+      
+      <p>Coded apps and websites are high technology objects that create experiences. A game is an experience. A video is a man-made object that gives us visual experiences, and they are not all reflections of reality. Videos mix fantasy and reality very easily these days, and we are expected to say nothing about that. Yet, a lot of it is evil, and we must say it's evil.</p>
+      
+      <p>These high tech items, unlike horses and birds, have unbalanced user experience features that software engineers write into them. They are just human creators, though, and those features are intended to affect us in some way that accords with the will of the developers and the standards they accept.</p>
+      
+      <p>The features include assymetric exchanges, various control knobs, AI suggestions, rewards, hooks, loops, subscriptions, and sometimes even AI-generated images and voices. AI strategic design, and I don't mean front end works but back end logic, is also more likely to appear in digital products than, say, in other areas of civilisation like the cooking, the transport services, or the architecture we engage with. Brothers and sisters, we must acknowledge it. A lot of it is evil.</p>
+      
+      <p>As objects that engage our senses, we have to experience digitised and computerised phenomena from some perspective, and it is supposed to be as a good slave of God. Do they enable us to do that? What if a digital social networking system, running algorithms and feeding ad revenues, moves you forward? What if it pushes you into a confident smile, regular posts, and 20,000 followers, but it doesn't let you do da'wah and keep that following? Does that make you a good slave of God? No. It does not! According to surah Fussilat of the Qur'an, good slaves of God use their voice to give da'wah.</p>
+        
+      <p>Yet the problem is bigger than that. The fact is that we have to experience every object from one perspective or another, not only hi-tech objects. Hi-tech objects just happen to be a corner where the problem of distortion has reached the limit of what Islam permits, and exceeded it, but the need for a viewpoint holds true for our whole stream of thoughts and actions, not only our digital experiences.</p>
+      
+      <p>Digital life has actually been transforming us quite significantly for the past half a century.</p>
+      
+      <p>Tech has taken up a place in human history well before we've understood it. We have not gotten it under control. If we could determine the centre of gravity of information technology industries and predict its trajectory, what would that trajectory look like?</p>
+      
+      <p>I feel that the current trajectory of the centre of gravity of IT is a big ugly crash and punishment in the next world. I've taken steps to reposition and I hope you will too. There are ways to exit the mainstream and avoid that trajectory, brothers and sisters in Islam, and I urge you to pursue them.</p>
+      
+      <p>While some IT is very useful, some of it is very wrong. Mass distortion is</p>
+</div>
+
+    <div class="quran">
+      <div class="quran-arabic">الفساد</div>
+      <div class="quran-english">ruination</div>
+    </div>
+
+    <div class="line">
+      <p>It is like drugs, nuclear weapons, street brutality, or the wilful destruction of crops and livestock. It's outside our path. Seek refuge with God.</p>
+        
+      <p>Solomon was a great slave,</p>
+    </div>
+
+    <div class="quran">
+      <div class="quran-arabic">نعم العبد</div>
+      <div class="quran-english">a great slave</div>
+    </div>
+
+    <div class="line">
+      <p>He experienced those fine horses from the perspective of a true slave of God. His perspective was informed, he had enough information to know the situation well, but he had to correct himself because he was overwhelmed. So one of the biggest issues we face is immersive experiences. Sports, movies, and hobbies can all take people away from the remembrance of God, but technology allows it go to another level of immersion.</p>
+
+      <p>Like it or not, the soul experiences something different when immersed in an activity. Like it or not, it often forgets The Day of Resurrection. This doesn't only happen through stimulation any more, but it happens through using the technology in specific ways. Email marketing, lock in, manipulative timings, freemium tiers, leaderboards, analytics, avatars, and so on. It's real.</p>
+      
+      <p>Graduates are learning how to create this immersion in universities in California and around the world. Programming enthusiasts with lower budgets copy code from websites, get it from Github, where its legal, and learn from their own creativity. God is the only One who can save us from what human hands may create!</p>
+
+      <p>Creation is now overpromoted. Content creation. You are told you can create your own dream, because the digital world makes it possible. Brothers and sisters, human hands did not even create the harvests we eat. We eat them, we thank God, and it is worship. Our Lord tells us this in surah Yaa Siin.</p>
+
+    <div class="quran">
+      <div class="quran-english">In The Name of God, The Most Merciful, The Especially Merciful
+        <br><br>There is a sign for them in the dead earth: We give it life, producing grain from it for them to eat.
+        <br>And We have placed in it gardens of palm trees and grapevines, and caused springs to gush forth in it,
+        <br>so that they may eat from its fruit, which they had no hand in making. Will they not then give thanks?
+      </div>
+    </div>      
+      
+      <p>Our responses to human creation can not be the same. The work we put in to create digital life is not the same. It's not like watering the crops. It's not as real, not as divine, and not as easily invested with good. The things we create ourselves with web development technology are not feeding our souls like we imagine they do, and they can't. We wish they would, but they rarely do.</p>
+      
+      <p>What is doomscrolling? What is posting into the abyss? What is binging on videos? What is online scamming? What are they but manifestations of transgression that virtual worlds and virtual living are currently unable to predict or control? What are they but a sign of the imbalance of darkness inherent in virtuality itself? Remember, I don't think all IT is bad, I think what is going on right now is bad. I believe in Islamic IT. Without it, we will suffer from a lot of major sins. Goodness is our way. Goodness, fairness, kindness, compassion, and a moderate ummah.</p>
+
+      <p>Technology is not supposed to be evil. It is absolutely a double-edged sword, though. It can be used for good or for evil, so we need to understand and define the risks properly, God willing.</p>
+
+    </div>
+
+  </section>
+
+  <div class="checklist">
+
+    <label>Now answer this question honestly, remembering that God Almighty, who owns us, and to whom we will return, and who is going to judge us, and who has the power to punish us forever, revealed the Qur'an and commanded us to read it.<br><br></label>
+    
+    <label><input type="checkbox">I have read the surah itself enough to justify spending more time on this essay.<br><br></label>
+
+    <label>Next, think about what you are doing to get closer to the source, the Arabic Qur'an.<br><br></label>
+    
+    <label><input type="checkbox"> I know all the Arabic words in the surah.</label><br>
+
+    <span style="font-weight:700;">OR</span><br>
+
+    <label><input type="checkbox"> I have looked up another Arabic word since last time.</label><br>
+
+    <span style="font-weight:700;">OR</span><br>
+
+    <label><input type="checkbox"> I have a good excuse that I genuinely believe will be pleasing to my Lord.</label><br>
+
+    <div class="words-panel">
+      <div class="words-clip">
+        <div class="words-box">
+          <div class="checklist words-item">time to escape<span class="words-arabic" lang="ar" dir="rtl">حِينَ مَنَاصٍ</span></div>
+          <div class="checklist words-item">This is just a scheme for power<span class="words-arabic" lang="ar" dir="rtl">إِنَّ هَٰذَا لَشَيْءٌ يُرَادُ</span></div>
+          <div class="checklist words-item">And others bound together in chains.<span class="words-arabic" lang="ar" dir="rtl">وَآخَرِينَ مُقَرَّنِينَ فِي الْأَصْفَادِ</span></div>
+          <div class="checklist words-item">a bundle of grass<span class="words-arabic" lang="ar" dir="rtl">ضِغْثًا</span></div>
+          <div class="checklist words-item">and do not break your oath<span class="words-arabic" lang="ar" dir="rtl">وَلَا تَحْنَثْ</span></div>
+          <div class="checklist words-item">end<span class="words-arabic" lang="ar" dir="rtl">نَفَادٍ</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>    <!--- Close checklist. -->
+
+  <section class="article-section">
+
+  <div class="spacer"></div>
+
+
+
+<!--- ================== FIRST BODY SECTION  ============== -->
+
+  <h3 style="color:#dd1100; border-top:solid 20px #dd1100;">POLISHING REQUIRED FROM HERE DOWN</h3>
+
+
+  <h2>Purposelessness</h2>
+
+  <div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li><b>Purposelessness:</b> God denounces and prohibits it, yet it is a common base of engineering sciences.</li>
+    <li><b>Abstraction:</b> Booleans, bits and logical operators reduce the richness of information and can misrepresent cosmic order. Simple arithmetic does not.</li>
+    <li><b>Purposefulness:</b> Contemplation of God's signs, with worship and good deeds, leads to judgement in truth, following the way of the prophets.</li>
+  </ul>
+</div>
+
+  <div class="line">
+
+      <p>Precise cosmic order is the base that believers work from. On the other hand, assuming purposelessness is a common base for engineering sciences, and it's a major problem because it misguides.</p>
+      
+      <p>Tolerating the idea of purposelessness or remaining silent about the infusion of purposelessness in mathematics and engineering is wrong, misguided, and a cause of evil outcomes. We are not to tolerate any assumption of purposelessness.</p>
+        
+      <p>Purposelessness is opposed by the certainty of The Qur'an told to us at its outset in surah Al-Baqarah and the advantageous footing of faith mentioned in surah Yunus.
+        
+      <p>It is opposed by the foundational need of gratitude that the path of The Praiseworthy requires, mentioned in surah As-Sabaa, the expanding nature of bounty explained in surah Al-Faatir, the creative power of God and his mercy in sending the messengers that is revealed to us in Yaa Siin, the creation of rows for recitation and delivery of the reminder that we are told about in surah As-Sooffaat, and the necessary predisposition of repentance and remembrance that is shown in surah Sod.</p>
+        
+      <p>It is opposed by the trajectories and the future outcomes that our present-day abstractions generate, which we can learn about in Az-Zumar. Purposelessness is opposed by Islam, but computing is abstract, and by its very nature it carries a lot of purposelessness in the abstractions it requires.</p>
+      
+      <p>The mistake of allowing purposelessness into human thought and action is declared and denounced in ayah 27 of surah Sod. Glory be to God! He is free from the assumption of purposelessness. He says "We did not create the sky and the earth and what is between them without purpose. That is the assumption of those who disbelieve. So woe to those who disbelieve for the fire".</p>
+
+      <p>In fact, brothers and sisters, "the disbelievers are in pride and opposition". We know this from ayah 2 of surah Sod. They are in opposition to God and the way that He, Most Exalted, projects and creates order.</p>
+      
+    </div>
+
+    <p class="line"><i>Partial And Indirect Purposelessness</i></p>
+
+    <div class="line">
+
+      <p>Brothers and sisters, let's not be deluded. We need to acknowledge that the sciences that today's computing were built from were born in the darkness of a renaissance world without an organising god, and that the charge of godless science includes thousands of books of mathematical theories and their so-called proofs.</p>
+      
+      <p>Here's just a small example of that misguidance. Are booleans, bits, or logical operators really representative of how the world works? No. They're not. While mathematical ideas don't directly oppose a basic belief in God, once they are used continuously and massively for modelling, they misrepresent what belief in God entails because they misrepresent cosmic order.</p>
+      
+      <p>By the way, basic arithmetic and simple calculation doesn't have this problem. It doesn't misrepresent the significance of things. Calculating the area of a single hectare of land is a simple calculation, and although it is in reality always a slight misrepresentation of the true size of the piece of land, that doesn't matter too much. Two parties who transfer the ownership can even agree to accept the errors that they presume to be involved, be done with it, and leave the rest to God. It is mass dependence on computation that creates the misalignment problem.</p>
+
+      <p>What's the difference? I don't know yet. Hey! I don't know everything! I think it's in the size and style of abstraction, though, and how much it challenges our dzikr. God knows best, and God knows everything.</p>
+      
+      <p>God doesn't reduce information to ones and zeros in order to bring growth out of the pit of an apricot, or in order to bring out the dawn, or to bring humankind out of the earth at resurrection. He is Al-Faaliq, Al-Khaaliq, Al-Musowir. He creates what He wills. He gives life, He causes death. He knows the traces of everything running forward and what is left behind. He is the Lord of Emergence.</p>
+      
+      <p>Our Lord is The Almighty, The All-Knower, who built the seven Heavens in two days. He made the night and the day signs for us. He swears by the winds, by the angels, by the distributors that deliver his order and those that deliver his messages. He swears by his own network, brothers and sisters. He has already sworn by it. It's up to us to acknowledge that and to fear Him.</p>
+      
+      <p>Simply put, logical operators and mathematics reduce the richness of information and distance it from reality. Now take a look at your computer, and know that the information technology in it is built on those foundations. That is why computer science is now manifesting frightening waves of amplified darkness.</p>
+      
+      <p>The majority of the philosophers of secular Europe, the people who wrote the mathematical theories that underlie computing, didn't genuinely worry about God or Judgement Day accountability, and nor did the people who built computers using those theories, and nor do the tech billionaires. They don't care. They are part of the pride and opposition.</p>
+      
+      <p>So, the thesis that the surah gives us is that genuine contemplation of the signs of God, together with our worship and good deeds, is the remedy that removes overreliance on anything, whether its information technology, money, power, life itself, or anything. It counters datafication and can enable us to truly overcome all the risks and misguidance associated with the technical revolution that we, as a race, are experiencing.</p>
+      
+      <p>In order to do that, contemplation must lead to good judgement, as our mission requires judges who judge in truth like David did. God made David a caliph on the earth and commanded him to judge between people in truth, and for that he also needed to be constant in his return to God and his remembrance. The details of how it works are in the short stories of the prophets found in the surah and it is also taught to us in the long surahs of the Qur'an in other ways. The stories in surah Sod deliver the message that great dzikr is more important than great power.</p>
+
+      <p>The drift towards what is easy is a persistent civilisational issue. Even mainstream Islamic education and scholarship continually drift away from tadabbur. This seems to be due to heedlessness, traditionalism, and weak approaches to researching and applying knowledge, but of course, it is actually an eternal challenge that always has and always will manifest in a variety of ways.</p>
+      
+    </div>
+
+<div class="spacer"></div>
+
+
+<!--- ================== SECOND BODY SECTION  ============== -->
+
+<h2>Information Systems Guidance From Surah Sod<br>Part 1</h2>
+  
+  <div class="summary-box">
+    <h3>What This Section Contains</h3>
+    <ul>
+      <li><b>Trust:</b> Large man-made information systems can generate a presumption of trust. That trust will mislead and bring failure wherever God does not authorise the system that produces it.</li>
+      <li><b>Hazards:</b> Systems that mimic the human brain without a heart or soul are often toxic and some should be rejected.</li>
+    </ul>
+  </div>
+
+    <div class="line">
+
+      <p>Firstly, let me remind you that this article takes from the divine word, surah Sod in particular, and interprets the lessons God has given us in it in a way that is intended to address problems that are seen in the world today. The article does not take a plain view. So, with that said, it is important to remain aware of the wider teachings of Islam as you read, and be willing to think critically if you find mistakes. On top of that, I hope you'll be willing to contribute your comments to this work so that it can improve, God willing. My email address is at the top of the article. Now to the information systems lessons. I recommend you pray for your own guidance.</p>
+      
+      <p>Praise be to God!  Surah Sod exposes some major issues for us, particularly for information systems that are large enough to generate a presumption of trust. Large information networks will mislead and bring failure unless they are authorised by God and engaged in his service. That is guidance for us. You need to get this. Dedicated recitation of the surah will do the work, God willing, and you will become protected. If God wills, your knowledge and faith will keep you safe and you'll be able to support other Muslims trying to escape the matrix.</p>
+
+      <p>The disbelievers' dismissive framing of the messenger depends on a presumption that the establishment's view is right. It presumes trust and shared perspective. It's more than opinionated, it's narration. When the heads of a community tell their people "This guy is a sorcerer and a big liar", it narrates an opinion to the followers. We must not condone it, and in fact we are opposed to it. So how do we handle it? Rather than engage with it in a way that would drain us, we are called to remember the prophets who turned back to God frequently and were stewards of the earth and were among the best of mankind. The inspiration we get from their examples will direct our energy into worship rather than antagonism, God willing.</p>
+
+      <p>So, taking that advice, my purpose here is not to bring up a set of teachings from communications textbooks so that you can hear what sponsored academics have said about the matter. It is to get you to know one surah well, surah Sod, and then be able recite it more fluently and with more understanding.</p>
+
+      <p>So, whatever textbooks say, and whether it is right or wrong, it is not the focus of my discussion in this article. Turning back to God, and contemplating the Qur'an, and directing your soul to the service of God, is what actually matters.</p>
+
+      <p>This point about wrongly placed trust is more pertinent to media systems, especially social media. They generate trust through new reports. Do you think any of the prophets would have been glued to social media metrics the way people are today? No, they were focused on delivering the warning and obeying their Lord. Trust is placed in God, not the masses. Knowing the signs of God leads to greater certainty, wisdom, and understanding of humanity. So one of the risks of information systems that are used for social engineering is the misappropriation of trust.</p>
+
+      </div>
+
+    <p class="line"><i>Hazards of Unislamic Information Systems</i></p>
+  
+    <div class="line">
+        
+      <p>Why do information systems that are not Islamic cause harm? God asks: "Shall We treat those who believe and make things work like those who cause ruin in the earth"? Non-islamic information systems do a lot of harm, but the technical capacity for computer technology is not itself the root source of the harm. Rather, it's hard to control, it easily amplifies evil and harm, and it is overdone. We already have more computing power than we need.</p>
+      
+      <p>Think abou it. We could build cars that go 200 kilometres per hour, but they wouldn't handle windy roads or narrow highways. We don't need it. Even 60 kilometres per hour is too much in some residential and commercial areas. The point is that speed isn't everything, and nor is power.</p>
+      
+      <p>So, reflecting on why information systems often cause harm, what about information systems that mimic the way a human brain works, while they have no heart or soul?</p>
+      
+      <p>It's terrible. As a series of heartless machines, a computer system amplifies both the evil of evil users and the good of good users. So, we need selectivity, monitoring, and control. In comparison, livestock animals have a heart. They take input from God through fitrah and creation, and can interact with the believers, the stewards of the earth, and so once their heart is aligned with a good Muslim shepherd, they will not do evil, God willing.</p>
+      
+      <p>Now I want to distinguish between ordinary machines and those that mimic human behaviour, like AI. Plain calculation machines and mechanical devices are often quite neutral. On the other hand, systems that <i>mimic human behaviour</i> are not neutral, because:</p>
+      </div>
+
+      <div class="quran-english">
+      while they are humanlike, and therefore engage our own hearts, they were not created by God and are not upon the divine fitrah. I believe that corrupts our hearts.
+      </div>
+
+      <div class="line">
+      
+      <p>Non human systems that mimic human behavioiur, such as humanoid robots and chatbots that build relationships, should be banned, in my opinion. We need to ensure that the machines we use always look and function like machines.</p>
+      
+      <p>To continue with the question, "Why do information systems that are not Islamic cause harm?", let's consider if it's because they can calculate better than we can? I don't think so. Calculation is not intrisically bad, so it's not that.</p>
+      
+      <p>Is it because they are designed with wrong nodulation and interconnectivity? Yes, sometimes. It is definitely an issue. At present, the internet, in particular, is pathologically nodulated and in need of redesigning.</p>
+      
+      <p>There is also the problem of content creation, although it is more of a cultural issue than a technical one. An information feed without remembrance is like ice cream without a bowl - appealing but annoying, hard to hold, failing against time, failing against the heat of the day, and corruptible. It even fails against water, and newspapers and computers do too. If information without dzikr is ice cream, information with dzikr is like dates. They can be in the hand without a bowl. They do not lose against time. They age well if dry, but can also combine with water to make a beautiful drink.</p>
+
+    </div>
+
+  <h2>Information Systems Guidance From Surah Sod<br>Part 2</h2>
+
+  <div class="summary-box">
+    <h3>What This Section Contains</h3>
+    <ul>
+      <li><b>AI:</b> Generative AI output is degraded, unreliable, and biased.</li>
+      <li><b>Humility:</b> Ayyuub's single oath shows that attention to our relationship with God outweighs volume of data. David and Solomon did not keep armies of data scientists.</li>
+      <li><b>Heedlessness:</b> Unproductive searching is the opposite of the certainty God offers. God's wisdom must be hardwired into searches and queries. Trusting un-Islamic systems can make us hypocrites.</li>
+    </ul>
+  </div>
+
+    <p class="line"><i>Pride of AI Information Systems</i></p>
+
+    <div class="line">
+
+      <p>Generative AI output is a perfect example of information that is degraded, biased, and lacks the attributes of information that we really need. It may appear to carry enriched information, but in fact, it doesn't do so unless <i>we</i> train it endlessly, <i>we</i> monitor it, <i>we</i> filter it, <i>we</i> repackage the output, and <i>we</i> pay a lot for it in resources. Its benefits may actually outweigh its harms. God knows best.</p>
+
+      <p>While some AI applications can be beneficial, the majority are not, and it doesn't give da'wah, which a reflection of falsehood. Isn't AI propagating the pride and opposition to God of the disbelievers?</p>
+      
+      <p>If you use AI, do it on your terms. Don't engage with the bot the way it has been programmed to engage. Submit it to the exact task you need done. Make it work like a jinn from the jinn that worked for Solomon. It's a computer, not a jinn, I know. I'm not saying to make it a jinn, but make it work without deviating from the command of God. It should what a servant of God commands it to do, or else that opposition and pride will interrupt yor service of The Creator.</p>
+      
+      <p>This is caused by problems that come with AI. There's a mismatch between the information set, the training set, and reality, and so it is misleading and harmful. The output is wrong and misguiding, and it has already caused a lot of unnecessary death and destruction. Glory be to God.</p>
+
+    </div>
+
+  <p class="line"><i>Humility of Prophetic Information Systems</i></p>
+
+  <p class="line">Ayyuub's case is presented to us in surah Sod and it is in contrast to the pride of disbelief. In surah Sod, his issue was a single issue that persisted and eventually blew up into focus even after it had fone away. It wasn't a million data points, or even a thousand. It was one issue. It was an oath he had made. God pressed him to fulfill that oath in one way or another. The volume of information was tiny, just one issue, but it was something impassable. That is because it was an oath. If considered as data, an oath may seem to have small volume, but as an act by a servant in front of his master, it has great significance.</p>
+  
+  <p class="line">God made Job act with humility in order to avoid breaking his oath. He was already frequently turning back to God, and so now he turned back to God over this issue that needed to be redressed. It tells us that paying attention to our relationship with our Lord is wise, as it is from God's wisdom, and that viewing vast bundles of data is something else.</p>
+  
+  <p class="line">When AI is generalised or humanised, or both, it is trying to do things it simply can't handle, and its high rate of hallucination is the proof. It produces a stupor. It ends up dehumanising us because hand over trust and resources to this system that is frequently hallucinating. We, mankind, become a creature that is too lazy to remember God. We have already turned to the world we can see, to arts, sports, and overstimulation from food, and now we turn to AI summaries.</p>
+  
+  <p class="line">No. Mankind needs effective remembrance more than data. David and Solomon ruled a great kingdom for God but they did not maintain an army of data scientists. They built ancient Israel to glory with systems that God gave them power over. They were given some power over birds and winds, and some spiritual power over mountains. They didn't try to do it with degraded data systems like modern Israel is trying to.</p>
+  
+  <p class="line"><i>Heedlessness of Secularised Information Systems</i></p>
+  
+  <p class="line">The humble prophets were frequent in their return to God. Google is an example of the opposite. Its name gives it away. The term "googling" suggests fumbling around looking for something, which is the opposite of what David and Solomon were doing. Compare that with knowing something with certainty because God reveals to you what you are to do. Indeed, He has revealed to mankind, "We will show them our signs until they know this is true".</p>
+    
+    <p class="line">Google searching now engages fundamentally corrupt and degraded algorithms to solve queries. Surah Sod's stories tell us the opposite: that you will solve big information problems when God grants you the solution. It doesn't mean there should not be any computerised searching. It means that as servants of our Lord, we need to hardwire God's wisdom into our searches and queries. This should be a warning to us. Trusting in unislamic information systems can make us hypocrites. God commands us to put our trust in Him and declares to us that He is sufficient for us as a trustee. Glory be to Him! Yet with silicon valley running back end services in almost all Muslim communities that are information technology capable, God willing we have to make changes.</p>
+
+  <h2>Information Systems Guidance From Surah Sod<br>Part 3</h2>
+
+  <div class="summary-box">
+    <h3>What This Section Contains</h3>
+    <ul>
+      <li><b>Features:</b> Information must relate to the fitrah, and dzikr matters more than content. Engagement must be worship, and must produce islah, not fasaad.</li>
+      <li><b>Insight and enlightenment:</b> Insight is preferable to opacity. The oath "By the Qur'an, full of reminding", implies dzikr for the human heart.</li>
+    </ul>
+  </div>
+
+  <p class="line"><i>Features of Islamic Information Systems</i></p>
+
+    <div class="line">
+
+      <p>I said earlier that a corrupt information system is like scooped ice cream literally sitting in your hands, while an Islamic information system is like dates in your hand, but analogies aside, let's try to understand the <i>'uluum</i> of information.</p>
+      
+      <p>Where do we anchor? The information technology actually operating in the world today is massive. Folks, trying to understand it all without taking guidance as a starting point would be like entering an endless maze with no strategy. We need Islamic anchors. Islamic sciences that are derived from the Qur'an are what are needed.</p>
+      
+      <p>Truth is an Islamic anchor. The word 'haqq' comes in surah Sod as the goal of judgement for David's work and part of his test. Are you able to maintain truth in your information system applications? If not, can the issue be resolved with tweaks and rebuilds, or should you modify your environment somehow ? The question is not only you, but the output of the system.</p>
+      <p>Truth is an Islamic anchor. God says in another part of the Qur'an:</p>
+    </div>
+
+    <div class="quran">
+      <div class="quran-arabic">قل جاء الحق و ما يبدئ الباطل و ما يعيد</div>
+      <div class="quran-english">Say: Truth has come, and falsehood cannot begin anything, nor repeat anything.</div>
+    </div>
+
+      
+    <div class="line">        
+      <p>The word 'haqq' comes in surah Sod as a trait of David's works of judgement, and as part of his test.</p>
+      
+      <p>Now think about the systems you use? Are you able to maintain truth in your information system applications? If not, can a lack of truth in your work be resolved with tweaks and rebuilds, or can you modify your whole environment to make it carry the truth? If not, will you need to migrate? This question is not only about you, but also the output of the systems you use.</p>
+
+      <p>Fitrah is a good Islamic anchor. The word 'fitrah' itself doesn't appear in surah Sod, so I am going outside the surah here and I will not elaborate on it in this article. We should study fitrah, yes, but in this workshop I can't cover it beyond what the next paragaph says. Well, can we observe information systems from the viewpoint of fitrah? Yes we can and yes we should. It is an essential test of an Islamic activity. I've kept it in here <b>because</b> it's essential, and because it can help us rate the gaps that our information systems suffer when scored across other anchors. So what is happening to fitrah in a human-to-information-system interface?</p>
+      
+      <p>In a living creature, information must be related to the spiritual needs of that creature, its fitrah. Trees and animals do this. For a human being, it goes further. It means the dzikr of anything is more important than the content. Livestock management is good training for this. Surah Yaa Siin tells us that livestock train us in gratitude even though we are their masters. Worship is almost built into a livestock system. For believers, it <i>is</i> built in.</p>
+      
+      <p>Another Islamic anchor is worship. This is one is very present in surah Sod. The prophets are all worshippers. Not only are they worshippers, but great worshippers. <i>Ni'ma l 'abd</i> means "What a worshipper". They are <i>'ibaad</i>. Brothers and sisters in Islam, our engagement with information must be worship.</p>
+      
+      <p>What kind of worship is it? If it is not formal worship, such as pilgrimage, then what kind of worship? For the user, the engagement with the system must produce <i>islah</i>, not <i>fasaad</i>.</p>
+        
+      <p>So the engineers, creators, system administrators and technical managers must realise that if their information is not actually packaged as worship, it might not generate worship, and it depends on the context. Within a closed system, a community of faithful people who can encourage each other to remember God and be effective in doing so, there is a hope that information can be used islamically. For internal documents and data, there is always an opportunity for the users and providers of information to be aware of one another's goals and to agree to certain Islamic formats and standards for their information systems.</p>
+      
+      <p>The internet is another thing altogether. The ummah requires a clearer understanding of it and a solid set of Islamic principles that govern engagement with it. I think a rigorously strategic approach is required, unless the internet itself becomes an Islamic information system, which seems unlikely for a while, and God knows best.</p>
+        
+      <p>Master systems, that is systems that control or redirect other systems, are particularly problematic, and by this I mean browsers, platforms, protocols, and programming languages. Even the design of hardware needs to be considered in the light of Islamic guidance, especially computer processors. Is binary the wisest form of data serialisation? God says "Will they not contemplate the Qur'an?"</p>
+
+      <p>All of this is so that the hearts may be in the state of remembrance while they are engaging with the information system. If they are not, the thoughts and actions of the users will corrupt the system and the output is unlikely to produce an approach to God.</p>
+      
+      <p>The next anchor is islah. This is also present in surah Sod. <i>Fasaad</i> or <i>islah</i>? If fasaad creeps in, truth may appear as falsehood, what's yours may become mine, and if it continues, then sooner or later, war will be peace.</p>
+      
+      <p>You may say that such things have already happened. Some ruin has come from IT already. I certainly believe so. Can you see that such things will keep happening unless we make changes? Glory be to God.</p>
+
+      <p>Real information, valid Islamic information, is not only truthful, but it is richer at all levels. It is truthful, aligned with divine nature, provides the operators acts of worship, and makes things right. So, whatever your work, whether it is teaching information theory, or it is system management, software design, user documentation, or data operations themselves, an Islamic chunk of information has direction, timing, and accountability built into it, not just facts, and certainly not just probabilities.</p>
+  
+    </div>
+
+  <p class="line"><i>Insightfulness of Islamised Information Systems</i></p>
+
+  <p class="line">Insight is needed. Not only into the search criteria, but the algorithm as well. Opacity is a problem. Insight vs opacity. Which one is better? Abraham knew what he had to do. Jacob was helped by God to stay in his remembrance. They were men of strenght and insight. Glorified is God! That wisdom is part of the wisdom of the prophetic view of information systems.</p>
+ 
+  <p class="line">Now, God willing, take a contemplative look at what the first verse of surah Sad is saying. "By The Qur'an, full of reminding". That is higher than data. In computer science studies, they might call it metadata, but it's more than metadata. It's more than a 'metapoint' over other data points. It comes to us like a seed that can grow into a majestic tree. Yet it's language, not something biological.</p>
+  
+  <p class="line"><i>Enlightenment of Islamised Information Systems</i></p>
+
+  <p class="line">Like all the aayaat of the Glorious Qur'an, ayah 1 of surah Sod is an aayah of God that has been measured to reach to the appropriate depth. That measure is the need of the human soul. God says, "By The Qur'an, full of reminding". It carries dzikr, not data. It is for a human heart, not for a server. It isn't markup language, assembly language, or even regular language. It's the word of God. It carries the light.</p>
+  
+  <p class="line">Dzikr is the remembrance of God. It requires contemplation, not reduction to binary code. So let us separate these things well in our knowledge of information systems. Our God is The Enricher, Al-Mughnii. His book enriches both language and knowledge, and indirctly, information. While man-made systems degrade them, divine systems enrich them. Glory be to God. Let us not become further degraded.</p>
+  
+  <p class="line">Let us not end up in the fire arguing with one another and cursing one another, which is the trajectory for people who remain in darkness.</p>
+
+
+
+
+
+
+  <!--- ================== THIRD BODY SECTION  ============== -->
+
+<h2>David and the Two Litigants: Good Judgement is An Output</h2>
+
+<div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li><b>Monopolisation:</b> It is a failure of accountable management and governance.</li>
+    <li><b>Story:</b> Ninety-nine ewes against one was a test of David's authority and responsible judgement.</li>
+    <li><b>Complicity:</b> Leaders, judges and proprietors are complicit when they keep power but refuse its oversight and other obligations, and automation does not remove responsibility.</li>
+    <li><b>Remedy:</b> Remembrance, return to God, and true accountability, not just financial accounting.</li>
+  </ul>
+</div>
+
+<p class="line">Now let's follow the surah and turn the talk to monopolisation to get perspective on what the tech titans have been doing. Remember, David was a man of strength, yet God made him a judge. That is what the kingdom of Israel needed, and it tells us that it is what the information systems need now.</p>
+
+   <p class="line"><i>The Problem</i></p>
+
+  <p class="line">Where is it? Where are the regulators, judges, and leaders who can say no to the power concentrated in tech? Trump gave Elon Musk a contract to make the US government "more efficent" by reducing charitable services. Trump didn't have the strength to judge the matter in truth. God said to David that He had made him a khalifa on the earth and that he was to judge between people with truth.</p>
+
+<p class="line">So look at monopolisation as a failure of accountable management, and as a failure of accountable governance. While it was the management of the herd in the surah, today it is the management of powerful access to technology. Technology is being used to run military applications, healthcare, social systems, productivity, engineering, academic databases, online markets, financial markets, and households. They are all high value elements of human civilisation at risk of being monopolised.</p>
+  
+<p class="line">When a small group working together gain disproportionate control over the channels through which signals are produced and interpreted, the danger is not merely economic concentration but the concentration of consequential knowledge and the decision-making that it influences.</p>
+
+<p class="line"><i>The Story</i></p>
+
+<p class="line">The story of David and the two litigants in surah Sod gives a warning. David is a powerful judge. The two litigants enter his private chamber and present a dispute in which one possesses overwhelming numerical advantage over the other: one has ninety-nine ewes, while the other has only one. David immediately recognises the apparent injustice and gives judgment. He then turns his attention to his Lord. He understands that he has been tested, seeks forgiveness, and is directed to judge with truth rather than follow inclination. The test is a test of judicial ability and authority. Some people are tested with food, others with money, and some with beauty or charm. God says it was a test, and it appears to me that it was a test of authority and responsible judgement.</p>
+
+<p class="line"><i>The Research Question</i></p>
+
+<p class="line">While the surah is teaching dzikr, monotheism, the stories of the prophets, and other blessed lessons, I'm adding the angle of Islamic information science research to that. I do not want to replace those goals, not diminish their significance. Rather, I am facing a world that is so obscured by screen time that I need to find out what is causing this problem and what will solve it.</p>
+  
+<p class="line">So, in the context of helping the ummah survive the tech tidal wave, let's remember that a judge does not possess all the evidence merely because information has arrived before him. This is an important point for a reading of the surah that seeks to understand Islamic information science. Judges are fallible. They need to be capable of enough dzikr that they maintain the perspective of the akhirah.</p>
+
+<p class="line"><i>The Information System Pathology</i></p>
+
+<p class="line">The greater the power attached to an interpretation, the greater the need for an external reference by which the interpreter can be corrected. David's strength therefore cannot safely terminate in his own certainty; it has to remain answerable to God.</p>
+
+<p class="line">This is significant when a judge faces a power imbalance. A monopoly does not merely accumulate resources, but may also have the ability to manipulate information and evidence. If it gains that power, it may then determine what counts as a signal, which signals become visible, which interpretations are amplified, and which consequences follow from them. Linked, Facebook, Instagram, Tik Tok, and other large algorithm-based systems are now doing this in the social media space. Google has done it to web search. The Western legacy has done it in academia. Youtube manipulates the way news, da'wah, and other content categories are ranked.</p>
+  
+  <p class="line">The distribution systems within these networks must be regulated by fair authorities that weigh the risks for users in front of God. AI needs that. Judgement must be proper. As a khalifa, David's followers, The People of The Book, must make the required effort to judge in truth like he did.</p>
+  
+  <p class="line">Once those functions converge or technology outpaces regulators, both of which have already happened, the distinction between possessing information and controlling the informational environment begins to disappear. The proprietor may become the gatekeeper, and eventually the beneficiary of the judgment produced by the system.</p>
+
+<p class="line"><i>Complicity</i></p>
+
+  <p class="line">All this creates complicity, because the governor or judge is not in control. A leader can become complicit by permitting a concentration of power that makes correction difficult. A judge can become complicit by allowing the authority of a powerful information source to substitute for independent judgment. A proprietor can become complicit by designing or maintaining a system in which the information flowing through it systematically reinforces the proprietor's own position. None of these actors necessarily needs to intend an evil outcome. Complicity can arise when a person continues to exercise power while refusing the corrective obligations that accompany that power.</p>
+
+<p class="line">The two litigants show the problems of unfairness and asymmetry. The weaker party has one ewe; the stronger party has ninety-nine. The numerical imbalance becomes the immmorality and by the grace of God, they seek a judgement. So let us note that this requires the correct understanding of law. A justice system that sees only the formal transaction may say that both parties have presented claims and that the stronger party's greater resources are merely an empirical fact. What crime is it to hold 99 sheep?</p>
+
+<p class="line">A justice system oriented toward real economic justice also asks what those resources are doing for the welfare and social balance of people upon the earth owned by The Most Meriful. God says: "Shall We treat the ones who do good like the mufsidiin, or the godconscious like the wicked?" We need to actually think about a situation. It calls for whatever type of inquiry is necessary. Whatever is needed so that the real story comes forward. So judgement is not a static process, but a human one. David realised it. Today, we need to realise it. Humanity requires a dynamic justice system that is able to adapt sufficiently.</p>
+  
+<p class="line"><i>Imbalance and Bias</i></p>
+
+<p class="line">Can the weaker party speak? Can his claim survive contact with the stronger party's influence? Can the judge distinguish truth from the pressure exerted by the unequal distribution of power? David was tested. If he had taken a material view, he might have said there was nothing wrong with asking for the last sheep. Today's laws in modern states often do it that way.</p>
+
+<p class="line">This is where monopolisation becomes more than a question of market structure. When informational power becomes sufficiently concentrated, the weaker litigant can lose before the judgment is ever pronounced, because the conditions under which his signal is received have already been distorted. A Youtube channel that teaches Palestinians how to win the war against Israel is already facing such bias it is not worth submitting it. In fact, there is a high chance the creator would get tracked down and warned or jailed, even if they were with the truth.</p>
+  
+<p class="line">The monopoly may control access to the audience, the vocabulary of the dispute, the evidence available to the decision-maker, or the mechanisms by which the decision is implemented. The apparent judgment then becomes the final stage of a process whose earlier stages have already been captured.</p>
+
+<p class="line"><i>Repentance and Remembrance</i></p>
+
+<p class="line">David's character of being one who would frequently return to God is crucial. The prophetic model does not say that possessing extraordinary strength eliminates the possibility of error. Rather, strength creates a greater need for remembrance, return, and accountability. A powerful governor or judge must be frequent in returning to God because his mistakes will propagate far and wide if not.</p>
+
+<p class="line">David is powerful enough to act, yet capable of returning. His authority does not become some kind of infallibility. A judge's remembrance is the best part of the justice system. Conversely, concentration of power is especially dangerous when it removes remembrance and repentance, but this what IT systems do, and AI systems even more so. They don't have a heart. They can't remember God or repent.</p>
+  
+<p class="line">A healthy informational order needs institutions capable of telling powerful actors that their interpretation is wrong, including when those actors own the infrastructure. If the proprietor can suppress the critic, the leader can dismiss the warning, and the judge can insulate the judgment from review, then the informational system has lost its capacity for the key output, judgement in truth.</p>
+
+<p class="line"><i>The Findings</i></p>
+
+<p class="line">From this story, the two litigants, a lot can be learnt. Firstly, is that it is such a lesson in institutional justice. The two litigants functions as more than a story about a single judicial decision. It exposes a general principle, which is the need of remembrance within powerful human systems. God says: "And remember our slaves Abraham, Isaac, and Jacob, men of strength and insight. We awarded them by their remembrance of the Hereafter".</p>
+  
+<p class="line">Another finding is the relationship between information and power within human political systems. The concentration of material power may create an accompanying concentration of informational power, and this is what we are facing in 1448 Hijri. Close social media accounts. Minimise Youtube to one day a week. Create a set of criteria for what you want to watch it for so you are running your own algorithm. We need to reset the information environment.</p>
+
+<p class="line">Thirdly, the need for true accountability, not just financial accounting. The person with ninety-nine ewes does not merely possess more property than the person with one. He possesses a position from which the weaker person's ability to contest the arrangement may itself be diminished. With only financial accounting, or follower count, the decision might go to the stronger party. That is how big tech firms buy out their competitors.</p>
+
+<p class="line">A modern AI system makes this problem more acute because the proprietor may no longer be visibly present at the point of judgment. The system can distribute the consequences through algorithms, rankings, recommendations, automated decisions, or generated language. This can create the illusion that no individual is exercising judgment. Yet someone designed the objectives, the training environment, and the permissions, and someone owns the infrastructure. Automation cannot really eliminate responsibility.</p>
+
+<p class="line">So the two litigants provide a small-scale model of the modern problem, and Solomon asked God for a kingdom that no kingdom would exceed after him. I think he realised that the believers must remain humble before God. Solomon was king of Israel.</p>
+
+<div class="spacer"></div>
+
+
+
+<!--- =================== BODY SECTION 4 ================== -->
+
+<h2>Remembrance is Not The Same as Data</h2>
+
+<div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li><b>Scale:</b> David's focused remembrance mattered more than the size of modern data systems.</li>
+    <li><b>Shannon:</b> His work was physics, or telephonics, on data detached from meaning, not actually a theory of communication.</li>
+    <li><b>Dzikruddar:</b> <i>Awwaabun</i> is the turning back, and dzikruddar is what it turns toward. It is a movement that computerised systems cannot make.</li>
+  </ul>
+</div>
+
+  <p class="line">The mountains sang the praises of God with David because his effective remembrance was so powerful at the level of light and truth, and because God made them do it. Is Zionist Israel, America, and Palantir able to achieve that? The scale of their data systems seems huge, but this is where size is not what matters. David was smaller than the giant he defeated, but more focused.</p>
+
+  <p class="line">So if we compare the rage of Israel with David's success, the frequency is different. Modern Israel's network of information systems and weaponry produces more noise and less true signal. The outcome is a lot of fasaad for a little islaah - a lot of ruin for a little remediation.</p>
+
+  <p class="line"><i>Modern Information Systems</i></p>
+
+  <p class="line">Praise be to God. Researching how information systems affect civilisational progress is a smart thing to do. We need to know how secular sciences and political systems create dark data systems. Let's hear about a twentieth century mathematician who is thought to have written a mathematical theory of communication. His name is Claude Shannon. The famous AI bot, Claude, is named after him.</p>
+
+  <p class="line">I do not think Claude Shannon's work was truly motivated by service to God, and he was not directly inspired by God like Abraham, Job, David, and Solomon were. This is part of the problem, because intentions influence outcomes.</p>
+
+  <p class="line">The Islamic understanding of information science tells me that Claude Shannon did not actually develop a theory of communication. His mathematics was being applied to data, yes, but not human data. The theory only worked within a physical system. It worked for electron movement and was able to reduce the noise of signals transmitted along a wire. I think it was physics, not communication.</p>
+
+  <p class="line"><i>Light and Dark Communications Sciences</i></p>
+
+  <p class="line">The data that his model could handle was not human opinions surfacing within a social, or psychological matrix of any sort. It was data detached from meaning, and mathematics worked for cleaning that data but it did nothing for the interpreted meaning of it. Was it communication? Was that a theorem of communication? No, it was telephonics.</p>
+
+  <p class="line">True communications theories relate to what language and intonation speakers use, what kind of setting they need, and how they organise the different parts of their speech. A great example is Solomon's wisdom when he sent a letter in The Name of God, The Most Merciful, The Especially Merciful, to the Queen of Sheba. She sent him a gift. He replied that he didn't needher gift, and that moreover it was she who was the one most thrilled about it.</p>
+
+<p class="line"><i>The Dzikruddar Engine</i></p>
+
+  <p class="line">The Remembrance of The Hereafter is called '<i>Dzikruddar</i>'. It is what enables the prophets to handle power when power is needed. With dzikruddar, they can handle responsibility, power, and authority without suffering false pride. Abraham, Isaac, and Jacob were blessed with dzikruddar and it purified them. So we must appreciate that the remembrance of the abode is a special thing. God Himself has said it in surah Sod, and glory be to Him.</p>
+
+  <p class="line"><i>Awwaabun</i> is turning back again and again, while dzikruddar is what the returning is oriented toward, the hereafter. That's why I called it an engine. A computerised system can never do that. It may have something called a kernel, but it isn't a real kernel. A real kernel is a living thing that God has given a fitrah, and it will end up making another seed.</p>
+  
+  <p class="line">Glory be to The One Who created the pairs of all things from what the earth grows and from themselves, and from what they do not know. That is from Yaa Siin, and it reminds us of the purposefulness of living systems and the inherit risk of creating complex systems that are not alive and not reproducing. They risk becoming tangential. Dzikr is the essence of our kernel. It's what makes us grow, but computerised and mathematical systems can't do that.</p>
+  
+  <p class="line">Iblis also failed to do it. In surah Sod, he's a counterexample of remembrance. He reasoned in a flash, rather than contemplate the signs of his Lord. Dzikruddar takes the heart off the immediate task. It made David and Solomon turn back to God when tested. Pride, the remembrance of oneself, made Satan fail when tested.</p>
+
+<div class="spacer"></div>
+
+
+
+<!-- ================= CONCLUSION ========================= -->
+
+<h2>Tadabbur as The Solution</h2>
+
+<div class="summary-box">
+  <h3>What This Section Contains</h3>
+  <ul>
+    <li><b>Guidance:</b> Accepting purposelessness is plainly denounced. It leads to the fire. We are called to tadzakkur and tadabbur.</li>
+    <li><b>Limits:</b> Information systems must operate within remembrance and accountability limits, and significant systems should only be built by Muslim tech houses that can do so.</li>
+    <li><b>Governance:</b> Islamic laws and guidelines are required. Probability, statistical significance, and adherence to industry best practice are false standards. They neither guarantee faith nor answer moral obligations.</li>
+  </ul>
+</div>
+
+<p class="line">The stories of the prophets in surah Sod leads us to realise that dzikr and humility are natural companions to strength and power, but we aren't prophets, so we need to know how to apply that lesson. Praise be to God, within the surah, between the story of David and the story of Solomon we are given guidance. Here it is what it says:</p>
+
+<!---  -   -   -   -  WISDOM INSERT    -   -   -   -   --->
+
+  <div class="wisdom">
+    <div class="wisdom-inner">
+      <p>The disbelievers' pride and purposelessness are denounced.<br><br>Faith and amelioration are contrasted with disbelief and ruin.<br><br>We are called to tadzakkur and tadabbur, effective remembrance and contemplation.<br><br>
+      God will fill Hell with Satan and those who follow him.<br><br>
+      No payment is asked for The Qur'an.
+      <br><br>
+      It is just a reminder to the worlds.
+      <br><br>
+      God has taken an oath by the Qur'an as a resource to be used for remembrance.
+      </p>
+    </div>
+  </div>
+
+<p class="line">It is not that all information systems must be abandoned. The message is that they must operate within the limits of remembrance and accountability. Therefore, the design and functionality of information systems should both follow Islamic information science principles. For that, we need Muslim tech houses that acknowledge and accept the results of tadabbur and tadzakkur.</p>
+
+<p class="line">For governance matters, the system is more consequential, and so it is inadequate for leaders and owners to say that the output was merely probable, statistically optimal, commercially successful, or generated by the machine. Those descriptions do not answer the moral question and do not maintain the rights of the Lord.</p>
+
+<div class="wisdom">
+  <div class="wisdom-inner">
+    <p>Our Lord has spoken. He said "<i>Haadzhaa dzikr</i>". This is a reminder. He not only spoke, but also swore by the Qur'an, and by doing He has effectively told us that we must employ the Qur'an for this work and all other system design too.</p>
+  </div>
+</div>
+
+<p class="line">This advice is relevant to the ummah in the current information environment. I feel that we must all adopt Islamic information science and build the Islamic technology base upon true Islamic knowledge and wisdom.</p>
+
+<div class="commitments">
+  I need to dedicate some time to memorising some of the Arabic words.<br><br>
+  <label><input type="checkbox"> I have set an alarm so I practice the Arabic words daily.</label><br>
+  <label><input type="checkbox"> I have made a commitment in my mind so that I will actually do it.</label><br>
+  <label><input type="checkbox"> I have a coach or a family member who cares enough to ask me about it.</label><br>
+</div>
+
+</section>
+
+<script>
+
+  /* ---- Fullscreen button: enters fullscreen on the document element.
+
+  The button has no exit role. It is hidden for as long as the page is fullscreen and shown again when fullscreen ends, and Esc needs no code because browsers always exit fullscreen on Esc themselves.
+
+  Space must not activate the button. A button normally fires click on Space keyup (and on keydown in some browsers), so Space is cancelled on both keydown and keyup.
+
+  The button also blurs after a click, so focus does not stay on it. ---- */
+
+const fullscreenButton = document.getElementById('fullscreen-button');
+
+function isFullscreen(){
+  return !!document.fullscreenElement;
+}
+
+function enterFullscreen(){
+  const root = document.documentElement;
+  const request = root.requestFullscreen;
+  request.call(root);
+}
+
+  function updateFullscreenButton(){
+  fullscreenButton.hidden = isFullscreen();
+}
+
+function blockSpace(e){
+  if (e.key === ' ' || e.code === 'Space') e.preventDefault();
+}
+
+fullscreenButton.addEventListener('click', () => {
+  enterFullscreen();
+  fullscreenButton.blur();
+});
+fullscreenButton.addEventListener('keydown', blockSpace);
+fullscreenButton.addEventListener('keyup', blockSpace);
+document.addEventListener('fullscreenchange', updateFullscreenButton);
+
+</script>
+
+</body>
+
+</html>
