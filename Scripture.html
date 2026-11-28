@@ -1,0 +1,2239 @@
+<!---                 بسمالله الرحمان الرحيم
+
+           CODE LINES COUNT  @  1st Jumada Al Thaani 1448 
+
+  🟩    Boilerplate 	7	lines
+  🟩    Metadata      3 lines
+  🟩    Style 	    --	lines
+  🟩    HTML      	---	lines
+  🟩    Script    	- 	lines                 
+  🟩    Notes     	--	lines
+   
+  Praise be to God for his blessings. All actions are recorded by his scribes. No data, no matter how tiny, is meaningless.   -->
+
+  <!--  ==================  BOOKLET FEATURES =====================
+
+  - Foundational ideas booklet
+  - Introduction: about IIS, reason for the book, intro to surahs Az-Zumar and Fussilat
+  - Islamic Information Science section
+  - Qur'an section
+  - Islam vs Cybernetics section
+  - Islam vs C O D E section
+  - Closing section
+        --->
+
+  <!--   =====================  CODE FEATURES =====================
+
+  - :root holds the colour variables: black background, amber headings, cyan accent.
+  - header.title-block holds the title and author line, with the amber h1 at 72px.
+  - h2 sets the section headings in amber at 48px.
+  - .article-section sets a 760px column with a thin rule under it.
+  - .abstract sets the Briefing paragraphs in italic.
+  - .line sets the article paragraphs in 32px grey text, and the italic <i> lines act as sub-headings.
+  - .spacer is used for spacing.
+  - The Cairo should be installed on the user's operating system because the Arabic words checklist uses it.        -->
+
+<!--   =====================  BOILERPLATE ================= --->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scripture: Foundations of Information</title>
+
+<style>
+/* ============================================================
+    .intro-block      : introduction section
+    .original-essay   : wraps the untouched source essay
+    .essay-line       : one paragraph of the original essay
+                        (kept as short, separate lines exactly
+                        as they appear in the source file)
+    .divider-line     : a visual dividing line
+    .bot-note         : for bot-notes
+    .quran-section    : wrapper for Quranic Foundations
+    .surah-block      : one surah's group of citations
+    .verse-ref        : small caps reference label (e.g. "Yaa Siin 36:1-6")
+    .link-explain     : the new linking explanation paragraph (?)
+   ============================================================ */
+
+:root
+  {
+  /* The colours of the button and the header and footer are called by the focus fullscreen script. */
+
+    --lesson-background:#050005;
+    --heathgrass:#9cec6688;
+    --heathgrass-dark:#9cec4666;
+    --heathgrass-dark:#8cdc3666;
+    --all-borders:#9cec4655;
+    --outside-page:#000000;
+    --abstract:hsl(110, 50%, 66%);
+    --main-text:hsl(96, 65%, 36%);
+    --link-text:#9cec66;
+    --heading-text:#1aa20dee;
+    --heading2:#1d6e18ee;    
+
+  /* Whitish grey colour tokens */
+    --surface-1: #d9d9d6;
+    --surface-2: #c7c7c4;
+    --surface-3: #bdbdbb;
+    --surface-4: #adadab;
+
+  /* Procedural texture tokens */
+    --texture-fine:
+      radial-gradient(var(--border-motif1) 4px, transparent 8px);
+
+    --texture-dense:
+      radial-gradient(var(--border-motif1) 6px, transparent 8px);
+
+    /*  motif styling */
+    --background-motif:#092707ee;
+    --border-motif1:#0f1d0eee;
+    --border-motif2:#122d0fee;
+    --border-motif3:#1d4e18ee;    
+    --motif-height:30px;    
+
+    /* Scrollbar styling; coloured scrollbar  */
+    scrollbar-width:auto;
+    scrollbar-color:var(--heathgrass-dark) var(--lesson-background);
+}
+
+body
+{
+  margin:0;
+  color:var(--main-text);
+  font-family:Arial, Helvetica, sans-serif;
+  font-size:32px;
+  line-height:1.8;
+  display:flex;
+  justify-content:center;
+  padding: 1em;
+}
+
+body.surface {
+  background-color: var(--outside-page);
+  background-image: var(--texture-dense);
+  background-size: 32px 16px;
+}
+
+/*-- CONTAINERS ---*/
+
+.container
+{
+padding: 10px 15px 40px 15px;
+}
+
+.note-container
+{
+border: 12px solid #1e96b388;
+padding: 20px;
+margin: 0 auto 3rem;
+max-width: 640px;
+}
+
+.page
+{
+background-color:#040404;
+max-width:720px;
+width:100%;
+padding: 10px 30px 40px;
+border: 2px solid #66550088;
+margin: 6rem 0 0 0;
+}
+
+h1, h2, h3, h4
+  {
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align:center;
+  margin:0 0 1rem;
+}
+
+h1{
+  margin:-60px 0 0;
+  font-weight:700;
+  font-size:6rem;
+  letter-spacing:-0.02em;
+  color:var(--border-motif3);
+}
+
+h2{
+  font-weight:700;
+  font-size:2.5rem;
+  color:var(--heading2);
+}
+
+h3{
+  text-align:left;
+  font-weight:600;
+  font-size:1.25rem;
+  letter-spacing:0.04em;
+  color:var(--heathgrass-dark);
+}
+
+h4{
+  text-align:center;
+  font-weight:300;
+  font-style:italic;
+  font-size:2em;
+  color:var(--heathgrass-dark);
+}
+
+.abstract
+{
+  text-align: justify;
+  font-weight:400;
+  color: var(--abstract);
+}
+
+.text
+{
+  text-align:justify;
+  font-weight:300;
+  color: var(--main-text);
+}
+
+.bot-note{
+  color:#8fa0ac;
+  font-style:italic;
+  font-size:0.98rem;
+  max-width:64ch;
+  margin:0 auto 1rem;
+}
+
+.instruction{
+  font-size:1rem;
+  text-align:center;
+  color: var(--surface-4);
+  margin: 0 auto 1rem;
+}
+
+.verse-ref{
+  display:block;
+  text-align:left;
+  font-size:0.95rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--heathgrass);
+  margin: 1.6rem auto 1rem;
+  font-weight:600;
+}
+
+.verse-quote{
+  margin: 0 auto 0.9rem;
+  padding: 0.2em 1em;
+  border-left: 3px solid var(--border-motif3);
+  background: var(--background-motif);
+  color: var(--heathgrass);
+}
+
+.quran-explanation
+{
+  margin: 0 auto 1rem;
+  color:var(--heathgrass-darker);
+}
+
+.surah-intro{
+  margin: 0.4rem auto 1rem;
+  color:var(--heathgrass-darker);
+  font-size:1em;
+  font-style:italic;
+}
+
+.arabic-reminder
+{
+  font-family: "Amiri", serif;
+  font-size:1.8rem;
+  font-weight:700;
+  text-align:right;
+  color: var(--heathgrass-dark);
+}
+
+.spacer
+{
+  border:none;
+  margin:0 auto 3.5rem;
+}
+
+.toc {
+  max-width: 64ch;
+  margin: 1.5rem auto 2rem;
+}
+
+.toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc li {
+  margin: 0.35rem 0;
+}
+
+.toc li.sub {
+  margin-left: 1.4rem;
+}
+
+.toc a {
+  color:var(--link-text);
+  text-decoration: none;
+  text-shadow: none;
+  box-shadow: none;
+  transform: none;
+  transition: color 0.2s ease;
+}
+
+.toc a:hover {
+  color:var(--surface-3);
+  text-shadow: none;
+  box-shadow: none;
+  transform: none;
+}
+
+  /*-- FULLSCREEN BUTTON ---*/
+
+  /* The button is a 160px square, which is position:fixed. left:50% with translateX(-50%) centres it horixontally. z-index:300 puts it on top of other content, and makes the button a stacking context, so layers below can sit behind its symbol.
+
+  ::before is the blur layer. inset:-40dvh -40dvw makes it reach past the button and out to the near the edges of the viewport, and backdrop-filter blurs whatever is behind that area.
+  
+  backdrop-filter is on the layer and not on the button itself, because an element with backdrop-filter becomes the limit of what its children can see behind them, and the layer would then have nothing of the page to blur. z-index:-2 puts it at the back. pointer-events:none stops the blurred area around the button from reacting to clicks.
+
+  ::after is the button face, with the border and the background z-index:-1 puts it in front of the blur layer, so the blur does not soften the face. The button's background is see-through, so the blurred page shows through it. */
+
+     .fullscreen-button{
+    position:fixed;
+    top:250px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:300;
+    width:160px;
+    height:160px;
+    box-sizing:border-box;
+    background:none;
+    border:none;
+    color: var(--heathgrass);
+    padding:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+  }
+
+  .fullscreen-button::before{
+    content:"";
+    position:absolute;
+    inset:-40dvh -40dvw;
+    z-index:-2;
+    backdrop-filter:blur(8px);
+    pointer-events:none;
+  }
+
+  .fullscreen-button::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    box-sizing:border-box;
+    border:4px solid var(--heathgrass-dark);
+    border-radius:6px;
+    background-color:var(--lesson-background);
+  }
+
+  /* The display:flex above would override the hidden
+     attribute, so hidden needs its own rule for the button to vanish when fullscreen starts (see updateFullscreenButton). */
+
+.fullscreen-button[hidden]
+  {
+    display:none;
+  }
+
+  /* The symbol is inline SVG drawn with currentColor, so it takes
+     the button colour. The viewBox is 24 by 24 and the stroke scales with it. */
+
+.fullscreen-icon
+  {
+    width:88px;
+    height:88px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+  }
+
+</style>
+
+</head>
+
+<body class="surface">
+
+  <div class="container">
+
+    <button id="fullscreen-button" class="fullscreen-button" type="button" aria-label="Enter fullscreen">
+    <svg class="fullscreen-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg>
+    </button>
+
+    <div class="spacer"></div>
+
+    <h1>Scripture</h1>
+
+    <h4>The Foundation of Information</h4>
+
+    <div class="spacer"></div>
+
+<!-- ============================================================
+     TABLE OF CONTENTS
+     ============================================================ -->
+
+<nav class="toc">
+  <ul>
+    <li><a href="#introduction">Introduction</a></li>
+
+    <li><a href="#islamic-information-science">Islamic Information Science</a></li>
+    <li class="sub"><a href="#abraham-devotion">Abraham: Devotion Before Service</a></li>
+    <li class="sub"><a href="#islamic-perspectives">Islamic Perspectives on Information</a></li>
+    <li class="sub"><a href="#information-without-revelation">Information Without Revelation</a></li>
+    <li class="sub"><a href="#coding-as-trust">Coding as Trust</a></li>
+
+    <li><a href="#quranic-foundations">Quranic Foundations</a></li>
+    <li class="sub"><a href="#note-sources-method">A Note on Sources and Method</a></li>
+    <li class="sub"><a href="#surah-yaasiin">Sūrat Yā Sīn (36)</a></li>
+    <li class="sub"><a href="#surah-saaffaat">Sūrat aṣ-Ṣāffāt (37)</a></li>
+    <li class="sub"><a href="#surah-sad">Sūrat Ṣād (38)</a></li>
+    <li class="sub"><a href="#surah-azzumar">Sūrat az-Zumar (39)</a></li>
+    <li class="sub"><a href="#surah-ghaafir">Sūrat Ghāfir (40)</a></li>
+    <li class="sub"><a href="#surah-fussilat">Sūrat Fuṣṣilat (41)</a></li>
+    <li class="sub"><a href="#total-knowledge-fussilat">God's Total Knowledge in Surah Fussilat</a></li>
+    <li class="sub"><a href="#total-knowledge-yaasiin-fussilat">God's Total Knowledge in Yaa Siin and Fussilat</a></li>
+    <li class="sub"><a href="#total-knowledge-three">God's Total Knowledge Across Three Surahs</a></li>
+
+    <li><a href="#islam-vs-cybernetics">Islam vs Cybernetics</a></li>
+    <li class="sub"><a href="#bees-first-engineers">Bees Were Not the First Information Engineers</a></li>
+    <li class="sub"><a href="#cybernetics-different-path">Where Cybernetics Took a Different Path</a></li>
+
+    <li><a href="#original-essay">Islam vs CODE</a></li>
+    <li class="sub"><a href="#history-not-discarded">The History That Does Not Need To Be Discarded</a></li>
+    <li class="sub"><a href="#preface-code">The Preface to Petzold's CODE And Other Computer Science Books That A Muslim Needs To Add</a></li>
+    <li class="sub"><a href="#rewriting-the-story">Rewriting the Story</a></li>
+
+    <li><a href="#closing-synthesis">Closing Synthesis: From Guidance to Code</a></li>
+    <li class="sub"><a href="#practical-note">A Practical Note for the Reader of CODE</a></li>
+  </ul>
+</nav>
+
+<!-- ============================================================
+     INTRODUCTION
+     ============================================================ -->
+
+<div class="intro-block">
+<h2 id="introduction">Introduction</h2>
+
+  <div class="abstract">
+
+    <p>God wants that something be settled. To whom is devotion owed?</p>
+    
+    <p>The Book has been revealed in truth. Worship is to be offered to God alone, in sincere devotion. Those who take other protectors say they only serve them to draw nearer to God, yet God alone is worthy of sincere religion.</p>
+    
+    <p>He, the One, the Irresistible, has no need of monopolistic information giants, godless algorithmic systems, or secular academics to validate His claim on creation.</p>
+    
+    <p>This is not one premise among many that a study of information might adopt or discard. It is the premise beneath every other premise. A civilisation that entrusts its knowledge systems anywhere else has already shifted its worship without noticing that it did so.</p>
+    
+    <p>Take a look at Google Scholar, LinkedIn, or the latest search engines. They have become source for decisions. AI overviews, slop answers, biases, and hallucinations are now being folded into the daily bread. It has been six months. In a couple of years it will probably be normalised, and God knows best. If you accept it, you entrust your knowledge and communications systems to other than God.</p>
+
+  </div>
+
+  <div class="text">
+
+    <p>An entry point into Islamic information wisdom is given to us in Surah Yaa Siin, verse 12: that God gives life to the dead, records what people send ahead and their traces, and has enumerated everything in a clear Record. Information, on this account, is not a neutral quantity. Coding projects is never static, because projects don't just start by themselves. There is always a person and their intention before there's code.</p>
+
+    <p>I'm getting sick of AI language. I want to get back my Islamic writing style. Fear God. Remember God. Remember that you were created to worship Him, and only for that. Remember to stay alert, inside his mercy and his love, and inside his guardianship. Stay with God. Return to God if you are in need of a return. Glory be to Him, and praise be to Him. There is no god but God. To Him we will return.</p>
+
+    <p>A code project, like any other information, is not sitting outside the set of divinely monitored information. This is the basic attribute of any code than anyone writes anywhere, anytime. He records everything. In his record, nothing is lost. Every trace persists.</p>
+    
+    <p>The moment someone has an idea, recording begins. Glory be to God! The record is perfectly traced, coherent, and complete, and the One Who Knows All Things and is Fully Aware is not confused, forgetful, or partial.</p>
+
+    <p>Norbert Wiener authored a book called Cybernetics in 1950 of the Gregorian calendar, about 1375 in the Hijri calendar, that described how signals move through a system. It is among the foudations of modern computer science. Yet he did not allocate a space in cybernetics to explain why any of it should be accountable to anyone.</p>
+    
+    <p>Leaving accountability out was wrong, dark, and evil. Data and programmation are so easy to create. Too easy. Accountability must precede creative ability. Greater accountability is needed when technology enables us to manifest greater creativity.</p>
+    
+    <p>It may be possible to isolate an information system for a specific purpose in a specific area, like sending morse code to someone you know really well on a closed system with no onlookers, but that's not where we are today. Information systems are now complex, fast, and ubiquitous. University computer science simply does not describe them properly.</p>
+  
+    <p>The Islamic explanation of information systems is not like that. Islamic information science, or IIS for short, relies on the truth. It's the standard by which every other theory of information must be judged.</p>
+
+    <p>One of Satan's strategies is to create endless noise, chatter, and of course, information, to drown it out. Surah Fussilat contains this knowledge. They said "listen not to this Qur'an, but talk at random in the midst of its reading, that ye may gain the upper hand."</p>
+
+    <p>That is a description of noise as a substitute for truth. The answer is patient steadfastness. Those who say "our Lord is God" and then stand straight and firm are met by angels, not by armies. Do not build a bigger, louder, sleeker platform. There is no need.</p>
+
+    <p>The confrontation between truth and falsehood has never been a contest between competing systems of state power or media reach. Institutional force is probably what Google needs, but Islam isn't engaged in a struggle of institutional force either.</p>
+    
+    <p>The battle is a contest between sincere adherence to the truth under pressure and noise. The noise, of course, cannot outlast it. Whoever assumes that truth wins by controlling the loudest channel has misunderstood this.</p>
+
+    <p>In essence, God alone is worthy of devotion, God alone keeps the complete record, and God alone determines what counts as victory in the long argument between truth and falsehood.</p>
+
+    <p>Now here is why I chose the surahs for this book that I did. I chose Yaa Siin to Fussilat. I started with surah Fussilat. I included it first because I already knew that surah Fussilat talks directly about the battle between truth and falsehood.</p>
+    
+    <p>Then I realised that Yaa Siin speaks of the unseen record, and that it is a major part of this discussion. Removing the unseen record makes data systems look wonderful, but only to social media managers who never think for a second about all the damage the do. Yaa Siin is the opposite. It establishes the role of warning as even more important than civilisation itself, yet the tech world is deaf to that and is sinking deeper in the darkness of unaccountable creation.</p>
+    
+    <p>So I had Fussilat and Yaa Siin. I knew they were relevant. I made an informed prediction that the surahs in between them would also teach us something big about information, what its for, and how it works. So that's why I chose these surahs, and God knows best.</p>
+
+    <p>Of course, all of The Qur'an is relevant, and all of it contains perfect knowledge. The whole Qur'an contains wisdom, insight, and knowledge. It is important to remember that at some moment in your life, or even for months or years of your life, some other parts of the Qur'an may be more valuable to you than surahs Yaa Siin to Fussilat. I cannot deny that. I'm not here to control your attention. I just want to state that I think that these surahs are where a lot of Islamic information science is to be found.</p>
+ 
+  </div>
+
+</div>    <!--- Close container -->
+
+<div class="spacer"></div>
+
+<!-- ============================================================
+     ISLAMIC INFORMATION SCIENCE
+     ============================================================ -->
+
+<div class="original-essay" id="islamic-information-science-section">
+<h2 id="islamic-information-science">Islamic Information Science</h2>
+
+<h3 id="abraham-devotion" style="text-align:center; border:none;">Abraham: Devotion Before Service</h3>
+
+<p class="essay-line">Through the Qur'an, Our Lord repeatedly presents Prophet Abraham as the archetype of rightly ordered action.</p>
+
+<p class="essay-line">His greatness began with devotion, not accomplishment. He submitted first rather than building first. He purified his direction, turning his face towards God, before he turned to society. That ordering is Abraham's way.</p>
+
+<p class="essay-line">Without this sequence, human beings become extraordinarily efficient servants of false gods—including themselves, and the modern technological world is a vibrant example of this. Not a great deal of it is based on devotion to God. It frequently reverses Abraham's order.</p>
+
+<p class="essay-line">The modern society asks: "How can we optimise?", "How can we communicate?", "How can we process information?" without submitting the purpose and design of projects completely to The Lord of Mankind.</p>
+
+<p class="essay-line">Coding is no exception to this. We need fully Islamic project intention and planning methodologies. It's more important than debugging.</p>
+
+<h3 id="islamic-perspectives" style="text-align:center; border:none;">Islamic Perspectives on Information</h3>
+
+<p class="essay-line">Contemporary Muslim scholars have begun exploring these questions from within Islamic intellectual traditions rather than simply importing assumptions from secular information theory.</p>
+
+<p class="essay-line">Among the works that contribute to this discussion are writings by Syed Muhammad Naquib al-Attas on knowledge (ʿilm), meaning, and the Islamization of contemporary intellectual disciplines. Although not writing specifically as an information theorist, his work argues that knowledge cannot be separated from its metaphysical and ethical foundations.</p>
+
+<p class="essay-line">Another important contribution comes from Mohammad Hashim Kamali, whose discussions of revelation, reason, and the objectives of the Shariah help situate human knowledge within a divinely ordered moral framework rather than treating it as merely technical capability.</p>
+
+<p class="essay-line">More directly related to philosophy of information, scholars such as Mohammad Farid Alatas and others working in Islamic epistemology have argued that modern knowledge systems often carry embedded philosophical assumptions that deserve critical examination rather than uncritical adoption.</p>
+
+<p class="essay-line">Information must be understood not merely as structure or signal but as something inseparable from purpose, accountability, and divine guidance.</p>
+
+<h3 id="information-without-revelation" style="text-align:center; border:none;">Information Without Revelation</h3>
+
+<p class="essay-line">Many twentieth-century theories of information deliberately removed meaning from their definitions. This was mathematically useful, and it allowed engineers to quantify communication regardless of content.</p>
+
+<p class="essay-line">As engineering, this abstraction was extraordinarily successful. However, as philosophy, it became dangerous. If information no longer requires meaning and meaning no longer gives users time to validate its truth and truth no longer requires revelation then information gradually becomes detached from higher purpose.</p>
+
+<p class="essay-line">The result is a civilisation capable of transmitting infinite quantities of data while remaining uncertain about wisdom. Machines become astonishingly intelligent and human beings become increasingly confused.</p>
+
+<h3 id="coding-as-trust" style="text-align:center; border:none;">Coding as A Trust</h3>
+
+<p class="essay-line">A Muslim programmer writes software, a Muslim electrical engineer designs processors. and a Muslim mathematician engages theorems.</p>
+
+<p>None of these activities are completely neutral because every encoding decision participates in a moral universe established by Allah.</p>
+
+<p>Information therefore becomes a trust because it is an instrument through which justice or injustice may spread.</p>
+
+<p>Applying algorithms to large systems creates outcomes that either honour creation or exploit it in an unreasonable way that displeases its Lord, and so efficiency is never the highest value. Rather, faith and piety are the highest values.</p>
+
+</div>
+
+<div class="spacer"></div>
+
+<!-- ============================================================
+     QURANIC FOUNDATIONS SECTION
+     ============================================================ -->
+
+<div class="quran-section">
+<h2 id="quranic-foundations">Quranic Foundations</h2>
+
+<h3 id="note-sources-method">Sources and Method</h3>
+<p class="text">The six surahs gathered here — Yaa Siin, As-Saaffaat, Sad, Az-Zumar, Ghaafir, and Fussilat — are not chosen arbitrarily. They form a run through the Qur'an. It is a stretch of revelation devoted to establishing tawhid, the sending of messengers, the ordering of creation, and the coming Reckoning.</p>
+
+<p class="text">The Qur'an doesn't state that they are its information science section. I have made that judgement. There are benefits and risks of that. The benefits of it are that studying a section of the Qur'an with a specific purpose can be useful, such as learning the laws of divorce from surah At-Talaq or the laws of inheritance from surah An-Nisaa. Trying to find the laws of divorce studying surah Al-Ikhlas would not work, not would researching surah Ar-Rahmaan for the laws of inheritance.</p>
+
+<p class="text">So there is no possibility that the Qur'an does not contain different topics in different surahs. It simply does contain specifics. It is fussilat. Allah is The Best of Faasiliin, The Best Detailer. Then, how can we know that these surahs in particular are the information sciences section of The Qur'an?</p>
+
+<p class="text">If we do determine that a section of the Qur'an is right for teaching a particular topic, that doesn't imply that we know it categorically. We can't know it categorically, because Our Lord has not declared it. It would be an interpretation. So how well can we know it? If we get a benefit, and that benefit is clear, logical, and repeatable, then we can say that we know it well enough to get a benefit.</p>
+
+<p class="text">That is what I'm saying. These surahs have a benefit for a Muslim student of information science that is sufficiently clear logical, and obtainable that it is worth mentioning and worth researching. God knows best.</p>
+
+<p class="text">Within each surah, the passages selected were chosen for their relevance to guidance, inspiration, record, trust, devotion, order, and the true nature of the contest between truth and falsehood, rather than for being the most famous or most frequently cited verses of each surah.</p>
+
+<p class="text">To learn Islamic information science, however, it is not enough to read this book with these few verses and leave it at that. You have to learn these surahs as surahs. You will find a great deal more than what is here; what follows is a narrow selection chosen to serve as an introductory account of information science.</p>
+
+<!-- ============ YAA SIIN ============ -->
+
+<h3 id="surah-yaasiin">Sūrat Yā Sīn (36)</h3>
+<p class="surah-intro">This morning I recited surah Yaa Siin and found that it told me about risaalah. Past scholars have said this, and finally, reading the surah confirmed it, and the surah itself was clearer to me about it than before today. I saw it. Alhamdulillah. It was not so hidden. Anyone who is seeking guidance, God willing, will see it.</p>
+
+<p class="surah-intro">It also told me about the mercy of Allah, his rahmah. The risaalah and the rahmah are connected. The messengers are a mercy from God, but only the humbled hert will realise it. Ayah 11 mentions that important qualification.</p>
+
+<p class="surah-intro">At this moment, with the recitation fresh in my heart, I can understand why we need to be concerned about every trace of our actions and the traces of our children's activities when we permit them something.</p>
+
+<p class="surah-intro">The messengers are a mercy from Allah, The Almighty, The Most Merciful. He has nominated Himself The Almighty, The Most Merciful in ayah 2 of the surah. Alhamdulillah.</p>
+
+<p class="surah-intro">The surah opens with revelation, moves through the record of deeds, the signs of the natural order, and closes with the simple truth of resurrection as a single divine command — "Be, and it is." These movements support the claim that coding and communication must come after guidance.</p>
+
+<p class="surah-intro">Dear student, the Qur'an is more powerful than a library of books, but how? God swears by the wise Qur'an! The wisdom is one of the attributes that make it so powerful. It shows that a coherent account of information does not require the sprawling technical apparatus of a book like CODE to be complete. It requires, however, that guidance be placed first.</p>
+
+<p class="surah-intro">Dear student, a divinely created information bank is more powerful than the internet, but how? God delivers mercy! And when it is said to them, “Beware of what is ahead of you and what is behind you so you may be shown mercy.” The meaning of the ayah is that people do not give that information enough value. They don't value the blessed fact that it will get them mercy. Beware of what is ahead of you. Beware of what is behind you. This, so that you may be shown mercy.</p>
+
+<p class="surah-intro">Dear student, the effect of the true human history upon you, that your ancestors were carried in a ship as a load by the permission of God, is more powerful than any fantasy novel, adventure series, culture, language, or tradition. But how? Just contemplate it. They were saved. Your ancestors were granted mercy. They lived and so today you live. It is a sign for you from God. He has named it a sign. Therefore it is a sign. And a sign for them is that we bore their ancestors over the sea in a laden ship.</p>
+
+<p class="arabic-reminder">سبحانالله</p>
+
+<span class="verse-ref">Yaa Siin 36:1–6</span>
+<div class="verse-quote">1. Yā Sīn.
+2. By the Qur-ān Full of Wisdom,—
+3. Thou art indeed One of the apostles,
+4. On a Straight Way.
+5. It is a Revelation Sent down by (Him), The Exalted in Might, Most Merciful,
+6. In order that thou mayest Admonish a people, Whose fathers had received No admonition, and who Therefore remain heedless (Of the Signs of God).</div>
+<p class="link-explain">The surah does not open with a mechanism, a medium, or a method of transmission. It opens with a Revelation, and only after establishing that does it describe the messenger, the path, and the audience. This is reversed in Petzold's opening pattern. He doesn't begin with "It is a Revelation from ...". He doesn't say "... from The Almighty, The Most Gracious". He says "You know when, ...".</p>
+
+<p class="link-explain">In Yaa Siin, guidance is placed before anything else and connected to everything else. What else is stated is that is it an admonition. C O D E doesn't do that. It doesn't talk about consequences at all. Now, why does that matter?</p>
+
+<p class="link-explain">Well, what if someone sold you an apple, would consquences matter, and if so, how? With the case of an apple, the issue of the possible consequences of your eating it would require you to say bismillah before eating it. That act would cover a lot of your consequences. What about coding? Compare the two. Eating affects you more than it affects others. What if you worked at Facebook during the 2010's? Your work would affect others more than yourself. With coding, consequences can be magnified.</p>
+
+<span class="verse-ref">Yaa Siin 36:10–12</span>
+<div class="verse-quote">10. The same is it to them Whether thou admonish them Or thou do not admonish Them: they will not believe.
+11. Thou canst but admonish Such a one as follows The Message and fears The (Lord) Most Gracious, unseen: Give such a one, therefore, Good tidings, of Forgiveness And a reward most generous.
+12. Verily We shall give life To the dead, and We record That which they send before And that which they leave Behind, and of all things Have We taken account In a clear Book (Of evidence).</div>
+<p class="link-explain">This is the exact verse cited in the Islamic Information Insights file as the foundation of an Islamic information ontology. Nothing is lost; every trace persists; the record is coherent because it is "a clear Book," not a random archive. Where Wiener's cybernetics can describe how a signal is transmitted and decayed, it has no category for a record that is complete, moral, and permanent. The verse supplies exactly the missing layer the essay argues CODE never reaches: information as something kept, not merely something sent.</p>
+
+<span class="verse-ref">Yaa Siin 36:33–35</span>
+<div class="verse-quote">33. A Sign for them Is the earth that is dead: We do give it life, And produce grain therefrom, Of which ye do eat.
+34. And We produce therein Orchards with date-palms And vines, and We cause Springs to gush forth therein:
+35. That they may enjoy The fruits of this (artistry): It was not their hands That made this: Will they not then give thanks?</div>
+<p class="link-explain">The earth's fruitfulness is not attributed to autonomous biological processes but to a sign given by God. He says, "and it was not their hands that made it." Agricultural order, like the work of bees, is not self-explaining and not without mercy. It is God's work, and He is The Most Merciful. We eat from it. Isn't that merciful? Will they not give thanks?</p>
+
+<span class="verse-ref">Yaa Siin 36:36–40</span>
+<div class="verse-quote">36. Glory to God, Who created In pairs all things that The earth produces, as well as Their own (human) kind And (other) things of which They have no knowledge.
+37. And a Sign for them Is the Night: We withdraw Therefrom the Day, and behold They are plunged in darkness;
+38. And the Sun Runs his course For a period determined For him: that is The decree of (Him), The Exalted in Might, The All-Knowing.
+39. And the Moon, We have measured for her Mansions (to traverse) Till she returns Like the old (and withered) Lower part of a date-stalk.
+40. It is not permitted To the Sun to catch up The Moon, nor can The Night outstrip the Day: Each (just) swims along (its own) orbit (According to Law).</div>
+<p class="link-explain">Here is order at cosmic scale — pairing, alternation, orbit, measure — described not as an emergent property of matter but as a decree, a determination, a law fixed by "the Exalted in Might, the All-Knowing." This is precisely the metaphysical claim the essay makes against treating the universe as "fundamentally an information system." The sun and moon do not compute their courses; they are given a course, the same way the bee is given its paths.</p>
+
+<span class="verse-ref">Yaa Siin 36:65–67</span>
+<div class="verse-quote">65. That Day shall We set A seal on their mouths. But their hands will speak To Us, and their feet Bear witness, to all That they did.
+66. If it had been Our Will, We could surely have Blotted out their eyes; Then should they have Run about groping for the Path, But how could they have seen?
+67. And if it had been Our Will, We could Have transformed them (To remain) in their places; Then should they have been Unable to move about, Nor could they have returned (After error).</div>
+<p class="link-explain">Where the Islamic Information Insights file discusses "traces" (āthār) as enduring effects of action, this passage extends the theme to the body itself becoming a witness: hands that speak, feet that testify. The essay's language of information as an amanah — a trust carried in every encoding decision — finds its most literal expression here. Every action a person encodes into the world, even through their limbs, becomes retrievable testimony before the One who knows it.</p>
+
+<span class="verse-ref">Yaa Siin 36:78–82</span>
+<div class="verse-quote">78. And he makes comparisons For Us, and forgets his own (Origin and) Creation: He says, "Who can give Life to (dry) bones And decomposed ones (at that)?"
+79. Say, "He will give them Life Who created them For the first time! For He is well-versed In every kind of creation!
+80. "The same Who produces For you fire out of The green tree, when behold! Ye kindle therewith (Your own fires)!
+81. "Is not He Who created The heavens and the earth Able to create the like Thereof?"—Yea, indeed! For he is the Creator Supreme, Of skill and knowledge (infinite)!
+82. Verily, when He intends A thing, His Command is, "Be", and it is!</div>
+<p class="link-explain">The essay closes its own argument with the line "intelligence becomes a trust granted by Allah," and this passage is the clearest Quranic ground for exactly that claim. Creation is not bootstrapped from prior material complexity; it proceeds from a Command — "Be," and it is. This is the deepest possible rebuttal to any account, cybernetic or otherwise, that treats intelligence and order as things which simply emerge once enough matter is arranged in the right way.</p>
+
+<p class="surah-intro">Subhaanallah. Now let me reflect on the great lessons in this surah for information science. There is an amazing lesson in the connection between ayah 12 and the last ayah. Both of them mention "kulli shay", which is nothing less than, how can I say it, <b>everything</b>.</p>
+
+<p class="surah-intro">Subhaanallah. What is happening with your traces and your projections? They are written down. Where? They are specified in a clear record. How much of this data is there? Everything. How do we interface with this database? Glorify God. Say "So glorified is The One in Whose Hand are All Domains, to Him you will be returned."</p>
+
+<p class="surah-intro">Subhaanallah. This is not just the records of your name and email address. It isn't just metrics. It's everything. Every whisper, statement, glance, thought, transaction, touch, take, give, hope, fear, and prayer. Subhaanallah. It's everything. All of it is recorded in a clear record, because all domains are in his hand. Subhaanallah. Glory be to God.</p>
+
+<!-- ============ SAAFFAAT ============ -->
+
+<div class="spacer" style="border-top:solid 24px rgba(162, 0, 97, 0.944);"></div>
+<div class="spacer"></div>
+<div class="spacer"></div>
+
+<p class="text" style="color:rgb(255, 0, 51); font-size:2rem;">THE REST OF THIS BOOK NEEDS EDITING BEFORE IT CAN BE USED FOR TEACHING</p>
+<div class="spacer"></div>
+<div class="spacer"></div>
+<div class="spacer" style="border-bottom:solid 24px rgba(162, 0, 97, 0.944);"></div>
+
+
+<h3 id="surah-saaffaat">Sūrat Ṣaaffaat (37)</h3>
+
+  <p class="surah-intro">The rows are the right way, the way of the light. Alhamdulillah. The opening does not merely describe 'rows'. It gives an architecture of light-bearing agency. The suffuuf, which is the plural of saff, are ordered alignment. The zajr is restraining or repelling evil. Tilāwah creates a high level of dhikr, and all this is key to the process of Islam. Dzikr is not just saying the words; the depth of the dzikr matters. Several surahs of the Qur'an show this, and it is key to understanding the issues of this surah as well. The opening indicates clearly enough that certain kinds of dzikr, and here I will just define them as "the dzikr of recitation", or "remembrance through recitation", are a pathway to knowing God properly.</p>
+  
+  <p class="surah-intro">I would like to add here that that is why this matters for Islamic information science. I must be careful not to hijack surah Saaffaat for my book's agenda, so while the surah remains a work of God that only He knows fully the meanings of, I want to point out this information science insight. Organised listening in rows gives us access to the high quality remembrance that our hearts need. That is the point, and I've said it.</p>
+  
+  <p class="surah-intro">So, while we don't have to call it <i>Islamic information science</i>, as such, I've chosen to call it that here in this book in the hope that it may help some of the people of my time to understand information systems better and benefit from that. If we have better Islamic information science texts available, please tell me where they are! I don't see anything like this around. I believe it's a gap we need to fill.</p>
+    
+  <p class="surah-intro">Recitation in rows enables tilaawah. That leads to some reception and recognition of divine oneness, as the opening aayaat state. Alhamdulillah. Classical tafsīr connects these three opening groups with angels, while acknowledging other interpretations. Whatever they are, they lead to the oneness of God. Subhaanallah.</p>
+ 
+  <p class="surah-intro">So what happens if we try to practice Islam without rows? What are the forces that oppose the rows? Devils, anti-networks, and what looks like chaos. They are the forces of darkness; networks whose connectivity actively produces separation from divine order. They produce corruption, deception, and even mutual destruction. Subhaanallah. It is absolutely the wrong place to be, so we must be in rows, in shaa Allah.</p>
+
+  <p class="surah-intro">Sūrah al-Ṣāffāt gives us some distinct forms of dark networking. We do not really map them as “chaos”. Chaos is what disbelievers see, and what they have called it, but it is not actually chaos. It is tab'iid, distancing, as Satan has that direction, but he also has a method. It follows that since he has a method, his works are counter-organisational, not just chaotic.</p>
+
+  <p class="surah-intro">I will list at least three of these network styles. 1. Random approaches. 2. 
+    
+  <p class="surah-intro">First, random approaches. The satanic interception network is mentioned in aayaat 6 - 10. The devils run an anti-network or we can call it an anti-Islam network. It could be called anti-truth, anti-fairness, or whatever.</p>
+  
+  <p class="surah-intro">They are living creatures. They have their mission and their abilities, and they create evil however they can. While the heavenly order is characterised by rows, guarding, and recitation, against it are the shayāṭīn attempting to intercept information from the heavenly assembly and disrupt the rows of our dzikr assemblies, including the solaah.</p>
+
+  <p class="surah-intro">The devils don't only create an alternative source of truth, they also interrupt and parasitise the network of truth. They listen in, seize fragments, and attempt to utilise them for evil directly or pass them onward in evil ways.</p>
+
+  <p class="surah-intro">That makes it anti-networking in a particular sense: it depends upon corrupting the connectivity of another network. They don't like good relations. God tells us in surah al-'asr about our need to share the truth with one another, and their work is something like the opposite of that.</p>
+  
+  <p class="surah-intro">They listen in, يَسَّمَّعُونَ , yassammaʿūn, to the truth, but do not advise one another to be upon the truth. They do not <i>tawaasaw bi l-haq</i>. They are wretched. The wretched devils attempt to listen in to the heavenly assembly by snatching fragments, which is a different kind of listening to tilaawah. Subhaanallah. Fragmentation is different from wholeness.</p>
+  
+  <p style="font-size=150%; font-weight=700;">This is why you experience a lot of disruption from certain people and even certain organisations. Wretched devils are inspiring them to do it.</p>
+    
+  <p class="surah-intro">The devils don't possess their own coherent revelation; they try to intercept a transmission occurring in another network. This is an important piece of understandinf for Islamic information science. What the shayāṭīn do is dark. It is eavesdropping, fragment-snatching, not the organised, permitted, united assembly of light. They suffer pursuit and expulsion.</p>
+
+  <p class="surah-intro">So what they are doing is not at all the same as ordered transmission that is received and appreciated. Their works are interception, fragmentation, and suffering expulsion. It's strong network opposition. Notice the spatial language. The ṣaff is characterised by alignment, whereas the satanic network approaches “from every side”, as we have been told by The All-Knower in ayah 8. That kind of distribution is unorganised and therefore not harmonised. Subhaanallah.</p>
+
+  <p class="surah-intro">A revealing phrase is “our fathers of old”, used first in ayah 17, and then again in aayatain 69 and 70. It tells us that the anti-Islamic network propagates itself through the blind following of one's forefathers, or in other words, ancestral transmission. Subhaanaallah.</p>
+
+  <p class="surah-intro">There is also a 'followers and followed' network described in aayaat 22 to 33. It manifests in this world, but carries to the next. It is a connection powerful enough to affect the spirituality of those who are involved, as the guilty are assembled with their associates on Judgement Day.
+  <br><br>
+  احْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَاجَهُمْ
+  <br><br>
+  “Gather those who did wrong and their counterparts/associates...” (ayah 22). Then a question: “What is wrong with you that you do not help one another?” (ayah 25). The network is exposed at a point where its supposed connectivity should produce power.</p>
+
+  <p class="surah-intro">It doesn't produce power. Rather, the members of the network turn on one another. The followers blame those they followed, the influential blame their followers, and the relationship that previously sustained the system becomes a relationship of accusation.</p>
+
+  <p class="surah-intro">Subhaanallah. It is almost an anti-network. Connected in the world, and short-circuiting at judgment. It contrasts with the angels' organisation, whose connection increases collective efficacy. Subhaanallah. The corrupt human network collapses under scrutiny.</p>
+
+  <p class="surah-intro">The next false system in Surah Saaffaat is another counter-network, which is the attempt to populate reality with a plurality of divine relations. It is the ideological network of made up false deities mentioned in aayaat 35 to 37 and 149 to 159. <span style="color:#08ff35; font-weight:700;">NOTE: This paragraph has been lifted from an AI analysis and needs further checking for confirmation and accuracy.</span>
+
+  <p class="surah-intro">The opening of the surah establishes the oneness of God and shows the network it uses as an information bundle.
+  <br><br>
+  إِنَّ إِلَٰهَكُمْ لَوَاحِدٌ
+  <br><br>
+  "Indeed, your God is One.” (ayah 4). That is immediately followed by the cosmic ordering of heavens, earth, and the “sunrises” (ayah 5). 
+  </p>
+
+  <p class="surah-intro">Later, however, the sūrah repeatedly attacks claims that God has partners, daughters, sons, or relationships with jinn, or a lineage. This is important because shirk is being represented relationally. It isn't simply a wrong proposition about God's number. It constructs an alternative network of divine representations and thereby the mirror social and spiritual networks among people.</p>
+
+  <p class="surah-intro">The sūrah smashes that network by asking who actually created the beings involved. Alhamdulillah.
+  </p>
+
+  <p class="surah-intro">The story of Noah shows the transmission of his good mention, and says that that is how those who do good are rewarded by The Divine. Subhaanallah. The story is in aayaat 75 - 81. The story of Abraham does the same, and both these true stories display the monotheistic alignment, obedience, and differentiation of the two great prophets they cover.
+  </p>
+
+  <p class="surah-intro">Moses and Aaron are then presented in much the same way. God, Most Exalted, says "That is how we reward those who do good", and "They were two of our faithful servants". Subhaanallah. Then Elias. Then Lot. Then Jonah. They are all from among the 'ibaadullahi l mukhlasiin, the purified servants of Allah. Subhaanallah. Will you pray for peace to be upon them?
+  </p>
+
+  <p class="surah-intro">What is the lesson to be taken from all this? Get in position. Line up to glorify God. Line up in rows, and line up by obeying The Lord of Mankind. Subhaanallah. (Aayaat 154-166). Do not attribute wrong things to God. It creates false networks that end up in Hell in a league of suffering. Glory be to God, free from what they attribute!
+  </p>
+
+  <p class="surah-intro">Another false network is the satanic/poetic transmission network mentioned in aayaat 221 to 223. “Shall I inform you upon whom the devils descend? They descend upon every sinful liar." This produces a network with a characteristic transmission pattern. Devils whisper to susceptible human beings, generating false speech, and it is transmitted to others.
+  </p>
+
+  <p class="surah-intro">The sūrah then contrasts this with the prophetic transmission network. God reveals to his messengers, they pass the message to truthful human beings, showing two competing information networks. One transmits dhikr, the other transmits falsehood.
+  </p>
+
+  <p class="surah-intro">The false genealogy network is mentioned in aayaat 149 to 159. The polytheists construct a relational graph involving, God, the angels, gender, offspring, and lineage. The Qur'an breaks the graph by challenging each proposed edge.</p>
+
+  <p class="surah-intro">The sūrah repeatedly asks, in effect, "Where did this connection come from?", and the answer is that it has no divine warrant. This is contrasted with the angels' own statement near the end of the passage, "There is none among us except that he has a known position.” (ayah 164). Further, “And indeed, we are those who stand in rows” (ayah 165).</p>
+
+  <p class="surah-intro">The angelic organization is not an arbitrary network of relationships. It has position, differentiation, alignment, obedience, and remembrance. The false network has projection, invented relation, attribution, and confusion. Subhaanallah.</p>
+
+  <p class="surah-intro">The outcomes of the surah are tasbih and tahmid. God is glorified and praised. The disbelievers are destroying themselves. Leave them alone for time. They are being warned and destroyed, and you don't have to engage with them in the whole life cycle of that process. Warning yes, destruction no, so see, and they will see. Subhaanallah. Did Moses destroy Firaun? No. He warned him and did a lot of tasbih. Abraham, Noah, and the other prophets mentioned in the surah maintained their duties to God, except Jonah, who failed for a while, yet eventually, he did tasbih as well.</p>
+
+  <p>You can't navigate their system, because the devils are chaotic. The Islamic rows are easy to navigate. Alhamdulillah. Alhamdulillah. Do solah on time, in rows, and facing the right direction. Bring the dzikr of tilawah. This leads you to a purified state where God protects you. Dear reader, He has said that his messengers are helped and will be victorious. So, get into position. It is a known position, maqaamun ma'luumun, since the co-ordinates are clear enough.</p>
+
+<!-- ============ SAD ============ -->
+
+<h3 id="surah-sad">Sūrat Ṣād (38)</h3>
+<p class="surah-intro">Sad moves between the story of David and Solomon's wisdom and the account of Adam's creation and Iblis's refusal to submit. Both threads matter to the essay: wisdom given to a king is still a granted trust, and the very first act of created intelligence — Adam — receives life only after a divine breath, not before. Solomon's story elsewhere in this surah shows a ruler granted command over wind and jinn alike, yet the surah still frames even that extraordinary power as something asked for and given, not seized or engineered — "grant me a Kingdom" (38:35), not built by Solomon's own unaided skill.</p>
+
+<span class="verse-ref">Sad 38:27–29</span>
+<div class="verse-quote">27. Not without purpose did We Create heaven and earth And all between! That Were the thought of Unbelievers! But woe to the Unbelievers Because of the Fire (of Hell)!
+28. Shall We treat those Who believe and work deeds Of righteousness, the same As those who do mischief On earth? Shall We treat Those who guard against evil, The same as those who Turn aside from the right?
+29. (Here is) a Book which We have sent down Unto thee, full of blessings, That they may meditate On its Signs, and that Men of understanding may Receive admonition.</div>
+<p class="link-explain">This is the Quranic rejection of the very worldview the essay identifies as CODE's hidden curriculum: that reality is "increasingly explainable without reference to God," as if creation were a purposeless accumulation of mechanism. Verse 27 states outright that heaven and earth were not created "without purpose" — that assumption belongs to "the thought of Unbelievers." Verse 29 then supplies the corrective: a Book sent down so that people may meditate on its signs, exactly the missing chapter the essay says CODE never opens.</p>
+
+<span class="verse-ref">Sad 38:71–73</span>
+<div class="verse-quote">71. Behold, thy Lord said To the angels: "I am About to create man From clay:
+72. "When I have fashioned him (In due proportion) and breathed Into him of My spirit, Fall ye down in obeisance Unto him."
+73. So the angels prostrated themselves, All of them together:</div>
+<p class="link-explain">Man's very existence as a knowing, coding, communicating being begins with a divine breath given after the clay is fashioned — not the reverse. This is the theological root of the essay's claim that "intelligence becomes a trust granted by Allah" rather than a property that accumulates automatically once matter reaches sufficient complexity. Even the first mind in creation had to receive its spirit; it did not generate it.</p>
+
+<!-- ============ AZ-ZUMAR ============ -->
+<h3 id="surah-azzumar">Sūrat az-Zumar (39)</h3>
+<p class="surah-intro">"The Crowds" — a surah devoted almost entirely to sincerity of worship, the incomparability of God, and the difference between those who know and those who do not. Its opening verses (39:2-4) already anchor the Introduction above; the passages here extend that same monotheistic foundation into the language of creation and revelation. The surah's recurring rhetorical question — "are those equal, those who know and those who do not know?" (39:9) — could stand as a one-line summary of the entire dispute between the essay and a purely secular history of computation: knowledge that begins with sincere devotion and knowledge that does not are not, in the end, the same kind of knowledge at all.</p>
+
+<span class="verse-ref">Az-Zumar 39:5–7</span>
+<div class="verse-quote">5. He created the heavens And the earth In true (proportions): He makes the Night Overlap the Day, and the Day Overlap the Night: He has subjected The sun and the moon (To His law): Each one follows a course For a time appointed. Is not He the Exalted In Power—He Who forgives Again and again?
+6. He created you (all) From a single Person: Then created, of like nature, His mate; and He Sent down for you eight head Of cattle in pairs: He makes you, In the wombs Of your mothers, In stages, one after another, In three veils of darkness. Such is God, your Lord And Cherisher: to Him belongs (All) dominion. There is No god but He: then How are ye turned away (From your true Centre)?
+7. If ye reject (God), Truly God hath no need Of you; but He liketh not Ingratitude from His servants: If ye are grateful, He Is pleased with you.</div>
+<p class="link-explain">"In true (proportions)" and "in stages, one after another" describe creation, gestation, and cosmic order as processes with a lawful sequence, not accidents of accumulation. This directly supports the essay's central reordering: "instead of asking how information became encoded, one asks why ordered creation exists at all." The passage answers that question before it is even fully posed — because the Exalted in Power made it so, in true proportion, on purpose.</p>
+
+<span class="verse-ref">Az-Zumar 39:22–24</span>
+<div class="verse-quote">22. Is one whose heart God has opened to Islam, So that he has received Enlightenment from God, (No better than one hard-hearted)? Woe to those whose hearts Are hardened against celebrating The praises of God! They Are manifestly wandering (In error)!
+23. God has revealed (From time to time) The most beautiful Message In the form of a Book, Consistent with itself, (Yet) repeating (its teaching In various aspects): The skins of those who Fear their Lord tremble Thereat; then their skins And their hearts do soften To the celebration of God's praises. Such is The guidance of God: He guides therewith Whom He pleases, but such As God leaves to stray, Can have none to guide.
+24. Is, then, one who Has to fear the brunt Of the Penalty on the Day Of Judgment (and receive it) On his face, (like one Guarded therefrom)? It will Be said to the wrong-doers: "Taste ye (the fruits Of) what ye earned!</div>
+<p class="link-explain">Enlightenment here is described as something received — "he has received Enlightenment from God" — rather than something achieved by unaided reasoning. This is the exact structure of the essay's claim that "reason without revelation eventually mistakes means for ends." The Book itself is described as internally consistent, a description that resonates strongly with the Islamic Information Insights file's language of a record that is coherent rather than random.</p>
+
+<!-- ============ GHAAFIR ============ -->
+<h3 id="surah-ghaafir">Sūrat Ghāfir (40)</h3>
+<p class="surah-intro">Also called "The Believer," this surah confronts those who dispute God's signs by relying on nothing but unearned authority and worldly strength. Its verses on disputation without evidence speak directly to the introduction's claim, drawn from Fussilat, that truth was never going to be decided by who controls the largest apparatus. The surah takes its name from an unnamed believer within Pharaoh's own household who speaks truth to entrenched state power at personal risk — an image worth holding in mind while reading these verses, since it demonstrates in narrative form exactly the point the essay's introduction makes in argument form: the confrontation with falsehood is not won by whichever side holds the throne.</p>
+
+<span class="verse-ref">Ghaafir 40:56–59</span>
+<div class="verse-quote">56. Those who dispute About the Signs of God Without any authority Bestowed on them,—there is Nothing in their breasts But (the quest of) greatness, Which they shall never Attain to: seek refuge, Then, in God: it is He Who hears and sees (all things).
+57. Assuredly the creation Of the heavens And the earth Is a greater (matter) Than the creation of men: Yet most men understand not.
+58. Not equal are the blind And those who (clearly) see: Nor are (equal) those Who believe and work Deeds of righteousness, and Those who do evil. Little do ye learn By admonition!
+59. The Hour will certainly come: Therein is no doubt: Yet most men believe not.</div>
+<p class="link-explain">"The quest of greatness, which they shall never attain to" is the Quranic diagnosis of any attempt to win the argument between truth and falsehood by accumulating power, status, or apparatus rather than authority granted by God. It reinforces, in almost identical language, the reading of Fussilat given in the Introduction: disputation without divine authorization is driven by a hunger for dominance that the Qur'an says can never actually be satisfied, no matter how large the system built to pursue it becomes.</p>
+
+<span class="verse-ref">Ghaafir 40:62–65</span>
+<div class="verse-quote">62. Such is God, your Lord, The Creator of all things. There is no god but He: Then how ye are delude Away from the Truth!
+63. Thus are deluded those Who are wont to reject The Signs of God.
+64. It is God Who has Made for you the earth As a resting place, And the sky as a canopy, And has given you shape—And made your shapes Beautiful,—and has provided For you Sustenance, Of things pure and good;—Such is God your Lord. So Glory to God, The Lord of the Worlds!
+65. He is the Living (One): There is no god but He: Call upon Him, giving Him Sincere devotion. Praise he To God, Lord of the Worlds!</div>
+<p class="link-explain">"Creator of all things" and "given you shape" describe both cosmic and personal formation as acts of deliberate design rather than emergent accident — reinforcing, once more, the essay's argument against treating order as self-generating. The call at the close, to give God "sincere devotion," is the same devotion the essay places before Abraham's service and before any coding decision a Muslim engineer might make.</p>
+
+<!-- ============ FUSSILAT ============ -->
+
+<h3>Sūrat Fuṣṣilat</h3>
+
+<div class="surah-intro">
+
+  <p>"Explained in Detail". This surah, praise be to God, concerns how a message is delivered clearly. Before going ahead, maybe you should stop and make your intention pure. Remember, Islamic sciences are often at risk of bulldozing the Qur'an with their own agendas, and Islamic information science is no different.</p>
+    
+  <p>The surah itself must be your focus, as a student of the Qur'an. What you can glean from it for information science is a bonus. Well, the surah provides its readers with knowledge about truth, falsehood, and the irrelevance of who controls the loudest platform. It is closer to a comment about the media than about computing.</p>
+
+  <p>God will make hands and feet speak when He wills. He teaches us that he uses knowledge. He has knowledge of the hour and knowledge of the design of the Heavens and the Earth. He has sent the book in detail and theferfore, people who genuinely do engage knowledge will be able to benefit from the detail.</p>
+  
+  <p>The surah explicitly acknowledges that a recipient or target of any message has the freedom to refuse, even refuse a clearly delivered message, even if exercising that freedom is foolish and will lead to condemnation. Screened hearts, deafened ears. It shows that the clarity of a transmission, on its own does not guarantee either reception or belief.</p>
+  
+  <p>Information theory in the twentieth-century sense can measure a channel's clarity, but it has very little vocabulary for a heart that chooses, in full possession of a clear signal, to remain veiled from it.</p>
+  
+  <p>A topic name for the surah could be "falsehood unraveled", however the surah is more compnot that simple. It goes beyond that. It outlines the method for dismantling whatever falsehood is present in a society or in a community, and at the same time how falsehood is overcome.</p>
+  
+  <p>It gives a game plan to the Believers, so that they know what they have to follow and what they have to do in order to overcome whatever falsehood has become dominant within the society or the community. God willing.</p>
+
+  <p>It isn't exactly clear to me yet how that applies to information systems. I hope that, God willing, in time it will become clearer.</p>
+
+  </div>
+
+<div class="verse-ref">Fussilat aayaat 1 to 8</div>
+
+<div class="verse-quote">In The Name of God, The Most Merciful, The Especially Merciful<br>
+1. Hā-Mīm<br>
+2. A revelation from The Most Gracious, The Most Merciful.<br>
+3. A book, whereof the verses are explained in detail; a reading in plain language for people who use knowledge,<br>
+4. Giving Good News and Admonition, yet most of them turn away and so they hear not.<br>
+5. They say: "Our hearts are under veils from that to which you invite us, and in our ears is a deafness, and between us and you is a screen: so do what you will. For us, we shall do what we will.<br>
+6. Say: "I am but a man like you. It is revealed to me y inspiration that your God is One God so stand true to Him, and ask for his forgiveness." And woe to those who join gods with God,<br>
+7. Those who practise not regular charity, and who even deny the Hereafter.<br>
+8. For those who believe and work deeds of righteousness is a reward that will never fail.
+</div>
+
+<div class="quran-explanation">
+
+  <p>The surah's name, "explained in detail", describes revelation as a communication that is deliberately and carefully delivered in a language people can understand. This is the right model of information and it contrasts the twentieth-century history which has allowed technological power to drive mankind into mass communication that reduces the mercy and care in information systems.</p>
+
+  <p>Muslims must avoid falling into that drift, and what I mean is the drift into imprecise communication.</p> 
+  
+  <p>In Islam, God's religion, the message from God is inseparable from a culture that allows clear, active, and consequential information to hold its place. The screen and deafness described in verse 5 are not technical failures of transmission; they are human refusals. It is the effect of knowledge without humility.</p>
+
+  </div>
+
+  <div class="verse-ref">Fussilat aayaat 9 to 12</div>
+
+  <div class="verse-quote">9. Say: Do you deny Him Who created The earth in two days? And do you join equals With Him? He is The Lord of The Worlds.<br>
+10. He set on it mountains standing firm, high above it, and bestowed blessings on the Earth, and measured therein all things to give them nourishment in due proportion, in four days, in accordance with the need of those who seek sustenance.<br>
+11. Moreover He comprehended in his design the sky, and it had been as smoke. He said to it and to the earth: "Come together, willingly or unwillingly." They said: "We do come together, in willing obedience."<br>
+12. So he completed them as seven firmaments in two days, and He assigned to each heaven its duty and command. And We adorned the lower heaven with lights, and guard. Such is the decree of The Exalted in Might, The Knower.</div>
+
+<div class="quran-explanation">
+
+  <p>God Almighty makes mention here of his measure and his command, and it seems to be that it is a proof of his supreme knowledge and an invitation to engage knowledge. This is creation following ordered instructions.</p>
+  
+  <p>The sky and earth are described as answering a command with obedience. This is another version, this time on a cosmic scale, of the lesson that the bee's order is a manifestation of prior guidance, or rather, inspiration, and not an achievement of the bee's own devising.</p>
+
+  </div>
+  
+<div class="verse-ref">Fussilat aayaat 19 to 23</div>
+<div class="verse-quote">19. On the Day that The enemies of God Will be gathered together To the Fire, they will Be marched in ranks.<br>
+20. At length, when they reach The (Fire), their hearing, Their sight, and their skins Will bear witness against them, As to (all) their deeds.<br>
+21. They will say to their skins: "Why bear ye witness Against us?" They will say: "God hath given us speech,—(He) Who giveth speech To everything: He created You for the first time, And unto Him were ye To return.<br>
+22. "Ye did not seek To hide yourselves, lest Your hearing, your sight, And your skins should bear Witness against you! But Ye did think that God Knew not many of the things That ye used to do!<br>
+23. "But this thought of yours Which ye did entertain Concerning your Lord, hath Brought you to destruction, And (now) have ye become Of those utterly lost!"</div>
+
+<div class="quran-explanation">
+
+  <p>"God hath given us speech — He Who giveth speech to everything" is a direct statement that the capacity to encode and transmit information — speech itself — is a granted faculty, not a self-originating one. It also shows the reach and the significance of that capacity. For Islamic information science, this is a foundational principle. The passage extends the record-keeping theology of verse 12 of Yaa Siin. The body itself becomes a witness because God gives it the capacity to bear witness. Nothing about this testimony is autonomous. It is because God gives it speech. He is the source of all speech. He is The Almighty. He is The Witness. Glory be to Him! It is not within mankind's power to switch that capacity on or off; every organ that speaks does so because it was given speech.</p>
+
+  <p>In fact, mankind generally misapprehends this capacity. It is only by guidance that humanity apprehends it. The idea that information stripped of meaning gradually becomes detached from every higher purpose, which was stated earlier, is proven by this passage. The capacity to encode and transmit information is not a neutral, self-sufficient fact, but a faculty granted by God, and unless we are grateful enough and humble enough to recognize this gift, we will misuse it. Pray to God that he save you from that position. Whatsapp group administrators, newsletter writers, email marketing gurus, influencers, actors and actresses, singers, poets, programmers, and anybody working in media, take note. The power to encode and transmit messages is a trust. Glory to be God. We will answer for how we use it.</p>
+
+  </div>
+
+<div class="verse-ref">Fussilat aayaat 33 to 37</div>
+<div class="verse-quote">33. Who is better in speech Than one who calls (men) To God, works righteousness, And says, "I am of those Who bow in Islam"?<br>
+34. Nor can Goodness and Evil Be equal. Repel (Evil) With what is better: Then will he between whom And thee was hatred Become as it were Thy friend and intimate!<br>
+35. And no one will be Granted such goodness Except those who exercise Patience and self-restraint,—None but persons of The greatest good fortune.<br>
+36. And if (at any time) An incitement to discord Is made to thee By the Evil One, Seek refuge in God. He is the One Who hears and knows All things.<br>
+37. Among His Signs are The Night and the Day, And the Sun and the Moon. Adore not the sun And the moon, but adore God, Who created them, If it is. Him ye wish To serve.</div>
+
+<div class="quran-explanation">
+
+  <p>This passage supplies the practical method that follows from the preceding section of Surah Fussilat, aayaat 26-33. Since the contest between truth and falsehood is not won by controlling the loudest platform, it is won in other ways. It is won by better speech, patient self-restraint, and repelling evil with what is better. Glory be to God! The blessings of Surah Fussilat are a bounty from God and a mercy from Him. Strive to learn and apply these principles in your life. Be grateful for the guidance and for the capacity you have. The capacity to speak, or to read, or to write, or to use media. All of them carry more responsibility than most of us realise.</p>
+
+</div>
+
+<h3 id="total-knowledge-fussilat">God's Total Knowledge in Surah Fussilat</h3>
+
+<div class="quran-explanation">
+
+<p>Fussilat Tafsir by Myself With AI Assistance</p>
+
+<p>There is naẓm here, which means something systematic, and the word العليم carries a significant message for the sūrah.</p>
+
+<p>Ibn ʿĀshūr said: taqdīr is "placing a thing according to a particular measure," and he explicitly connects 41:12 with Yā Sīn 36:38. In Yā Sīn he says that العلم is appropriate to the "beautiful, precise order" of the celestial system. </p>
+
+<p>Starting at this ayah, let us look for patterns:
+
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+
+The immediate context is:
+
+فَقَضَاهُنَّ سَبْعَ سَمَاوَاتٍ فِي يَوْمَيْنِ وَأَوْحَىٰ فِي كُلِّ سَمَاءٍ أَمْرَهَا ۚ وَزَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ وَحِفْظًا ۚ ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+
+So He completed them as seven heavens in two days, and revealed in each heaven its command; and We adorned the lowest heaven with lamps and as protection. That is the determination of the Mighty, the All-Knowing.</p>
+
+<p>العليم is attached to measured ordering, proportioning, and determining. This is not merely stating that God created things. It is showing a process of creation that includes differentiation, proportion, function, order, and preservation.</p>
+
+<p>God has chosed to use العليم here. The universe is ordered according to knowledge.</p>
+
+<p>Now I shall look further outward from that ayah.</p>
+
+<p>Three verses backwards are aayaat 9 to 11.</p>
+
+<p>Ayah 9. The Creator is the Lord of the worlds</p>
+
+<p>أَئِنَّكُمْ لَتَكْفُرُونَ بِالَّذِي خَلَقَ الْأَرْضَ... وَتَجْعَلُونَ لَهُ أَندَادًا ۚ ذَٰلِكَ رَبُّ الْعَالَمِينَ</p>
+
+<p>Ayah 10. Taqdīr appears before the word al-ʿAlīm</p>
+
+<p>وَقَدَّرَ فِيهَا أَقْوَاتَهَا</p>
+
+<p>He determined its provisions. This is important because taqdir has already appeared one verse before the culminating phrase</p>
+
+<p>ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>So ayah 12 is not introducing an unrelated idea. It is summarising the preceding creation account.</p>
+
+<p>Ibn ʿĀshūr says that "that" points from ayah 10 through the end of ayah 12.</p>
+
+<p>There is a progression there for the interested listener, so try to keep the surah's flow in mind, God willing. Recite it as a unit, and take it slowly, God willing.</p>
+
+<p>قَدَّرَ 
+then تَقْدِير</p>
+
+<p>He apportioned, and that apportionment is the determination of the All-Knowing.</p>
+
+<p>Ayah 11. The heavens and earth respond obediently, and I ask myself, "Could they obey without having some kind of knowledge?"</p>
+
+<p>فَقَالَ لَهَا وَلِلْأَرْضِ ائْتِيَا طَوْعًا أَوْ كَرْهًا ۖ قَالَتَا أَتَيْنَا طَائِعِينَ</p>
+
+<p>The heavens and earth respond:</p>
+
+<p>أَتَيْنَا طَائِعِينَ</p>
+
+<p>This is remarkable in relation to العليم. The earth you are on was able to willingly respond to God, The Almighty. Glory be to Him!</p>
+
+<p>Next, I will move several verses forward to aayaat 13 to 20. Here, the Qur'an makes a transition. It moves from the ordered cosmos to disordered humanity.</p>
+
+<p>Ayah 13. They turn away</p>
+
+<p>فَإِنْ أَعْرَضُوا فَقُلْ أَنذَرْتُكُمْ...</p>
+
+<p>The contrast is already established. The heavens and earth said:</p>
+
+<p>أَتَيْنَا طَائِعِينَ</p>
+
+<p>while human beings may turn away. That makes the العليم immediately relevant to moral history. The One who knows and orders the heavens also knows what happens when human beings refuse His command.</p>
+
+<p>What has all this got to do with Islamic information science? I still find it hard to say it concisely. Perhaps because the applications of information technology vary so much from each other. It points to the risk, though. What I mean is the risk of creating knowledge systems.</p>
+
+<p>Ayah 14. The messengers came saying:</p>
+
+<p>أَلَّا تَعْبُدُوا إِلَّا اللَّهَ</p>
+
+<p>But the people answer:</p>
+
+<p>إِنَّا بِمَا أُرْسِلْتُم بِهِ كَافِرُونَ</p>
+
+<p>I cannot say exactly how the ayah fits the flow of the aayaat around it.</p>
+
+<p>Ayah 15 is almost a commentary on العزيز</p>
+
+<p>ʿĀd say:</p>
+
+<p>مَنْ أَشَدُّ مِنَّا قُوَّةً</p>
+
+<p>"Who is stronger than us?" and God replies:</p>
+
+<p>أَوَلَمْ يَرَوْا أَنَّ اللَّهَ الَّذِي خَلَقَهُمْ هُوَ أَشَدُّ مِنْهُمْ قُوَّةً</p>
+
+<p>Did they not see that God, Who created them, is stronger than them?</p>
+
+<p>Ibn ʿĀshūr makes the connection explicitly. Their failure was not knowing the implication of their own existence. If they recognised that they themselves were created, that should have been enough to recognise that their Creator possesses greater power.</p>
+
+<p>So the pair in ayah 12 is unfolding.</p>
+
+<p>العزيز</p>
+
+<p>Power over creation. He created them. That is a power, and specifically the power to create. It actually suggests that they should obey Him. Commanding it to exist shows the inability of creation to resist Him.</p>
+
+<p>And:</p>
+
+<p>العليم</p>
+
+<p>The next verses develop both.</p>
+
+<p>In aayaat 16 to 18 his knowledge becomes judgment. ʿĀd are destroyed.</p>
+
+<p>لِنُذِيقَهُمْ عَذَابَ الْخِزْيِ</p>
+
+<p>Thamūd are destroyed.</p>
+
+<p>بِمَا كَانُوا يَكْسِبُونَ</p>
+
+<p>And then</p>
+
+<p>وَنَجَّيْنَا الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ</p>
+
+<p>There is a moral differentiation.</p>
+
+<p>Surah At-Talaq gives a very clear manifestation of this matter. Taqwa is mentioned throughout the surah. The command of God is also mentioned there repeatedly. Furthermore, the seven heavens are mentioned in the last ayah of At-Talaq as a proof of God's perfect knowledge. Glory be to God.</p>
+
+<p>This is another dimension of العليم. He does not merely know the universe as an abstract system. He knows the moral reality of human beings.</p>
+
+<p>Ibn ʿĀshūr notes that the salvation of the believers is deliberately set against the destruction of the two peoples, and describes وكانوا يتقون as their established practice of taking precautions against God's anger and punishment.</p>
+
+<p>I, myself, see that later in the surah the command to seek refuge with God ties together these preceding issues and shows it as part of the solution. That is ayah 36. It is connected to the struggle of good against evil.</p>
+
+<p>It is particularly interesting, and this time it's me saying that, not AI, that the ayah says that God is AllHearing and Allknowing. Indeed, He is العليم.</p>
+
+<p>I think it's very important to remember that command. We ourselves can have an ongoing place in the plan of The Creator, The Provider, The Almighty who is AllKnowing, by seeking refuge in Him. He knows what the situation is and what the solution is. Praise be to God.</p>
+
+<p>Continuing the investigation, in aayaat 19 and 20 knowledge becomes testimony</p>
+
+<p>This is a connection.</p>
+
+<p>وَيَوْمَ يُحْشَرُ أَعْدَاءُ اللَّهِ إِلَى النَّارِ...</p>
+
+<p>Then</p>
+
+<p>شَهِدَ عَلَيْهِمْ سَمْعُهُمْ وَأَبْصَارُهُمْ وَجُلُودُهُم بِمَا كَانُوا يَعْمَلُونَ</p>
+
+<p>Their own faculties testify against them. Now consider it against ayah 12.</p>
+
+<p>تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>to</p>
+
+<p>شَهِدَ عَلَيْهِمْ... بِمَا كَانُوا يَعْمَلُونَ</p>
+
+<p>The One who knows the created order also knows their deeds. Nothing has escaped the divine knowledge.</p>
+
+<p>And then God, The Most Merciful, The Especially Merciful makes the connection completely explicit in ayah 22:</p>
+
+<p>وَلَٰكِن ظَنَنتُمْ أَنَّ اللَّهَ لَا يَعْلَمُ كَثِيرًا مِّمَّا تَعْمَلُونَ</p>
+
+<p>You assumed that God did not know much of what you were doing. That is one of the most important continuations of العليم. The people who rejected the divine knowledge revealed in the ordered cosmos eventually reveal the problem. They misjudged his knowledge of themselves.</p>
+
+<p>So, in ayah 12, God's knowledge explains the order of the heavens. In aayaat 20 to 22, his knowledge encompasses the deeds of all people and the consequences those deeds may bear. The same العليم governs both domains.</p>
+
+<p>Now I will zoom all the way out to the beginning of sūrah Fuṣṣilat to look for grounding of this العليم theme in the frame of the surah.</p>
+
+<p>The opening is usually relevant to whatever else is found in a surah.</p>
+
+<p>Ayah 2 says</p>
+
+<p>تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+<p>The Qur'an comes from The Most Merciful, The Especially Merciful. Ayah 3 says</p>
+
+<p>كِتَابٌ فُصِّلَتْ آيَاتُهُ قُرْآنًا عَرَبِيًّا لِّقَوْمٍ يَعْلَمُونَ</p>
+
+<p>A book whose verses have been <i>fuṣṣilat</i>, made distinct, for a people who know. So the sūrah begins with revelation, explanation, and the interface of knowledge, then aayaat 9 to 12 give the reminder of the quartzite connections between creation, provision, obedience, and knowledge.</p>
+
+<p>I put "quartzite" there. It was me, not AI. I just couldn't think of a better word.</p>
+
+<p>Then ayah 13 onward gives the human dimension of turing away from the Lordship of The Almighty, The Allknower. Rejection creates consequences and He has knowledge of what our deeds are and what the consequences will be.</p>
+
+<div class="spacer" style="border-top:solid 24px rgba(162, 0, 97, 0.944);"></div>
+<div class="spacer"></div>
+<div class="spacer"></div>
+
+<p class="text" style="color:rgb(255, 0, 51); font-size:2rem;">THE REST OF THIS SECTION NEEDS EDITING BEFORE IT CAN BE USED FOR TEACHING</p>
+<div class="spacer"></div>
+<div class="spacer"></div>
+<div class="spacer" style="border-bottom:solid 24px rgba(162, 0, 97, 0.944);"></div>
+
+<p>The same vocabulary of knowledge, hearing, turning away, clarification, and warning keeps reappearing. It seems that this is why the name Fuṣṣilat itself matters. The Qur'an is explained in detail, with one thing clearly distinguished from another. The consequences are made clear.</p>
+
+<p>That, to me, is undeniably informative. It is an information system, and although I seem to struggle with mapping to out to our present day real world information systems, I will persist, God willing.</p>
+
+<p>AI said that the book and the cosmos are therefore functioning as two kinds of āyāt.</p>
+
+<p>Then it said there is a connection of two mentions of <i>tanziil</i>. It was off, but here is the straightened version.</p>
+
+<p>At the beginning of the surah, God says:
+تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+<p>At 41:12:
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>At 41:42, He says
+تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ</p>
+
+<p>The sūrah joins revelation with divine attributes before and after the knowledge aayaat. The Qur'an is not merely a verbal object dropped into history. It is manifest gift from the Owner of Perfect Divine Wisdom, Knowledge, Mercy, and Honour.</p>
+
+<p>Now I will go to the end, aayaat 41 to 54. It seems that the whole structure becomes beautiful. The latter part returns to the Qur'an itself.</p>
+
+<p>إِنَّ الَّذِينَ كَفَرُوا بِالذِّكْرِ لَمَّا جَاءَهُمْ ۖ وَإِنَّهُ لَكِتَابٌ عَزِيزٌ</p>
+
+<p>They who disbelieved in the Reminder when it came to them - it is indeed a mighty Book.</p>
+
+<p>Glory be to God. Have you ever heard that the Qur'an is كِتَابٌ عَزِيزٌ ?</p>
+
+<p>Notice:</p>
+
+<p>Ayah 12
+الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>Ayah 41
+لَكِتَابٌ عَزِيزٌ</p>
+
+<p>The word عزيز returns.</p>
+
+<p>And ayah 42 continues:</p>
+
+<p>تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ</p>
+
+<p>The Qur'an is revelation from the Wise, Praiseworthy. Is it that the cosmic تقدير and the Qur'anic تنزيل are in parallel? Well, I do not have any doubt that they are. The One who ordered the cosmos has also revealed the Book.</p>
+
+<p>He also has knowledge of the unseen, of course, and this is the missing link. Let us look at ayah 47. Knowledge of the unseen is another knowledge chapter, and it is one that God alone is the master of. Glory be to Him. I do not have a name for it, but The Allknower, الْعَلِيمِ, is the name I accept.</p>
+
+<p>The sūrah moves toward the Hour:
+إِلَيْهِ يُرَدُّ عِلْمُ السَّاعَةِ</p>
+
+<p>To Him is referred the knowledge of the Hour. Ibn ʿĀshūr points out that the grammatical construction gives an emphatic restriction: knowledge of the Hour belongs to God, not to the prophet or anyone else.</p>
+
+<p>This is a major development of العليم. At ayah 12, we see his knowledge in what He has ordered. At ayah 47, we encounter what belongs exclusively to His unseen knowledge.</p>
+
+<p>The next verse extends this.</p>
+
+<p>وَمَا تَخْرُجُ مِن ثَمَرَاتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِ</p>
+
+<p>No fruit emerges, no female conceives or gives birth, except by his knowledge.</p>
+
+<p>We have returned to something introduced within the first page of the surah, sustenance.</p>
+
+<p>Glory be to God. Then in ayah 53, the macrocosm and microcosm are brought together by the ayah.</p>
+
+<p>سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</p>
+
+<p>We shall show them Our signs in the horizons and in themselves until it becomes clear to them that it is the truth. Glory be to God.</p>
+
+<p>The final verse closes the circle. The sūrah ends</p>
+
+<p>أَلَا إِنَّهُمْ فِي مِرْيَةٍ مِّن لِّقَاءِ رَبِّهِمْ ۗ أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ</p>
+
+<p>Indeed, they are in doubt concerning the meeting with their Lord. Indeed, He encompasses all things.</p>
+
+<p>This is the enormous macro-level counterpart to:</p>
+
+<p>الْعَلِيمِ</p>
+
+<p>The sūrah began with:
+لِقَوْمٍ يَعْلَمُونَ
+"for a people who know."
+And ends with:</p>
+
+<p>بِكُلِّ شَيْءٍ مُّحِيطٌ
+"He encompasses all things."</p>
+
+<p>So human knowledge is placed at one end, and divine comprehensive knowledge at the other.</p>
+
+<p>The problem of the disbelievers is therefore not simply that they lack information.</p>
+
+<p>It is that their epistemology is wrong.</p>
+
+<p>They hear but do not hear.</p>
+
+<p>They see but do not see.</p>
+
+<p>They are confronted with signs but reject their meaning.</p>
+
+<p>They think Allah does not know their deeds.</p>
+
+<p>They doubt the meeting with Him.</p>
+
+<p>And the sūrah answers:</p>
+
+<p>أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ
+There is nothing outside His encompassing knowledge.</p>
+
+<p>13. The most striking internal chain
+I would map the sūrah's movement like this:
+41:3
+
+لِقَوْمٍ يَعْلَمُونَ
+People who know
+↓
+41:9–10
+
+خَلَقَ... وَقَدَّرَ
+He creates and measures
+↓
+41:11
+
+أَتَيْنَا طَائِعِينَ
+Creation submits to His command
+↓
+41:12
+
+تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+The order is the determination of the Mighty, the All-Knowing
+↓
+41:15
+
+أَوَلَمْ يَرَوْا
+Did they not see/know?
+↓
+41:17
+
+فَهَدَيْنَاهُمْ
+We guided them
+↓
+41:20
+
+شَهِدَ عَلَيْهِمْ
+Their own faculties testify
+↓
+41:22
+
+ظَنَنتُمْ أَنَّ اللَّهَ لَا يَعْلَمُ
+You thought Allah did not know
+↓
+41:42
+
+تَنزِيلٌ مِنْ حَكِيمٍ حَمِيدٍ
+The Book is revelation from the Wise
+↓
+41:47
+
+إِلَيْهِ يُرَدُّ عِلْمُ السَّاعَةِ
+To Him belongs knowledge of the Hour
+↓
+41:53
+
+سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ
+We will show them Our signs in the horizons and themselves
+↓
+41:54
+
+بِكُلِّ شَيْءٍ مُّحِيطٌ
+He encompasses all things.
+That is a remarkably coherent knowledge arc.</p>
+
+<p>14. And this may explain the role of العزيز العليم better than looking at the name in isolation
+The two Names divide the sūrah's argument beautifully.</p>
+
+<p>العزيز — The Mighty
+His power is visible in:
+creating the earth,
+raising/ordering the heavens,
+commanding them,
+destroying ʿĀd and Thamūd,
+defeating those who claim superior strength,
+protecting the heavens,
+giving victory to His messengers,
+bringing about the final meeting.</p>
+
+<p>The very next historical example after 41:12 says:
+مَنْ أَشَدُّ مِنَّا قُوَّةً
+and Allah answers:
+اللَّهُ ... أَشَدُّ مِنْهُمْ قُوَّةً. 
+I
+Islamweb</p>
+
+<p>So العزيز is immediately unfolded narratively.</p>
+
+<p>العليم — The All-Knowing
+His knowledge is visible in:
+the precise apportionment of creation,
+the command assigned to each heaven,
+the guidance sent through revelation,
+knowledge of people's choices,
+knowledge of their deeds,
+the testimony of their own bodies,
+knowledge of the Hour,
+knowledge of every fruit, pregnancy and birth,
+the signs in the horizons and themselves,
+and finally His encompassing of everything.</p>
+
+<p>So العزيز corresponds especially to power over the created order.
+العليم corresponds especially to knowledge of the order, its purposes, its inhabitants, their deeds, and their final destinies.</p>
+
+<p>That is consistent with Ibn ʿĀshūr's explicit observation in Yā Sīn: ʿizzah suits the subjugation of the great celestial body, while ʿilm suits the precise and wondrous order. 
+I
+Islamweb</p>
+
+<p>15. One more remarkable thing: ʿilm → hudā → istiqāmah
+The beginning tells us the Qur'an is:
+لِقَوْمٍ يَعْلَمُونَ
+But the practical command immediately following is:
+فَاسْتَقِيمُوا إِلَيْهِ وَاسْتَغْفِرُوهُ
+"Then be upright toward Him and seek His forgiveness."</p>
+
+<p>So Qur'anic knowledge is not merely intellectual accumulation.</p>
+
+<p>It should produce:</p>
+
+<p>ʿilm → recognition → faith → istiqāmah → taqwā.</p>
+
+<p>And this is precisely what we see in the middle:</p>
+
+<p>وَنَجَّيْنَا الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ</p>
+
+<p>And at 41:30:
+إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا...</p>
+
+<p>So the sūrah's conception of knowledge is existential. True knowledge of Allah should straighten the human being.</p>
+
+<p>This is also close to al-Biqāʿī's formulation of the overall purpose of the sūrah: he describes its central concern as teaching that true knowledge is what Allah, whose knowledge and power encompass everything, has chosen to teach His servants through His revealed law—and that this knowledge leads to faith and steadfast obedience. 
+I
+Islamweb</p>
+
+<p>16. So what is the deepest connection?
+I would put it this way:
+The sūrah is about the correspondence between three kinds of "āyāt":</p>
+
+<p>1. Āyāt of revelation
+كِتَابٌ فُصِّلَتْ آيَاتُهُ
+The Qur'an is fuṣṣilat.
+2. Āyāt of creation
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+The cosmos is precisely muqaddar.
+3. Āyāt within the human self
+سَنُرِيهِمْ آيَاتِنَا ... فِي أَنفُسِهِمْ
+The human being himself becomes evidence.</p>
+
+<p>And all three converge on:</p>
+
+<p>أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ
+He encompasses all things.</p>
+
+<p>So العليم at 41:12 is not an isolated divine-name ending.</p>
+
+<p>It sits at the point where the Qur'an says, in effect:</p>
+
+<p>Look at the order of the universe: it is measured.
+Look at the history of nations: it is morally ordered.
+Look at your own body: it will testify.
+Look at revelation: it is precisely explained.
+Look at the horizons and yourselves: they will disclose the truth.
+And finally understand: none of this lies outside the knowledge of the One who encompasses everything.</p>
+
+<p>That, I think, is one of the strongest naẓm-based readings available around ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ—and it also explains why Ibn ʿĀshūr's apparently brief remark about التقدير and العزيز العليم opens into so much of the sūrah. 
+Sources</p>
+
+
+</div>
+
+<div class="spacer"></div>
+
+<h3 id="total-knowledge-yaasiin-fussilat">God's Total Knowledge in Yaa Siin and Fussilat</h3>
+
+<p>Fussilat Tafsir by Myself With AI Assistance</p>
+
+<p>﻿</p>
+
+<p>1/ What does this say?
+
+2/ What ayah in surah Yaa Siin uses this form?
+
+3/ What do others say about it?</p>
+
+<p>The bot replied:</p>
+
+<p>Yes. There is a very rich munāsabah / naẓm here, and the particular word العليم is a surprisingly good hinge for reading the whole sūrah.</p>
+
+<p>I would distinguish between what the mufassirūn explicitly say and the connections that emerge when the verses are read together according to the sciences of Qur'anic coherence. Ibn ʿĀshūr himself gives us the first key: taqdīr is "placing a thing according to a particular measure," and he explicitly connects 41:12 with Yā Sīn 36:38. In Yā Sīn he says that العلم is appropriate to the "beautiful, precise order" of the celestial system. </p>
+
+<p>Step 1.
+Start at the centre: 
+
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+
+The immediate context is:
+
+فَقَضَاهُنَّ سَبْعَ سَمَاوَاتٍ فِي يَوْمَيْنِ وَأَوْحَىٰ فِي كُلِّ سَمَاءٍ أَمْرَهَا ۚ وَزَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ وَحِفْظًا ۚ ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+
+So He completed them as seven heavens in two days, and revealed in each heaven its command; and We adorned the lowest heaven with lamps and as protection. That is the determination of the Mighty, the All-Knowing.</p>
+
+<p>Notice what العليم is attached to:
+
+تقدير 
+— measured ordering, proportioning, determining.</p>
+
+<p>This is not merely stating that Allah created things.</p>
+
+<p>It is showing a process creation → differentiation → proportion → function → order → preservation.</p>
+
+<p>That is why العليم is apt. The universe is not simply powerful; it is ordered according to knowledge.</p>
+
+<p>Ibn ʿĀshūr's observation in Yā Sīn is very useful to this: the ʿilm is appropriate because of the "beautiful, precise system" governing the heavenly bodies.</p>
+
+<p>But now look outward.</p>
+
+<p>Step 2.
+Three verses backwards: 41:9–11</p>
+
+<p>41:9 — The Creator is the Lord of the worlds</p>
+
+<p>أَئِنَّكُمْ لَتَكْفُرُونَ بِالَّذِي خَلَقَ الْأَرْضَ... وَتَجْعَلُونَ لَهُ أَندَادًا ۚ ذَٰلِكَ رَبُّ الْعَالَمِينَ</p>
+
+<p>The problem is not lack of evidence. They are attributing equals to the One who created the earth.</p>
+
+<p>So the sūrah first establishes Who possesses the right to be worshipped.</p>
+
+<p>41:10 — taqdīr appears before the word al-ʿAlīm</p>
+
+<p>وَقَدَّرَ فِيهَا أَقْوَاتَهَا</p>
+
+<p>He determined/proportioned its provisions.</p>
+
+<p>This is important.</p>
+
+<p>تقدير 
+has already appeared one verse before the culminating phrase:
+
+وَقَدَّرَ فِيهَا أَقْوَاتَهَا</p>
+
+<p>He apportioned its sustenance.</p>
+
+<p>Then:</p>
+
+<p>ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>So 41:12 is not introducing an unrelated idea. It is summarising the preceding creation account.</p>
+
+<p>Ibn ʿĀshūr explicitly says that "that" points from 41:10 through the end of 41:12. </p>
+
+<p>There is therefore a beautiful progression:</p>
+
+<p>قَدَّرَ 
+--> تَقْدِير</p>
+
+<p>He apportioned → that apportionment is the determination of the All-Knowing.</p>
+
+<p>41:11 — The heavens and earth respond knowingly/obediently</p>
+
+<p>فَقَالَ لَهَا وَلِلْأَرْضِ ائْتِيَا طَوْعًا أَوْ كَرْهًا ۖ قَالَتَا أَتَيْنَا طَائِعِينَ</p>
+
+<p>Then the heavens and earth respond:</p>
+
+<p>أَتَيْنَا طَائِعِينَ</p>
+
+<p>This is remarkable in relation to العليم.</p>
+
+<p>The cosmos is presented as responsive to the divine command.</p>
+
+<p>So the three preceding verses move:</p>
+
+<p>creation → proportion → command/order</p>
+
+<p>and 41:12 declares that this entire ordered reality is the تقدير of the One whose knowledge encompasses it.</p>
+
+<p>Step 3. Then move eight verses forward: 41:13–20</p>
+
+<p>Here the Qur'an makes an extraordinary transition.
+It moves from the ordered cosmos to disordered humanity.</p>
+
+<p>41:13 — They turn away</p>
+
+<p>فَإِنْ أَعْرَضُوا فَقُلْ أَنذَرْتُكُمْ...</p>
+
+<p>The contrast is already established. The heavens and earth said:</p>
+
+<p>أَتَيْنَا طَائِعِينَ</p>
+
+<p>But human beings often say:</p>
+
+<p>أَعْرَضُوا</p>
+
+<p>The cosmos obeys; the human being turns away.</p>
+
+<p>That makes the العليم immediately relevant to moral history. The One who knows and orders the heavens also knows what happens when human beings refuse His command.</p>
+
+<p>41:14 — Knowledge versus rejection</p>
+
+<p>The messengers came saying:</p>
+
+<p>أَلَّا تَعْبُدُوا إِلَّا اللَّهَ</p>
+
+<p>But the people answer:</p>
+
+<p>إِنَّا بِمَا أُرْسِلْتُم بِهِ كَافِرُونَ</p>
+
+<p>So the issue is no longer whether Allah can create and order the universe.</p>
+
+<p>It is whether human beings will recognise what that ordered universe signifies.</p>
+
+<p>This is something the beginning of the sūrah already announced:</p>
+
+<p>كِتَابٌ فُصِّلَتْ آيَاتُهُ ... لِقَوْمٍ يَعْلَمُونَ</p>
+
+<p>A Book whose signs have been explained for people who know. </p>
+
+<p>Step 4. 41:15 is almost a commentary on العزيز</p>
+
+<p>Now something striking happens.</p>
+
+<p>ʿĀd say:</p>
+
+<p>مَنْ أَشَدُّ مِنَّا قُوَّةً</p>
+
+<p>"Who is stronger than us?" and Allah replies:</p>
+
+<p>أَوَلَمْ يَرَوْا أَنَّ اللَّهَ الَّذِي خَلَقَهُمْ هُوَ أَشَدُّ مِنْهُمْ قُوَّةً</p>
+
+<p>Did they not see that Allah, Who created them, is stronger than them?</p>
+
+<p>Ibn ʿĀshūr makes the connection explicitly. Their failure was not knowing the implication of their own existence. If they recognised that they themselves were created, that should have been enough to recognise that their Creator possesses greater power.</p>
+
+<p>So the pair in 41:12 begins to unfold:</p>
+
+<p>العزيز</p>
+
+<p>→ power
+→ creation
+→ command
+→ judgment
+→ inability of creation to resist Him.</p>
+
+<p>And:</p>
+
+<p>العليم</p>
+
+<p>→ knowledge
+→ order
+→ revelation
+→ knowledge of human choices
+→ testimony
+→ judgment.</p>
+
+<p>The next verses develop both.</p>
+
+<p>Step 5. 41:16–18 — His knowledge becomes judgment</p>
+
+<p>ʿĀd are destroyed:</p>
+
+<p>لِنُذِيقَهُمْ عَذَابَ الْخِزْيِ</p>
+
+<p>Thamūd are destroyed:</p>
+
+<p>بِمَا كَانُوا يَكْسِبُونَ</p>
+
+<p>And then:</p>
+
+<p>وَنَجَّيْنَا الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ</p>
+
+<p>There is a moral differentiation.</p>
+
+<p>The same Creator who precisely differentiates the heavens and their functions also differentiates between:</p>
+
+<p>those who reject and those who believe.</p>
+
+<p>Also those who persist in rebellion and those who practise taqwā.</p>
+
+<p>This is another dimension of العليم:</p>
+
+<p>He does not merely know the universe as an abstract system.</p>
+
+<p>He knows the moral reality of human beings.</p>
+
+<p>Ibn ʿĀshūr notes that the salvation of the believers is deliberately set against the destruction of the two peoples, and describes وكانوا يتقون as their established practice of taking precautions against Allah's anger and punishment. </p>
+
+<p>Step 6. And then 41:19–20: knowledge becomes testimony</p>
+
+<p>This is perhaps the strongest immediate connection.</p>
+
+<p>وَيَوْمَ يُحْشَرُ أَعْدَاءُ اللَّهِ إِلَى النَّارِ...</p>
+
+<p>Then:</p>
+
+<p>شَهِدَ عَلَيْهِمْ سَمْعُهُمْ وَأَبْصَارُهُمْ وَجُلُودُهُم بِمَا كَانُوا يَعْمَلُونَ</p>
+
+<p>Their own faculties testify against them.</p>
+
+<p>Now consider the distance from 41:12:</p>
+
+<p>تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ</p>
+
+<p>to:</p>
+
+<p>شَهِدَ عَلَيْهِمْ... بِمَا كَانُوا يَعْمَلُونَ</p>
+
+<p>The One who knows the created order also knows their deeds.</p>
+
+<p>Nothing has escaped the divine knowledge.</p>
+
+<p>And the Qur'an then makes the connection completely explicit in 41:22:</p>
+
+<p>وَلَٰكِن ظَنَنتُمْ أَنَّ اللَّهَ لَا يَعْلَمُ كَثِيرًا مِّمَّا تَعْمَلُونَ</p>
+
+<p>You assumed that Allah did not know much of what you were doing.</p>
+
+<p>That is one of the most important continuations of العليم.</p>
+
+<p>The people who rejected the divine knowledge revealed in the ordered cosmos eventually reveal the deeper disease:</p>
+
+<p>They misjudged Allah's knowledge of themselves.</p>
+
+<p>So, in ayah 12 Allah's knowledge explains the order of the heavens.</p>
+
+<p>In aayaat 20–22 Allah's knowledge encompasses the deeds of human beings.</p>
+
+<p>The same العليم governs both domains.</p>
+
+<p>Step 7. Now zoom all the way out: the beginning of Sūrat Fuṣṣilat</p>
+
+<p>The opening is very relevant.</p>
+
+<p>41:2</p>
+
+<p>تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+<p>The Qur'an comes from al-Raḥmān al-Raḥīm.</p>
+
+<p>41:3</p>
+
+<p>كِتَابٌ فُصِّلَتْ آيَاتُهُ قُرْآنًا عَرَبِيًّا لِّقَوْمٍ يَعْلَمُونَ</p>
+
+<p>A Book whose verses have been fuṣṣilat—made distinct, explained, separated—"for a people who know."</p>
+
+<p>So the sūrah begins with:</p>
+
+<p>revelation → explanation → knowledge.</p>
+
+<p>Then 41:9–12 gives:</p>
+
+<p>creation → ordering → proportion → knowledge.</p>
+
+<p>Then 41:13 onward gives:</p>
+
+<p>revelation → rejection → consequences → knowledge of deeds.</p>
+
+<hr class="divider-line">
+<p class="source-marker">EDITED ONCE ABOVE HERE, NOT BELOW</p>
+<hr class="divider-line">
+
+<p>This gives us a powerful conceptual correspondence:</p>
+
+<table class="total-knowledge-table">
+<tr><td>Opening</td><td>Creation passage</td></tr>
+<tr><td>فُصِّلَتْ آيَاتُهُ</td><td>فَقَضَاهُنَّ سَبْعَ سَمَاوَاتٍ</td></tr>
+<tr><td>The revelation is differentiated/explained</td><td>Creation is differentiated/ordered</td></tr>
+<tr><td>لِقَوْمٍ يَعْلَمُونَ</td><td>الْعَلِيمِ</td></tr>
+<tr><td>Those capable of knowing</td><td>The One whose knowledge orders everything</td></tr>
+<tr><td>بَشِيرًا وَنَذِيرًا</td><td>punishment/salvation</td></tr>
+<tr><td>فَأَعْرَضَ أَكْثَرُهُمْ</td><td>فَإِنْ أَعْرَضُوا</td></tr>
+</table>
+
+<p>The same vocabulary of knowledge, hearing, turning away, clarification, and warning keeps reappearing.
+And this is why the name Fuṣṣilat itself matters.</p>
+
+<p>The Qur'an is "explained/distinguished in detail", while the creation is itself ordered and differentiated in detail.</p>
+
+<p>The Book and the cosmos are therefore functioning as two kinds of āyāt.</p>
+
+<p>8. There is an even deeper reversal: revelation and creation</p>
+
+<p>At the beginning:
+تَنزِيلٌ مِّنَ الرَّحْمَٰنِ الرَّحِيمِ
+At 41:12:
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+At 41:42:
+تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ
+So the sūrah repeatedly joins revelation with divine attributes.
+The Qur'an is not merely a verbal object dropped into history. It is another manifestation of divine ḥikmah, ʿilm, raḥmah, ʿizzah.</p>
+
+<p>And this explains something about the title Fuṣṣilat:</p>
+
+<p>The signs in revelation are fussilat—made clear and distinguished.</p>
+
+<p>The signs in creation are also presented through ordered distinctions.</p>
+
+<p>The person who can read one should be capable of reading the other.</p>
+
+<p>9. Now go to the end: 41:41–54
+This is where the whole structure becomes especially beautiful.
+The latter part returns to the Qur'an itself:</p>
+
+<p>إِنَّ الَّذِينَ كَفَرُوا بِالذِّكْرِ لَمَّا جَاءَهُمْ ۖ وَإِنَّهُ لَكِتَابٌ عَزِيزٌ
+"They who disbelieved in the Reminder when it came to them—it is indeed a mighty Book." 
+Q
+Quran.com</p>
+
+<p>Notice:</p>
+
+<p>41:12
+الْعَزِيزِ الْعَلِيمِ
+41:41
+لَكِتَابٌ عَزِيزٌ
+The word عزيز returns.</p>
+
+<p>And 41:42 continues:</p>
+
+<p>تَنزِيلٌ مِّنْ حَكِيمٍ حَمِيدٍ
+The Qur'an is revelation from the Wise, Praiseworthy.
+So the cosmic تقدير of 41:12 and the Qur'anic تنزيل of 41:42 are placed in parallel.</p>
+
+<p>The One who ordered the cosmos has also revealed the Book.</p>
+
+<p>10. Then 41:47: knowledge of the unseen
+The sūrah moves toward the Hour:
+إِلَيْهِ يُرَدُّ عِلْمُ السَّاعَةِ
+"To Him is referred the knowledge of the Hour."
+Ibn ʿĀshūr points out that the grammatical construction gives an emphatic restriction: knowledge of the Hour belongs to Allah, not to the Prophet or anyone else. 
+I
+Islamweb</p>
+
+<p>This is a major development of العليم.</p>
+
+<p>At 41:12, we see His knowledge in what He has ordered.</p>
+
+<p>At 41:47, we encounter what belongs exclusively to His unseen knowledge.</p>
+
+<p>And the verse immediately extends this:</p>
+
+<p>وَمَا تَخْرُجُ مِن ثَمَرَاتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِ
+No fruit emerges, no female conceives or gives birth, except by His knowledge.</p>
+
+<p>So we have returned to the very things introduced near 41:10:</p>
+
+<p>earth → sustenance → life → creation → divine knowledge.</p>
+
+<p>11. Then 41:53 — the macrocosm and microcosm
+And then comes one of the great climaxes:
+سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ
+"We shall show them Our signs in the horizons and in themselves until it becomes clear to them that it is the truth." 
+Q
+Quran.com</p>
+
+<p>Now look at the movement of the whole sūrah:</p>
+
+<table class="total-knowledge-table">
+<tr><td>41:3</td><td>Book → explained signs</td></tr>
+<tr><td>41:9–12</td><td>Cosmos → ordered signs</td></tr>
+<tr><td>41:20–22</td><td>Human body → testimony</td></tr>
+<tr><td>41:47</td><td>Unseen → divine knowledge</td></tr>
+<tr><td>41:53</td><td>Horizons + selves → signs</td></tr>
+</table>
+
+<p>That is almost a definition of the epistemology of the sūrah:</p>
+
+<p>Read the revelation.
+Read the cosmos.
+Read yourself.
+All three point toward the One who knows and orders them.
+Ibn ʿĀshūr explicitly interprets 41:53 as Allah bringing forth signs in the distant horizons and within themselves until the truth of the Qur'an becomes manifest. 
+I
+Islamweb</p>
+
+<p>12. And then the final verse closes the circle
+The sūrah ends:
+أَلَا إِنَّهُمْ فِي مِرْيَةٍ مِّن لِّقَاءِ رَبِّهِمْ ۗ أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ
+"Indeed, they are in doubt concerning the meeting with their Lord. Indeed, He encompasses all things." 
+Q
+Quran.com</p>
+
+<p>This is the enormous macro-level counterpart to:</p>
+
+<p>الْعَلِيمِ</p>
+
+<p>The sūrah began with:
+لِقَوْمٍ يَعْلَمُونَ
+"for a people who know."
+And ends with:</p>
+
+<p>بِكُلِّ شَيْءٍ مُّحِيطٌ
+"He encompasses all things."</p>
+
+<p>So human knowledge is placed at one end, and divine comprehensive knowledge at the other.</p>
+
+<p>The problem of the disbelievers is therefore not simply that they lack information.</p>
+
+<p>It is that their epistemology is wrong.</p>
+
+<p>They hear but do not hear.</p>
+
+<p>They see but do not see.</p>
+
+<p>They are confronted with signs but reject their meaning.</p>
+
+<p>They think Allah does not know their deeds.</p>
+
+<p>They doubt the meeting with Him.</p>
+
+<p>And the sūrah answers:</p>
+
+<p>أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ
+There is nothing outside His encompassing knowledge.</p>
+
+<p>13. The most striking internal chain
+I would map the sūrah's movement like this:
+41:3
+
+لِقَوْمٍ يَعْلَمُونَ
+People who know
+↓
+41:9–10
+
+خَلَقَ... وَقَدَّرَ
+He creates and measures
+↓
+41:11
+
+أَتَيْنَا طَائِعِينَ
+Creation submits to His command
+↓
+41:12
+
+تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+The order is the determination of the Mighty, the All-Knowing
+↓
+41:15
+
+أَوَلَمْ يَرَوْا
+Did they not see/know?
+↓
+41:17
+
+فَهَدَيْنَاهُمْ
+We guided them
+↓
+41:20
+
+شَهِدَ عَلَيْهِمْ
+Their own faculties testify
+↓
+41:22
+
+ظَنَنتُمْ أَنَّ اللَّهَ لَا يَعْلَمُ
+You thought Allah did not know
+↓
+41:42
+
+تَنزِيلٌ مِنْ حَكِيمٍ حَمِيدٍ
+The Book is revelation from the Wise
+↓
+41:47
+
+إِلَيْهِ يُرَدُّ عِلْمُ السَّاعَةِ
+To Him belongs knowledge of the Hour
+↓
+41:53
+
+سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنفُسِهِمْ
+We will show them Our signs in the horizons and themselves
+↓
+41:54
+
+بِكُلِّ شَيْءٍ مُّحِيطٌ
+He encompasses all things.
+That is a remarkably coherent knowledge arc.</p>
+
+<p>14. And this may explain the role of العزيز العليم better than looking at the name in isolation
+The two Names divide the sūrah's argument beautifully.</p>
+
+<p>العزيز — The Mighty
+His power is visible in:
+creating the earth,
+raising/ordering the heavens,
+commanding them,
+destroying ʿĀd and Thamūd,
+defeating those who claim superior strength,
+protecting the heavens,
+giving victory to His messengers,
+bringing about the final meeting.</p>
+
+<p>The very next historical example after 41:12 says:
+مَنْ أَشَدُّ مِنَّا قُوَّةً
+and Allah answers:
+اللَّهُ ... أَشَدُّ مِنْهُمْ قُوَّةً. 
+I
+Islamweb</p>
+
+<p>So العزيز is immediately unfolded narratively.</p>
+
+<p>العليم — The All-Knowing
+His knowledge is visible in:
+the precise apportionment of creation,
+the command assigned to each heaven,
+the guidance sent through revelation,
+knowledge of people's choices,
+knowledge of their deeds,
+the testimony of their own bodies,
+knowledge of the Hour,
+knowledge of every fruit, pregnancy and birth,
+the signs in the horizons and themselves,
+and finally His encompassing of everything.</p>
+
+<p>So العزيز corresponds especially to power over the created order.
+العليم corresponds especially to knowledge of the order, its purposes, its inhabitants, their deeds, and their final destinies.</p>
+
+<p>That is consistent with Ibn ʿĀshūr's explicit observation in Yā Sīn: ʿizzah suits the subjugation of the great celestial body, while ʿilm suits the precise and wondrous order. 
+I
+Islamweb</p>
+
+<p>15. One more remarkable thing: ʿilm → hudā → istiqāmah
+The beginning tells us the Qur'an is:
+لِقَوْمٍ يَعْلَمُونَ
+But the practical command immediately following is:
+فَاسْتَقِيمُوا إِلَيْهِ وَاسْتَغْفِرُوهُ
+"Then be upright toward Him and seek His forgiveness."</p>
+
+<p>So Qur'anic knowledge is not merely intellectual accumulation.</p>
+
+<p>It should produce:</p>
+
+<p>ʿilm → recognition → faith → istiqāmah → taqwā.</p>
+
+<p>And this is precisely what we see in the middle:</p>
+
+<p>وَنَجَّيْنَا الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ</p>
+
+<p>And at 41:30:
+إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا...</p>
+
+<p>So the sūrah's conception of knowledge is existential. True knowledge of Allah should straighten the human being.</p>
+
+<p>This is also close to al-Biqāʿī's formulation of the overall purpose of the sūrah: he describes its central concern as teaching that true knowledge is what Allah, whose knowledge and power encompass everything, has chosen to teach His servants through His revealed law—and that this knowledge leads to faith and steadfast obedience. 
+I
+Islamweb</p>
+
+<p>16. So what is the deepest connection?
+I would put it this way:
+The sūrah is about the correspondence between three kinds of "āyāt":</p>
+
+<p>1. Āyāt of revelation
+كِتَابٌ فُصِّلَتْ آيَاتُهُ
+The Qur'an is fuṣṣilat.
+2. Āyāt of creation
+ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ
+The cosmos is precisely muqaddar.
+3. Āyāt within the human self
+سَنُرِيهِمْ آيَاتِنَا ... فِي أَنفُسِهِمْ
+The human being himself becomes evidence.</p>
+
+<p>And all three converge on:</p>
+
+<p>أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُّحِيطٌ
+He encompasses all things.</p>
+
+<p>So العليم at 41:12 is not an isolated divine-name ending.</p>
+
+<p>It sits at the point where the Qur'an says, in effect:</p>
+
+<p>Look at the order of the universe: it is measured.
+Look at the history of nations: it is morally ordered.
+Look at your own body: it will testify.
+Look at revelation: it is precisely explained.
+Look at the horizons and yourselves: they will disclose the truth.
+And finally understand: none of this lies outside the knowledge of the One who encompasses everything.</p>
+
+<p>That, I think, is one of the strongest naẓm-based readings available around ذَٰلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ—and it also explains why Ibn ʿĀshūr's apparently brief remark about التقدير and العزيز العليم opens into so much of the sūrah. 
+I
+Islamweb
++1
+ 
+I
+Q
+Sources</p>
+
+<div class="spacer"></div>
+
+<h3 id="total-knowledge-three">God's Total Knowledge Across Three Surahs</h3>
+
+<p class="total-knowledge-three">...</p>
+
+<!-- ============================================================
+     NEW MAJOR SECTION: ISLAM VS CYBERNETICS
+     Relocated from the original essay (Bees, then Cybernetics),
+     per instruction. No wording altered.
+     ============================================================ -->
+
+<div class="original-essay" id="islam-vs-cybernetics-section">
+<h2 id="islam-vs-cybernetics">Islam vs Cybernetics</h2>
+
+<h3 id="bees-first-engineers" style="text-align:center; border:none;">Bees Were Not the First Information Engineers</h3>
+
+<p class="essay-line">One of the most striking examples appears in Surah An-Nahl. The chapter is named after the bee, and The Qur'an says that Allah inspired the bee to make its homes among mountains, trees, and what people build, and then set it on the paths of its Lord by vocation. The Arabic employs the verb awḥā for inspire, and salaka for vocational election. The bee's astonishing social organisation and productivity is not the triumph of an communication skills or even information management systems, but the consequence of divine inspiration.</p>
+
+<p class="essay-line">This matters profoundly. The modern scientific description of bee communication, whether through pheromones, dances, environmental sensing, or distributed behaviour, is not completely denied. Those mechanisms may describe how bees operate within creation, but they do not explain why bees possess such ordered instincts in the first place.</p>
+
+<p class="essay-line">The source of guidance precedes the mechanisms of life as creation, and communication is therefore downstream from inspiration.</p>
+
+<p class="essay-line">Information is also downstream from both inspiration and guidance. Similaarly, the coding that humanity can do, which is actually information work, is downstream from the guidance that humanity can hold. Praise be to God. This ordering works for both bees and people. God's guidance comes first and it sets our direction. This reverses the philosophical direction assumed by many modern accounts of information.</p>
+
+<h3 id="cybernetics-different-path" style="text-align:center; border:none;">Where Cybernetics Took a Different Path</h3>
+
+<p class="essay-line">Norbert Wiener, the founder of cybernetics, devoted enormous effort to understanding communication and control in animals and machines. His work attempted to unify engineering, biology, mathematics, and systems theory.</p>
+
+<p class="essay-line">Yet cybernetics mistakes the deepest layer of reality.</p>
+
+<p class="essay-line">The bee is not remarkable because it has evolved an extraordinarily efficient information-processing architecture.</p>
+
+<p class="essay-line">The bee is remarkable because Allah inspired it.</p>
+
+<p class="essay-line">The dance of the bee is therefore not the origin of order.</p>
+
+<p class="essay-line">It is the manifestation of prior guidance.</p>
+
+<p class="essay-line">Cybernetics studies feedback.</p>
+
+<p class="essay-line">Islam begins with revelation.</p>
+
+<p class="essay-line">These are not competing descriptions operating at the same level.</p>
+
+<p class="essay-line">One investigates mechanisms.</p>
+
+<p class="essay-line">The other identifies the source of guidance itself.</p>
+
+<p class="essay-line">Without that distinction, information slowly becomes an idol. Systems become self-explanatory. Intelligence becomes detached from the One who grants it.</p>
+
+</div>
+
+  <!-- ============================================================
+     No sentence was rewritten; only the placement of whole
+     subsections and whole sections changed.
+     ============================================================ -->
+
+  <div class="container">
+
+    <h3>The History That Does Not Need To Be Discarded</h3>
+
+    <div class="text"> 
+
+      <p>None of this requires abandoning the remarkable historical journey Petzold reconstructs. The history, the telegraph remains, and Braille remain.</p>
+
+      <p>The development of binary notation, Boolean algebra, and relay computers remains.</p>
+
+      <p>Integrated circuits, programming languages, and abstraction remain, and much of that may still be appreciated.</p>
+
+      <p>The change occurs beneath the entire structure. Instead of beginning with communication, history begins with divine guidance.</p>
+
+      <p>Instead of asking how information became encoded, one asks why ordered creation exists at all. Instead of treating intelligence as progressively emerging from material complexity, intelligence is acknowledged as a trust granted by Almighty God.</p>
+
+      <p>The engineering is seen differently. Charles Petzold's CODE is a popular introductory text for computer science students. It services its readers with a useful piece of modern history: the developments in communication, representation, electricity, logic, and computation that have enabled them to use the internet. It delivers stories about flashlights, telegraphs, Braille, binary, switches, and logic gates. It goes on to explain relays and processors. It gives us a feeling that modern computing is the culmination of thousands of years of increasingly sophisticated methods for encoding information.</p>
+
+      <p>As history, this progression is fascinating. However, it leaves out the most important things we need to know. From the perspective of what revelation has opened up for us, and it is the truth, the first question is not, "How is information encoded?" but "Who gives guidance?"</p>
+
+      <p>God has taught mankind through the stories of the prophets that knowledge is not autonomous. Knowledge comes from Him, The All-Knower. Every genuine pattern of guidance ultimately traces back to Allah. The universe is fundamentally a creation governed by divine wisdom.</p>
+
+      <p>The history of coding therefore requires another foundation beneath all the others. Guidance is the foundation that lies under communication. Who can be better in speech than one who calls to God, and does good deeds, and says "I am submitted to God"?</p>
+
+      <p>Language, mathematics, and electricity all rely on that foundation. Without it, without guidance, they very quickly become ungrounded.</p>
+
+    </div>
+    
+    <h3>The Preface to Petzold's CODE<br>And Other Computer Science Books<br>That A Muslim Needs To Add</h3>
+
+    <div class="text"> 
+
+      <p>Something needs to be said about CODE. Nearly every chapter begins with a confident conversational hook. First lines like "You know when...", "You've probably noticed...", and "We all understand..."</p>
+
+      <p>These opening devices are intentionally welcoming. They create familiarity before introducing technical concepts. Yet they are also presumptive. They presume you know the culture that the writer references, and thus you are quietly invited into a world where shared human experience is sufficient as the starting point for understanding reality.</p>
+
+      <p>The assumptions arrive before the arguments. The writer does not begin with revelation, but with ordinary observation, curiosity, or human reasoning.</p>
+
+      <p>Islam values observation and reason, and certainly encourages reflection, but it does not place them first. The Lord of Mankind, with great mercy, continually reminds humanity that observation without guidance easily becomes misguidance.</p>
+
+      <p>Knowledge without humility eventually mistakes itself for wisdom, and reason without revelation usually takes this world fas the ultimate reality.</p>
+
+      <p>The style of these chapter introductions therefore accomplishes something deeper than easing the reader into engineering. They subtly establish secular modernity as a base.</p>
+
+      <p>The reader scarcely notices, which is precisely why it is worth talking about here in Scripture, the response to CODE.</p>
+
+      <p>The book never explicitly argues for atheism. Reality just becomes increasingly explainable without reference to God. This is what makes the narrative style, from my perspective as a Muslim, actually uncomfortable.</p>
+
+    </div>
+
+      <h3>Rewriting the Story</h3>
+
+    <div class="text"> 
+
+      <p>The history of coding therefore need not be abandoned. It must simply be reordered. The story begins before smoke signals, alphabets, numbers, and Boolean algebra. It begins well before telegraphs or silicon. It begins with Allah teaching Adam the names.</p>
+
+      <p>It continues through prophets who receive revelation before they reform societies. It appears again in the bee that follows inspiration before displaying astonishing collective organization. It reaches Abraham, whose devotion precedes his service. Only then does humanity begin building systems for preserving, transmitting, and representing knowledge.</p>
+
+      <p>Coding is one chapter in the larger history of human civilisational development, and it has become clear that it's a very dangerous one. This is a bridge I need that will allow me to study CODE. It bridges between the engineering brilliance of CODE and the prophetic vision of the Islam.</p>
+
+      <p>The book teaches us how symbols become computation. Islam teaches us why ordered knowledge exists at all. Without books like CODE, the new generation might not understand computers so easily.</p>
+
+      <p>Nevertheless, without Islam, it doesn't matter whether they do or not, they'll be doomed either way. Praise be to God, Lord of The Worlds.</p>
+
+    </div>
+
+    <div class="spacer"></div>
+
+  </div>     <!--- Close container -->
+
+<!-- ============================================================
+     CLOSING SYNTHESIS
+     A section that walks back through, tying the Quranic Foundations section explicitly to the purposes of the essay.
+     ============================================================ -->
+
+  <div class="container">
+
+    <h2 id="closing-synthesis">Closing Synthesis: From Guidance to Code</h2>
+
+    <div class="text"> 
+
+      <p>The essay above moves through a sequence of claims: that the first question is not how information is encoded but who gives guidance; that the bee's order is the manifestation of prior inspiration rather than an emergent computational achievement; that cybernetics studies feedback while Islam begins with revelation; that CODE's chapter openings quietly install a secular starting point before any argument is made; that history need not be discarded but must be reordered beneath divine guidance; that Abraham's devotion precedes his service; that coding is a trust, an amanah; and that information stripped of meaning gradually becomes detached from every higher purpose. Each of these claims, read against the twenty-three passages gathered above, is not merely compatible with the Qur'an — it is drawn directly from a pattern the Qur'an repeats across seven consecutive surahs with remarkable consistency.</p>
+
+      <p>Begin again with Yaa Siin. The surah that lends its name to the Islamic Information Insights reflection opens, as shown above, not with an appeal to shared human experience but with a declaration of revelation — "it is a Revelation." It then moves, across the passages cited, through the record of deeds (36:12), the fruitfulness of dead earth (36:33-35), the ordered orbit of sun and moon (36:36-40), the body's own testimony (36:65-67), and finally the resurrection of dry bone by a single command (36:78-82). Read end to end, this is a complete account of information's place in creation: it begins with a message sent, it is preserved as a record kept, it governs the visible order of nature, it is embodied in testimony that even a person's own limbs cannot avoid giving, and it culminates in the demonstration that even the total collapse of order — bones ground to dust — is reversible by the same Command that first established it. Nothing in this sequence treats information as a self-sufficient category. Every stage depends on the prior stage of guidance, exactly as the essay insists.</p>
+
+      <p>Al-Faatir extends the same logic upward, into the angelic and downward, into the moral. Angels — the very beings a naturalistic account of religion might expect to be treated as autonomous, self-directing intelligences — are instead introduced first as messengers, dispatched in twos, threes, and fours, adding to creation only as God pleases (35:1-3). The essay's treatment of the bee gains an unexpected reinforcement here: if even angels are messengers before they are agents, then the claim that a creature's marvelous order reflects prior guidance rather than autonomous design is not a special pleading invented to explain insects. It is the Qur'an's general pattern for describing any created intelligence, however exalted. The passage on colour and knowledge (35:27-29) then supplies the essay's clearest scriptural support for refusing to separate knowledge from reverence — "those truly fear God, among His servants, who have knowledge" is not a statement that fear and knowledge merely coexist, but that true knowledge is itself a form of fear, or reverence, that cannot be extracted from its object without becoming something less than knowledge. And the passage on arrogance and plotting (35:43-45) delivers, almost as a direct warning to any civilization proud of its technical achievement, the reminder that no strength of construction frustrates God's knowledge, and that plots hem in only their own authors.</p>
+
+      <p>As-Saaffaat contributes a structural image rather than a doctrinal statement: rank, discipline, and the repelling of evil, all folded immediately into the declaration "your God is One" (37:1-5). This is the Quranic form of Abraham's ordering in the essay — devotion is not one value competing among others for a place in an otherwise neutral system of ranks and disciplines. Devotion is what gives the ranks their meaning in the first place. The image of the heavens guarded against illegitimate interception (37:6-10) then gives the essay's language of information as a moral trust its most vivid cosmic illustration: knowledge that properly belongs to "the Exalted Assembly" is not simply available to be seized by anyone capable of reaching for it. Access itself is governed.</p>
+
+      <p>Sad supplies two of the essay's deepest anchors in a single surah. The rejection of purposeless creation (38:27-29) is the Qur'an's most direct rebuttal of exactly the worldview the essay accuses CODE of quietly installing — a reality "increasingly explainable without reference to God," treated as though explanation by mechanism were explanation in full. And the account of Adam's creation (38:71-73), where the breath of life is given only after the clay is fashioned, supplies the theological root beneath the essay's closing claim that intelligence is "a trust granted by Allah." The very first mind in human history did not compute, evolve, or emerge into awareness. It was given awareness, in a specific and narrated act, by the One who alone can give it.</p>
+
+      <p>Az-Zumar, already anchoring the introduction through its opening call to sincere devotion (39:2-4), extends that devotion into an account of ordered creation — "in true (proportions)," "in stages, one after another" (39:5-7) — and into a description of revelation as internally consistent, a Book whose hearers tremble and then soften at its recitation (39:22-24). This second passage is worth dwelling on, because it answers a question the essay raises but does not fully resolve on its own: what does it mean, concretely, for information to carry meaning that cannot be stripped out without loss? The Qur'an answers that its own Message is "consistent with itself," repeating its teaching across various aspects rather than collapsing into a single flat signal — and that the correct human response to such a Message is not neutral processing but trembling, then softening, then remembrance. Meaning, on this account, is not decoration added to a data stream. It is what a Message does to the one who receives it rightly.</p>
+
+      <p>Ghaafir returns to the theme the introduction draws from Fussilat and restates it in almost identical terms: disputation about God's signs without any authority bestowed is driven by nothing but "the quest of greatness, which they shall never attain to" (40:56-59). Read alongside the essay's warning about a civilization that mistakes technical brilliance for philosophical completeness, this passage functions as a diagnosis of motive. It is not that disputants without authority are simply mistaken about facts; they are pursuing a kind of greatness that the very structure of reality — the fact that the heavens and the earth are a greater creation than mankind, as the same passage states — makes permanently unattainable to them. The following passage (40:62-65) then closes the loop by returning, once more, to sincere devotion as the only fitting response to a Creator who has shaped every human being's form and sustained every human being's life.</p>
+
+      <p>And Fussilat, having already supplied the introduction's central claim about truth, falsehood, and the irrelevance of controlling the largest platform (41:26-31), completes its contribution here with five further passages that trace the whole arc from revelation (41:1-8) through ordered creation (41:9-12) to embodied testimony (41:19-23) and finally to method — repel evil with what is better, and adore not the signs themselves but the One who made them (41:33-37). This closing instruction is, in a real sense, the practical answer to the entire essay. If the contest between truth and falsehood is not won by outshouting an opponent or by building the more impressive system, then it must be won some other way — and Fussilat names that way explicitly: better speech, patient self-restraint, and worship redirected away from the signs and toward their source. A Muslim programmer, engineer, or mathematician reading CODE with this framework in view is not asked to reject the brilliance of Petzold's history. He or she is asked to do with that history what the surah asks to be done with the sun and the moon: admire it as a sign, and then adore not the sign but the One who set it in its course.</p>
+
+      <p>Taken together, these seven surahs do not merely supply proof-texts scattered around an already-finished argument. They supply the argument's own shape. Guidance is announced before mechanism is described. Order is attributed to command before it is attributed to complexity. Devotion precedes construction. Knowledge is inseparable from reverence. And the long argument between truth and falsehood is settled by patience and sincerity, not by the size of the apparatus each side can muster. This is the missing chapter the essay says CODE never writes — not a rejection of Petzold's history, but the foundation beneath it that the history, on its own, was never going to supply.</p>
+
+    </div>
+
+    <h3 id="practical-note">A Practical Note for the Reader of CODE</h3>
+
+    <div class="text">
+      
+      <p>What, concretely, changes for a student who studies Petzold's book alongside this bridge rather than in isolation? Not the technical content. The Morse code table is still the Morse code table. Boolean algebra still behaves exactly as Boolean algebra behaves whether or not the reader believes in revelation. A relay still switches a circuit the same way regardless of the metaphysics held by the engineer who built it. What changes is the frame the student carries into the material — and framing, though invisible, is not neutral. A student who absorbs, however unconsciously, that binary notation, logic gates, and processors represent the natural and sufficient endpoint of human ingenuity is absorbing a specific and contestable claim about where explanation terminates. A student who has first read that the earth's fruitfulness is a Sign (36:33-35), that the heavens obey a Decree (41:9-12), that speech itself is a gift given rather than a capacity self-generated (41:21), and that even angels act only as dispatched messengers (35:1-3), carries a different and, from the vantage point of this essay, a truer frame into the same technical material.</p>
+
+      <p>This is why the essay's author insists that "none of this requires abandoning the remarkable historical journey Petzold reconstructs." The telegraph, Braille, the binary notation, Boolean algebra, relay computers, integrated circuits, and programming languages all remain exactly as impressive, exactly as ingenious, and exactly as worth learning as they were before. What is added is a habit of returning each marvel to its proper source rather than letting it terminate in itself — the same habit Fussilat 41:37 demands of anyone tempted to adore the sun and the moon rather than the One who set them on their courses. A Muslim engineer who has internalized that habit does not need to choose between competence and devotion. The competence remains fully intact; only the account of where that competence ultimately comes from, and to whom it is ultimately owed, has been corrected. God knows best. Praise be to God, Lord of The Worlds.</p>
+
+    </div>
+
+  </div>     <!--- Close container -->
+
+
+<script>
+
+  /* ---- Fullscreen button: enters fullscreen on the document element.
+  
+  It is hidden for as long as the page is fullscreen and shown again when fullscreen ends.
+  
+  Space is cancelled on both keydown and keyup.
+
+  The button also blurs after a click, so focus does not stay on it. ---- */
+
+const fullscreenButton = document.getElementById('fullscreen-button');
+
+function isFullscreen(){
+  return !!document.fullscreenElement;
+}
+
+function enterFullscreen(){
+  const root = document.documentElement;
+  const request = root.requestFullscreen;
+  request.call(root);
+
+  // Create the motif header CSS through this function as it is not declared in the CSS styling above; prior to fullScreen, it does not exist in the DOM.
+
+  const motifHeader = document.createElement('div');
+  const motifFooter = document.createElement('div');
+  const motifHeaderInner = document.createElement('div');
+  const motifFooterInner = document.createElement('div');
+
+  motifHeader.classList.add('motif-header');
+  motifFooter.classList.add('motif-footer');
+  motifHeaderInner.classList.add('motif-header-inner');
+  motifFooterInner.classList.add('motif-footer-inner');
+
+  // Add them to the page
+  document.body.appendChild(motifHeader);
+  document.body.appendChild(motifFooter);
+  document.body.appendChild(motifHeaderInner);
+  document.body.appendChild(motifFooterInner);
+
+  // They sit above the content (z-index 200 against 100). box-sizing:border-box makes the bottom border part of the height.
+
+  Object.assign(motifHeader.style, {
+    display: 'block',
+    position: 'fixed',
+    backgroundColor: 'var(--background-motif)',
+    backgroundImage: 'repeating-linear-gradient(135deg, var(--border-motif1) 1px, var(--border-motif1) 5px, var(--border-motif2) 6px, var(--border-motif2) 10px, var(--border-motif3) 11px, var(--border-motif3) 15px)',
+    backgroundRepeat: 'repeat',
+    top: '0',
+    border: '2px solid var(--all-borders)',
+    left: '0',
+    width: '100%',
+    height: 'var(--motif-height)',
+    boxSizing: 'border-box',
+    zIndex: '200',
+  });
+
+  Object.assign(motifFooter.style, {
+    display: 'block',
+    position: 'fixed',
+    backgroundColor: 'var(--background-motif)',
+    backgroundImage: 'repeating-linear-gradient(135deg, var(--border-motif1) 1px, var(--border-motif1) 5px, var(--border-motif2) 6px, var(--border-motif2) 10px, var(--border-motif3) 11px, var(--border-motif3) 15px)',
+    backgroundRepeat: 'repeat',
+    bottom: '0',
+    border: '2px solid var(--all-borders)',
+    left: '0',
+    width: '100%',
+    height: 'calc(var(--motif-height) / 2)',
+    boxSizing: 'border-box',
+    zIndex: '200',
+  });
+
+  Object.assign(motifHeaderInner.style, {
+    display: 'block',
+    position: 'fixed',
+    backgroundColor: 'var(--background-motif)',
+    top: 'var(--motif-height)',
+    border: '2px solid var(--all-borders)',
+    left: '0',
+    width: '100%',
+    height: 'calc(var(--motif-height) / 3)',
+    boxSizing: 'border-box',
+    zIndex: '200',
+  });
+
+  Object.assign(motifFooterInner.style, {
+    display: 'block',
+    position: 'fixed',
+    backgroundColor: 'var(--background-motif)',
+    bottom: 'calc(var(--motif-height) / 2)',
+    border: '2px solid var(--all-borders)',
+    left: '0',
+    width: '100%',
+    height: 'calc(var(--motif-height) / 3)',
+    boxSizing: 'border-box',
+    zIndex: '200',
+  });
+}
+
+function updateFullscreenButton(){
+  fullscreenButton.hidden = isFullscreen();
+  document.documentElement.classList.toggle('nav-visible', isFullscreen());
+}
+
+function blockSpace(e){
+  if (e.key === ' ' || e.code === 'Space') e.preventDefault();
+}
+
+fullscreenButton.addEventListener('click', () => {
+  enterFullscreen();
+  fullscreenButton.blur();
+});
+fullscreenButton.addEventListener('keydown', blockSpace);
+fullscreenButton.addEventListener('keyup', blockSpace);
+document.addEventListener('fullscreenchange', updateFullscreenButton);
+
+</script>
+
+</body>
+</html>
