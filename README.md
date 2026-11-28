@@ -37,7 +37,9 @@ It is intended to generate an Islamic information science movement and thereby m
 
 The Scripture booklet is, admittedly, not polished. It needs the help of skilled thinkers and experienced writers if it is to become more readable.
 
-Please think about the opportunity that contributing to this initiative offers you. Rather than writing another app like many others, why not aim at wisdom. The work is at a higher level.
+Please think about the opportunity that contributing to this initiative offers you. Rather than building another app like many others already out there, why not aim at wisdom?
+
+Working on an Islamic book is at a higher level and it challenges you in unique ways. It forces you to check everything for that you need to understand significant portions of the Qur'an.
 
 Corrections, contributions, and comments are actively invited so that the document is improved and can then be disseminated more widely, ان شاء الله .
 
