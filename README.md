@@ -17,9 +17,27 @@ Qualified curators can contribute to the project by submitting an issue. Please 
 
 ## Viewpoint
 
-Viewpoint is the entry point for developers who want to Islamise their work. It is intended to generate a major perspective shift.
+The Viewpoint document is the entry point for developers who want to Islamise their work. It is intended to generate a major perspective shift.
+
+It is a 10,000 essay focused on surah Sod of the Qur'an that highlights the role of contemplation and purposeful action for the stewardship.
+
+Prophets David and Solomon are brought as lessons that we must learn from if we are to know the correct approach to technology.
 
 [![Read Viewpoint](images/IISV-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Islamic%20Information%20Science%20Viewpoint.html)
+
+Corrections, contributions, and comments are actively invited so that the document is improved and can then be disseminated more widely, ان شاء الله .
+
+## Scripture
+
+The Scripture document is the major work here for now. It is not just for developers who want to Islamise their work, but all people who have an interest.
+
+It is intended to generate an Islamic information science movement and thereby make the world a better place.
+
+[![Read Viewpoint](images/Scripture-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Scripture.html)
+
+Scripture is incomplete. It needs the help of skilled thinkers and writers. Think about the benefits of the work that this project aiming at, and if you are inclined to do so, please pray for it.
+
+Corrections, contributions, and comments are actively invited so that the document is improved and can then be disseminated more widely, ان شاء الله .
 
 ## Praise
 
