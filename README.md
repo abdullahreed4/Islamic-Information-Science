@@ -15,6 +15,12 @@ A curated collection of documents used to discover, describe, and disseminate Is
 
 Qualified curators can contribute to the project by submitting an issue. Please get familliar with the existing documents first, ان شاء الله .
 
+## Viewpoint
+
+Viewpoint is the entry point for developers who want to Islamise their work. It is intended to generate a major perspective shift.
+
+[Read Viewpoint](<Islamic Information Science Viewpoint.html>)
+
 ## Praise
 
 Praise be to God, Lord of The Universe.
