@@ -35,7 +35,9 @@ It is intended to generate an Islamic information science movement and thereby m
 
 [![Read Viewpoint](images/Scripture-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Scripture.html)
 
-Scripture is incomplete. It needs the help of skilled thinkers and writers. Think about the benefits of the work that this project aiming at, and if you are inclined to do so, please pray for it.
+The Scripture booklet is, admittedly, not polished. It needs the help of skilled thinkers and experienced writers if it is to become more readable.
+
+Please think about the opportunity that contributing to this initiative offers you. Rather than writing another app like many others, why not aim at wisdom. The work is at a higher level.
 
 Corrections, contributions, and comments are actively invited so that the document is improved and can then be disseminated more widely, ان شاء الله .
 
