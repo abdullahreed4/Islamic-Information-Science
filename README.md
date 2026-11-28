@@ -1,6 +1,6 @@
 # Islamic-Information-Science
 
-![Islamic information science logo](images/IIS-banner-small.png)
+![Islamic information science logo](images/IIS-banner-smallest.png)
 
 
 السلام عليكم ورحمتلله وبركاته
