@@ -1,6 +1,6 @@
 # Islamic-Information-Science
 
-![Islamic information science logo](IIS-banner-small.png)
+![Islamic information science logo](images/IIS-banner-small.png)
 
 
 السلام عليكم ورحمتلله وبركاته
@@ -19,7 +19,7 @@ Qualified curators can contribute to the project by submitting an issue. Please 
 
 Viewpoint is the entry point for developers who want to Islamise their work. It is intended to generate a major perspective shift.
 
-[![Read Viewpoint](IISV-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Islamic%20Information%20Science%20Viewpoint.html)
+[![Read Viewpoint](images/IISV-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Islamic%20Information%20Science%20Viewpoint.html)
 
 ## Praise
 
