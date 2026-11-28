@@ -19,7 +19,7 @@ Qualified curators can contribute to the project by submitting an issue. Please 
 
 Viewpoint is the entry point for developers who want to Islamise their work. It is intended to generate a major perspective shift.
 
-[Read Viewpoint](https://abdullahreed4.github.io/Islamic-Information-Science/Islamic%20Information%20Science%20Viewpoint.html)
+[![Read Viewpoint](IISV-banner.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Islamic%20Information%20Science%20Viewpoint.html)
 
 ## Praise
 
