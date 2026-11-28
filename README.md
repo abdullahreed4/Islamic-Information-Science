@@ -1,14 +1,21 @@
-# Islamic-Software-Audit
+# Islamic-Information-Science
 
 ![Islamic information science logo](IIS-banner.png)
 
-## Tool
 
-A manually administered software audit process based on Islamic information science.
+## Salaam
 
-## Information
+السلام عليكم ورحمتلله وبركاته
 
-For more information, see the Islamic Information Science repository.
+## Science
+
+علم
+
+A curated collection of documents used to discover, describe, and disseminate Islamic information science.
+
+## Curation
+
+Qualified curators can contribute to the project by submitting an issue. Please get familliar with the existing documents first, ان شاء الله .
 
 ## Praise
 
