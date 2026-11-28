@@ -3,8 +3,6 @@
 ![Islamic information science logo](IIS-banner.png)
 
 
-## Salaam
-
 السلام عليكم ورحمتلله وبركاته
 
 ## Science
