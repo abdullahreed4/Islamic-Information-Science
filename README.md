@@ -27,15 +27,15 @@ Prophets David and Solomon are brought as lessons that we must learn from if we 
 
 Corrections, contributions, and comments are actively invited so that the document is improved and can then be disseminated more widely, ان شاء الله .
 
-## Scripture
+## Writing
 
-The Scripture document is the major work here for now. It is not just for developers who want to Islamise their work, but all people who have an interest.
+The Writing document is the major work here for now. It is not just for developers who want to Islamise their work, but all people who have an interest.
 
 It is intended to generate an Islamic information science movement and thereby make the world a better place.
 
-[![Read Viewpoint](images/Scripture-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Scripture.html)
+[![Read Writing](images/writing-banner-small.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Writing.html)
 
-The Scripture booklet is, admittedly, not polished. It needs the help of skilled thinkers and experienced writers if it is to become more readable.
+The Writing booklet is, admittedly, not polished. It needs the help of skilled thinkers and experienced writers if it is to become more readable.
 
 Please think about the opportunity that contributing to this initiative offers you. Rather than building another app like many others already out there, why not aim at wisdom?
 
