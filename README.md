@@ -47,7 +47,8 @@ Corrections, contributions, and comments are actively invited so that the docume
 
 You can make a contribution to the field of Islamic Information Science by reading, rating, and commenting. You may comment openly without fear of conflict because I'm calm when it comes to praise and criticism.
 
-Click this link to open rate the Writing document: [![Read Writing](images/writing-banner-smallest.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Writing-rate-and-comment.html)
+Click this link to open rate the Writing document:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[![Read Writing](images/writing-banner-smallest.png)](https://abdullahreed4.github.io/Islamic-Information-Science/Writing-rate-and-comment.html)
 
 You can rate each section individually, whether it is one section or all of them. Click the button at the bottom of the document to email or save your output as a text file. Your ratings and comments are valuable.
 
