@@ -34,7 +34,7 @@
   function addStyles() {
     var css = [
       '.rc-panel{box-sizing:border-box;max-width:64ch;margin:2rem auto 3rem;padding:1rem 1.2rem;',
-      'border:3px solid var(--all-borders,#9cec4655);background:var(--lesson-background,#050005);',
+      'border:5px solid var(--all-borders,#9cfc4677);background:var(--lesson-background,#050005);',
       'font-family:Arial,Helvetica,sans-serif;font-size:1rem;line-height:1.5;text-align:left;',
       'color:var(--surface-3,#bdbdbb);font-weight:400;}',
       '.rc-title{margin:0 0 0.6rem;font-size:1rem;font-weight:700;color:var(--link-text,#9cec66);}',
