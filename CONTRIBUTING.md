@@ -5,6 +5,9 @@ Thank you for your interest in contributing.
 ## Mercy
 Mercy must be present in everything we do, ان شاء الله .
 
+## Forgiveness
+Forgiveness is a divine attribute of our Lord. All project contributors, including myself, must always forgive when we can, ان شاء الله .
+
 ## Itqan
 Itqan means quality. We need it. Please aim for care and accuracy in everything you submit.
 
