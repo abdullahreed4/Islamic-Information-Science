@@ -6,7 +6,7 @@
 
   <!--  ==================  BOOKLET FEATURES =====================
 
-  - Foundational ideas booklet
+  - Foundational IIS ideas booklet
   - Introduction: about IIS, reason for the book, intro to surahs Az-Zumar and Fussilat
   - Islamic Information Science section
   - Qur'an section
@@ -18,13 +18,20 @@
   <!--   =====================  CODE FEATURES =====================
 
   - :root holds the colour variables: black background, amber headings, cyan accent.
+
   - header.title-block holds the title and author line.
+
   - h2 sets the section headings in amber at 48px.
 
+
   - .article-section sets a 760px column
+
   - .abstract sets the Briefing paragraphs in italic
-  - .line sets the article paragraphs in 32px grey text, and the italic <i> lines act as sub-headings
+
+  - .line sets the article divs in 32px grey text, and the italic <i> lines act as sub-headings
+
   - .spacer is used for spacing
+
   - The Cairo should be installed on the user's operating system because the Arabic words checklist uses it.        -->
 
 <!--   =====================  BOILERPLATE ================= --->
@@ -37,15 +44,14 @@
 <title>Writing: More Than Information</title>
 
 <style>
-/* ============================================================
-    .intro-block      : introduction section
+
+/* =============== STYLING ============
+
     .academic   : wraps the untouched source essay
     .essay-line       : one paragraph of the original essay
                         (kept as short, separate lines exactly
                         as they appear in the source file)
     .divider-line     : a visual dividing line
-    .bot-note         : for bot-notes
-    .quran-section    : wrapper for Quranic Foundations
     .surah-block      : one surah's group of citations
     .verse-ref        : small caps reference label (e.g. "Yaa Siin 36:1-6")
     .link-explain     : the new linking explanation paragraph (?)
@@ -307,6 +313,18 @@ h4{
   transform: none;
 }
 
+/* ----  COMPUTER SCIENCE DIAGRAMS --- */
+
+.diagram
+  {
+    margin:0.25em 1rem;
+    background-color:transparent;
+    text-align:center;
+    color:#0a1a1a;
+    font-weight:700;
+    font-family:impact;
+  }
+
   /*-- FULLSCREEN BUTTON ---*/
 
   /* The button is a 160px square, which is position:fixed. left:50% with translateX(-50%) centres it horixontally. z-index:300 puts it on top of other content, and makes the button a stacking context, so layers below can sit behind its symbol.
@@ -398,9 +416,7 @@ h4{
 
     <div class="spacer"></div>
 
-<!-- ============================================================
-     TABLE OF CONTENTS
-     ============================================================ -->
+<!-- ========= TABLE OF CONTENTS  ====== -->
 
 <nav class="toc">
   <ul>
@@ -434,62 +450,148 @@ h4{
   </ul>
 </nav>
 
-<!-- ============================================================
+<!-- =============
      INTRODUCTION
-     ============================================================ -->
+     =========== -->
 
 <div class="intro-block">
 <h2 id="introduction">Introduction</h2>
 
   <div class="abstract">
 
-    <p>God wants that something be settled. To whom is devotion owed?</p>
+    <p>As this book is called Writing, I want to begin with a quick reminder of how powerful writing can be. Writing is a high power of God Almighty. God says twice in surah Al-An'aam of the Qur'an that He wrote mercy for Himself. That statement tells us that his writing is supremely influential. It suggests that his writing founds and shapes things that are too high for us to even understand.</p>
     
-    <p>The Book has been revealed in truth. Worship is to be offered to God alone, in sincere devotion. Those who take other protectors say they only serve them to draw nearer to God, yet God alone is worthy of sincere religion.</p>
+    <p>He wrote the Qur'an. He wrote fasting for us. He has scribes that write records that tell Him about us. What is written about you will one day be interpreted and used to transform you.
+    </p>
+ 
+    <p>God, through the work of his scribes, is writing your book of deeds as you read the characters on your screen right now. Everything you do contributes.</p>
     
-    <p>He, the One, the Irresistible, has no need of monopolistic information giants, godless algorithmic systems, or secular academics to validate His claim on creation.</p>
+    <p>Coding, designing, and data sciences, as creative activities empowered by technology, can create huge entries in your book of deeds. This booklet is here to convince you, with evidence from The Qur'an, that you need a fully organised approach that locks you into good deeds and shuts out as many bad deeds as possible.</p>
     
-    <p>This is not one premise among many that a study of information might adopt or discard. It is the premise beneath every other premise. A civilisation that entrusts its knowledge systems anywhere else has already shifted its worship without noticing that it did so.</p>
+    <h3 id="worship">Worship</h3>
+
+    <p>Worship is for God alone, in sincere devotion. Those who take other protectors say they only serve them to draw nearer to God, yet God alone is worthy of sincere religious devotion.</p>
     
-    <p>Take a look at Google Scholar, LinkedIn, or the latest search engines. They have become source for decisions. AI overviews, slop answers, biases, and hallucinations are now being folded into the daily bread. It has been six months. In a couple of years it will probably be normalised, and God knows best. If you accept it, you entrust your knowledge and communications systems to other than God.</p>
+    <p>He, The One, The Irresistible, has no need of monopolistic information giants, godless algorithms, or secular academics to validate His claim on creation.</p>
+    
+    <p>His path is a foundation that is more solid than the rise and fall of civilisations. In fact, a civilisation that entrusts its knowledge systems anywhere else has already shifted its worship from his path without noticing that it did so.</p>
+    
+    <p>Take a look at Google Scholar, LinkedIn, or your search engine. They have become source for decisions. They contain AI overviews, slop, hallucinations, and biases. In a couple of years there will be less people alive who remember when a search engine ran like an honest database query. Many people will forget what that justice looks like, and biased results will be even more normalised.</p>
+    
+    <p>God's scribes will still record everything in a clear record, though, as they do today. If you accept an unrighteous information network without complaint, you entrust your knowledge and communications to a system other than God's religion, and once you become aware of the problem, it is disbelief to do it willingly. Rather, you must be selective. You have to support the good, and stand against the evil.</p>
 
   </div>
 
   <div class="text">
 
-    <p>An entry point into Islamic information wisdom is given to us in Surah Yaa Siin, verse 12: that God gives life to the dead, records what people send ahead and their traces, and has enumerated everything in a clear Record. Information, on this account, is not a neutral quantity. Coding projects is never static, because projects don't just start by themselves. There is always a person and their intention before there's code.</p>
+    <p>Well, where do we start?</p>
+    
+    <p>An entry point into Islamic information wisdom is given to us in surah Yaa Siin, verse 12.</p>
+    </div>
 
-    <p>I'm getting sick of AI language. I want to get back my Islamic writing style. Fear God. Remember God. Remember that you were created to worship Him, and only for that. Remember to stay alert, inside his mercy and his love, and inside his guardianship. Stay with God. Return to God if you are in need of a return. Glory be to Him, and praise be to Him. There is no god but God. To Him we will return.</p>
+    <div class="reminder-quote">
+      <p>God gives life to the dead, records what people send ahead, and their traces, and has enumerated everything in a clear Record.</p>
+    </div>
+    
+    <div class="text">
+    <p>In that record, information is not a neutral quantity. Why do people think that other information would be any different? It can't be. Coding projects is never static, because projects don't just start by themselves. There is always a person and an intention before there's code.</p>
+
+    <p>Remember that you were created to worship God, and only for that. Remember to stay alert, inside his mercy, and inside his guardianship. Stay with God. Return to God if you are in need of a return. Glory be to Him, and praise be to Him. There is no god but God. To Him we will return.</p>
 
     <p>A code project, like any other information, is not sitting outside the set of divinely monitored information. This is the basic attribute of any code than anyone writes anywhere, anytime. He records everything. In his record, nothing is lost. Every trace persists.</p>
     
+    <div class="diagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="100%" role="img" aria-labelledby="iis-title iis-desc">
+<title id="iis-title">Writing: More Than Information</title>
+<desc id="iis-desc">A stack of 8 rows and 10 columns. One book, in row 3, column 7, is highlighted as Your Book of Deeds.</desc>
+<defs>
+<g id="bk">
+<rect width="60" height="15" rx="2" fill="#092707" stroke="#9cec66" stroke-opacity="0.33" stroke-width="0.5"/>
+<rect width="7" height="15" rx="2" fill="#1d4e18"/>
+<line x1="9" y1="0.5" x2="9" y2="14.5" stroke="#9cec66" stroke-opacity="0.33" stroke-width="0.5"/>
+<text x="35" y="7.5" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#4f9a1f">Book</text>
+</g>
+<g id="bk-deeds-shape" font-family="'EB Garamond'">
+<rect width="60" height="15" rx="2" fill="#9cec66" stroke="#9cec66" stroke-width="0.5"/>
+<rect width="7" height="15" rx="2" fill="#1aa20d"/>
+<line x1="9" y1="0.5" x2="9" y2="14.5" stroke="#050005" stroke-opacity="0.4" stroke-width="0.5"/>
+</g>
+<g id="bk-deeds" font-family="'EB Garamond'">
+<use href="#bk-deeds-shape"/>
+<text x="35" y="7.5" font-size="11" text-anchor="middle" dominant-baseline="central" fill="#050005">Book</text>
+</g>
+</defs>
+<g font-family="'Helvetica'">
+<rect x="0" y="0" width="760" height="356" fill="#050005"/>
+<text x="26" y="30" font-size="18" fill="#1aa20d">Books Of Deeds Stack</text>
+<rect x="12" y="46" width="736" height="244" rx="4" fill="none" stroke="#9cec66" stroke-opacity="0.33" stroke-width="1"/>
+<text x="26" y="66" font-size="14" fill="#9cec66">Books Of Deeds</text>
+<use href="#bk" x="26" y="84"/><use href="#bk" x="98" y="84"/><use href="#bk" x="170" y="84"/><use href="#bk" x="242" y="84"/><use href="#bk" x="314" y="84"/><use href="#bk" x="386" y="84"/><use href="#bk" x="458" y="84"/><use href="#bk" x="530" y="84"/><use href="#bk" x="602" y="84"/><use href="#bk" x="674" y="84"/>
+<use href="#bk" x="26" y="109"/><use href="#bk" x="98" y="109"/><use href="#bk" x="170" y="109"/><use href="#bk" x="242" y="109"/><use href="#bk" x="314" y="109"/><use href="#bk" x="386" y="109"/><use href="#bk" x="458" y="109"/><use href="#bk" x="530" y="109"/><use href="#bk" x="602" y="109"/><use href="#bk" x="674" y="109"/>
+<use href="#bk" x="26" y="134"/><use href="#bk" x="98" y="134"/><use href="#bk" x="170" y="134"/><use href="#bk" x="242" y="134"/><use href="#bk" x="314" y="134"/><use href="#bk" x="386" y="134"/><use href="#bk-deeds" x="458" y="134"/><use href="#bk" x="530" y="134"/><use href="#bk" x="602" y="134"/><use href="#bk" x="674" y="134"/>
+<use href="#bk" x="26" y="159"/><use href="#bk" x="98" y="159"/><use href="#bk" x="170" y="159"/><use href="#bk" x="242" y="159"/><use href="#bk" x="314" y="159"/><use href="#bk" x="386" y="159"/><use href="#bk" x="458" y="159"/><use href="#bk" x="530" y="159"/><use href="#bk" x="602" y="159"/><use href="#bk" x="674" y="159"/>
+<use href="#bk" x="26" y="184"/><use href="#bk" x="98" y="184"/><use href="#bk" x="170" y="184"/><use href="#bk" x="242" y="184"/><use href="#bk" x="314" y="184"/><use href="#bk" x="386" y="184"/><use href="#bk" x="458" y="184"/><use href="#bk" x="530" y="184"/><use href="#bk" x="602" y="184"/><use href="#bk" x="674" y="184"/>
+<use href="#bk" x="26" y="209"/><use href="#bk" x="98" y="209"/><use href="#bk" x="170" y="209"/><use href="#bk" x="242" y="209"/><use href="#bk" x="314" y="209"/><use href="#bk" x="386" y="209"/><use href="#bk" x="458" y="209"/><use href="#bk" x="530" y="209"/><use href="#bk" x="602" y="209"/><use href="#bk" x="674" y="209"/>
+<use href="#bk" x="26" y="234"/><use href="#bk" x="98" y="234"/><use href="#bk" x="170" y="234"/><use href="#bk" x="242" y="234"/><use href="#bk" x="314" y="234"/><use href="#bk" x="386" y="234"/><use href="#bk" x="458" y="234"/><use href="#bk" x="530" y="234"/><use href="#bk" x="602" y="234"/><use href="#bk" x="674" y="234"/>
+<use href="#bk" x="26" y="259"/><use href="#bk" x="98" y="259"/><use href="#bk" x="170" y="259"/><use href="#bk" x="242" y="259"/><use href="#bk" x="314" y="259"/><use href="#bk" x="386" y="259"/><use href="#bk" x="458" y="259"/><use href="#bk" x="530" y="259"/><use href="#bk" x="602" y="259"/><use href="#bk" x="674" y="259"/>
+<use href="#bk-deeds-shape" x="26" y="310"/>
+<text x="96" y="317.5" font-size="14" dominant-baseline="central" fill="#9cec66">Your Book of Deeds</text>
+<text x="748" y="344" font-size="11" text-anchor="end" fill="#9cec66" fill-opacity="0.5">Islamic Information Science</text>
+</g>
+</svg>
+
+  </div>    
+
     <p>The moment someone has an idea, recording begins. Glory be to God! The record is perfectly traced, coherent, and complete, and the One Who Knows All Things and is Fully Aware is not confused, forgetful, or partial.</p>
 
-    <p>Norbert Wiener authored a book called Cybernetics in 1950 of the Gregorian calendar, about 1375 in the Hijri calendar, that described how signals move through a system. It is among the foudations of modern computer science. Yet he did not allocate a space in cybernetics to explain why any of it should be accountable to anyone.</p>
+  <h3 id="computer-science-wiring">Faithless Computer Science</h3>
+
+    <p>الحمدلله . You are alive today to read this, so you can do a lot more than run a debugger before returning to God. Actually, I don't want to play around any more mixing words like "stack" and "clear record", or "debug" and "repent". God says it's a clear record, so let's call it that. Repentance is repentance, so let's discuss it as repentance.</p>
+    
+    <p>There's a lot more faithless computer science around us, though, so let's unpack some more of it, ان شاء الله . A particularly viral branch that deserves attention is cybernetics. A computer scientist named Norbert Wiener authored a book called Cybernetics in 1950 of the Gregorian calendar, about 1375 in the Hijri calendar, that described how signals move through a system. It is among the foundations of modern computer science. Yet he did not allocate a space in cybernetics to explain why any of it should be accountable to anyone.</p>
     
     <p>Leaving accountability out was wrong, dark, and evil. Data and programmation are so easy to create. Too easy. Accountability must precede creative ability. Greater accountability is needed when technology enables us to manifest greater creativity.</p>
     
-    <p>It may be possible to isolate an information system for a specific purpose in a specific area, like sending morse code to someone you know really well on a closed system with no onlookers, but that's not where we are today. Information systems are now complex, fast, and ubiquitous. University computer science simply does not describe them properly.</p>
+    <p>With scale, accountability becomes difficult. Add networking to a system, and it becomes even more difficult. With computing as complex as it is, there is actually no way to track the true outcomes of your contributions from within the system itself, and godconsciousness is the only way. GitHub stars won't do it. Follower counts, prizes, awards, getting a job, becoming a teacher, or getting a PhD. None of them guarantee you will be safe. Even PhD's at so-called Islamic univiersities.</p>
+    
+    <p>Pretty much every software house, online course, and higher ed instution adopts the same twentieth century American computer science legacy. They don't integrate moral and sacred sciences into engineering in a thorough or systematic way. For now, it seems we have to develop that capacity as an Islamic information scientists community, write on it, and implement it ourselves, ان شاء الله.</p>
+    
+    <p>In a dream world, it would possible to isolate an information system for a specific righteous purpose in a specific faith environment, like sending salaam by morse code to someone you know really well using a closed wire loop with no onlookers. Reality check. That's not where we are today.</p>
+    
+    <p>Information systems are now complex, fast, and ubiquitous. University computer science does not address this problem, and it finds it extremely uncomfortable. More than half their partnerships would break if they did. Free Microsoft licenses and Google ranking perks for their institutions would dry up. Job pipelines would develop uncomfortable sharp bends and dead ends. Arabic would be obligatory for Muslims in tech from Melbourne to Jakarta, Chittagong, and London. Millions of female students would skip computers and learn to cook properly, and millions of young men would become mujahideen. Whatsapp would go into a coma.</p>
   
-    <p>The Islamic explanation of information systems is not like that. Islamic information science, or IIS for short, relies on the truth. It's the standard by which every other theory of information must be judged.</p>
+    <p>The Islamic explanation of information systems is not like that computer science because <i>that computer science</i> only maps the outcomes that appear in this world. Islamic information science, or IIS for short, relies on the truth and a focus on the Hereafter.</p>
+  </div>
+  <div class="reminder-quote-arabic"><b>
+    الله أكبر</b>
+  </div>
 
-    <p>One of Satan's strategies is to create endless noise, chatter, and of course, information, to drown it out. Surah Fussilat contains this knowledge. They said "listen not to this Qur'an, but talk at random in the midst of its reading, that ye may gain the upper hand."</p>
+  <div class="line">
+    <p>So what's stopping it? Well, one of Satan's strategies is to create a lot of noise to drown it out. Surah Fussilat contains this knowledge.</p>
+    </div>
 
-    <p>That is a description of noise as a substitute for truth. The answer is patient steadfastness. Those who say "our Lord is God" and then stand straight and firm are met by angels, not by armies. Do not build a bigger, louder, sleeker platform. There is no need.</p>
+    <div class="reminder-quote">
+    <p>They said "listen not to this Qur'an, but talk at random in the midst of its reading, that ye may gain the upper hand."</p>
+    </div>
 
-    <p>The confrontation between truth and falsehood has never been a contest between competing systems of state power or media reach. Institutional force is probably what Google needs, but Islam isn't engaged in a struggle of institutional force either.</p>
+    <div class="line">
+    <p>That is a description of noise as a substitute for truth. The correct response for you is patient steadfastness. Those who say "our Lord is God" and then stand straight and firm are met by angels. There is no need to build a bigger GitHub or Google. They're already too big.</p>
+
+    <p>The confrontation between truth and falsehood has never been a contest between competing systems of technological power, state regulation, or even media reach. It's not the bandwidth, the uptime, or the number of servers behind a message. God will help you with those things if you're able to stay upon the truth, ان شاء الله , and willing to carry the call. As servants of God, we should not let ourselves become drained by a struggle of institutional force because our path is spiritual. It is based in worship. It requires worshipping God throughout the day and also in a part of the night.</p>
     
-    <p>The battle is a contest between sincere adherence to the truth under pressure and noise. The noise, of course, cannot outlast it. Whoever assumes that truth wins by controlling the loudest channel has misunderstood this.</p>
+    <p>In a world of insanely fast and detailed information flows, the battle is a contest between the truth and noise, not computing power. Of course, noise cannot outlast truth. Whoever assumes that truth wins by controlling the loudest channel has misunderstood this. Truth wins by remaining available as the truth. Humility is a necessary ingredient.</p>
 
-    <p>In essence, God alone is worthy of devotion, God alone keeps the complete record, and God alone determines what counts as victory in the long argument between truth and falsehood.</p>
-
-    <p>Now here is why I chose the surahs for this book that I did. I chose Yaa Siin to Fussilat. I started with surah Fussilat. I included it first because I already knew that surah Fussilat talks directly about the battle between truth and falsehood.</p>
+    <p>Now here is why I chose the surahs for this booklet that I did. I chose Yaa Siin to Fussilat. I started with surah Fussilat. I included it first because I already knew that surah Fussilat talks directly about the battle between truth and falsehood.</p>
     
-    <p>Then I realised that Yaa Siin speaks of the unseen record, and that it is a major part of this discussion. Removing the unseen record makes data systems look wonderful, but only to social media managers who never think for a second about all the damage the do. Yaa Siin is the opposite. It establishes the role of warning as even more important than civilisation itself, yet the tech world is deaf to that and is sinking deeper in the darkness of unaccountable creation.</p>
+    <p>Then I realised that Yaa Siin speaks of the unseen record, and that it is a major part of this discussion. Removing the unseen record makes data systems look wonderful to social media managers who never think for a second about all the damage they cause.</p>
     
-    <p>So I had Fussilat and Yaa Siin. I knew they were relevant. I made an informed prediction that the surahs in between them would also teach us something big about information, what its for, and how it works. So that's why I chose these surahs, and God knows best.</p>
+    <p>Yaa Siin is the opposite. It establishes the role of warning as something even more important than civilisation itself. While the tech world is deaf to that, and is sinking deeper into the darkness of unaccountable material life, the man who got killed for telling his people to listen to the messengers was honoured and longed that they knew about it.</p>
+    
+    <p>So I had Fussilat and Yaa Siin. I knew they were relevant. I made an informed prediction that the surahs in between them would also teach us about information, what it's for, and how it works, and that is why I chose these surahs for the study.</p>
 
-    <p>Of course, all of The Qur'an is relevant, and all of it contains perfect knowledge. The whole Qur'an contains wisdom, insight, and knowledge. It is important to remember that at some moment in your life, or even for months or years of your life, some other parts of the Qur'an may be more valuable to you than surahs Yaa Siin to Fussilat. I cannot deny that. I'm not here to control your attention. I just want to state that I think that these surahs are where a lot of Islamic information science is to be found.</p>
+    <p>Of course, all of The Qur'an is relevant, and all of it contains perfect knowledge. The whole Qur'an contains wisdom, insight, and knowledge.</p>
+    
+    <p>Of course, other parts of the Qur'an may be more valuable to you than surahs Yaa Siin to Fussilat. I cannot deny that. I'm not here to control your attention. I just want to state that I think that these surahs are where a lot of good Islamic information science is to be found.</p>
  
   </div>
 
@@ -588,6 +690,7 @@ h4{
   <p>Within each surah, the passages selected were chosen for their relevance to guidance, inspiration, record, trust, devotion, order, and the true nature of the contest between truth and falsehood, rather than for being the most famous or most frequently cited verses of each surah.</p>
 
   <p>To learn Islamic information science, however, it is not enough to read this book with these few verses and leave it at that. You have to learn these surahs as surahs. You will find a great deal more than what is here; what follows is a narrow selection chosen to serve as an introductory account of information science.</p>
+
 </div>
 
 <h3 id="note-information-types">Types of Information</h3>
