@@ -52,6 +52,10 @@ Click this link to open rate the Writing document:
 
 You can rate each section individually, whether it is one section or all of them. Click the button at the bottom of the document to email or save your output as a text file. Your ratings and comments are valuable.
 
+## Discussion
+
+[Begin with a salaam here](https://github.com/abdullahreed4/Islamic-Information-Science/discussions/2)
+
 ## Praise
 
 Praise be to God, Lord of The Universe.
